@@ -17,7 +17,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?cat=space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?cat=space-robotics) | 분야 필터 (space, aerospace, space-robotics, robotics, control) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-11-22** · 학회 40개 conferences · 개최 기록 399건 editions  
+> **기준일 / As of: 2026-11-29** · 학회 40개 conferences · 개최 기록 399건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -30,7 +30,6 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 마감 Deadline | 학회 Conference | 회차 Edition | 개최지 Location | 일정 Dates |
 |---|---|---|---|---|
-| **2026-11-23** | [IAA PDC](https://iaaspace.org/pdc) | 2027 | Montreal, Quebec, Canada | 2027-05-03 ~ 05-07 |
 | **2026-12-04** | [RSS](https://roboticsconference.org/) | 2027 | Athens, Greece | 2027-07-06 ~ 07-11 |
 | **2026-12-17** | [ISTS](https://ists.ne.jp/) | 2027 | Toyama, Japan | 2027-07-17 ~ 07-23 |
 | **2027-01-15** | [EUCASS](https://www.eucass.eu/) | 2027 | Glasgow, United Kingdom | 2027-06-28 ~ 07-02 |
@@ -59,7 +58,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | IAA DyCoSS<br><sub>IAA Conference on Dynamics and Control of Space Systems</sub> | nominally biennial (2012, 2014, 2017, 2018); no edition found after 2018<br><sub>March-May</sub> | abstract (max 500 words, via EasyChair) -> full manuscript for accepted papers; proceedin… | January-March of conference year | TBA | – | TBA |
 | [IAA FSE](https://iaaspace.org/fse)<br><sub>IAA Symposium on the Future of Space Exploration</sub> | biennial 2015-2019, then 2025 (irregular); 13th reportedly planned for 2027<br><sub>June-July</sub> | one-page abstract -> extended abstract/paper/presentation upload; best papers to Acta Ast… | spring (2025: extended abstract 4 Apr 2025) | 2027 Turin, Italy<br><sub>TBA</sub> | – | TBA |
 | [IAA ICSSA](https://iaaspace.org/icssa)<br><sub>IAA Conference on Space Situational Awareness</sub> | roughly biennial (2017, 2020, 2022, 2024, 2026)<br><sub>January-May (varies)</sub> | abstract (Word file via UF portal) -> paper; top papers invited to a special issue of Act… | ~3 months before conference (2026: 5 Jan 2026) | TBA | – | TBA |
-| [IAA PDC](https://iaaspace.org/pdc)<br><sub>IAA Planetary Defense Conference</sub> | biennial (odd years)<br><sub>April-May</sub> | abstract (250-500 words) -> extended abstract / full manuscript + poster/presentation for… | late November-December of the preceding year | 2027 Montreal, Quebec, Canada<br><sub>2027-05-03 ~ 05-07</sub> | 2026-11-23 | OPEN |
+| [IAA PDC](https://iaaspace.org/pdc)<br><sub>IAA Planetary Defense Conference</sub> | biennial (odd years)<br><sub>April-May</sub> | abstract (250-500 words) -> extended abstract / full manuscript + poster/presentation for… | late November-December of the preceding year | 2027 Montreal, Quebec, Canada<br><sub>2027-05-03 ~ 05-07</sub> | 2026-11-23 | CLOSED |
 | [IAA SpaceAI](https://www.iaa-spaceai.org/)<br><sub>IAA Conference on AI for Space (also titled 'IAA Conference on AI in and for Space'; 1st edition held jointly with ESA's SPAICE conference)</sub> | annual (2024, 2025, 2026, 2027 announced)<br><sub>July-November (Sep 2024, Nov 2025, Aug 2026, Jul 2027)</sub> | short paper (up to 4 pages excl. references) -> single-round double-blind review -> oral/… | About 2-5 months before the conference (2024: 27 May; 2025: 15 Sep; 2026: 15 Jun - all af… | 2027 Singapore, Singapore<br><sub>2027-07-11 ~ 07-15</sub> | 2027-02-01 | OPEN |
 | [IAA SSEO](https://iaaspace.org/sseo)<br><sub>IAA Symposium on Small Satellites for Earth System Observation (formerly 'Small Satellites for Earth Observation')</sub> | biennial (odd years)<br><sub>April-May</sub> | abstract -> selected contributed papers; full paper for proceedings | mid-February of conference year (2025: 15 Feb) | 2027 Berlin (expected), Germany<br><sub>TBA</sub> | – | TBA |
 | [IAA STC (formerly STM Conference)](https://iaaspace.org/stc)<br><sub>Space Traffic Conference (formerly Annual Space Traffic Management Conference; 'IAA-UT Space Traffic Management Conference')</sub> | annual<br><sub>February-March (Austin era); November/January (Embry-Riddle era)</sub> | abstract (max 500 words, emailed) -> full paper | October of the preceding year for 2027 edition (14 Oct 2026); 2021 edition: 8 Jan 2021 | 2027 Austin, TX, United States<br><sub>2027-03-03 ~ 03-04</sub> | 2026-10-14 | CLOSED |
