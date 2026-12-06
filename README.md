@@ -17,7 +17,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?cat=space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?cat=space-robotics) | 분야 필터 (space, aerospace, space-robotics, robotics, control) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-11-29** · 학회 40개 conferences · 개최 기록 399건 editions  
+> **기준일 / As of: 2026-12-06** · 학회 40개 conferences · 개최 기록 399건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -30,7 +30,6 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 마감 Deadline | 학회 Conference | 회차 Edition | 개최지 Location | 일정 Dates |
 |---|---|---|---|---|
-| **2026-12-04** | [RSS](https://roboticsconference.org/) | 2027 | Athens, Greece | 2027-07-06 ~ 07-11 |
 | **2026-12-17** | [ISTS](https://ists.ne.jp/) | 2027 | Toyama, Japan | 2027-07-17 ~ 07-23 |
 | **2027-01-15** | [EUCASS](https://www.eucass.eu/) | 2027 | Glasgow, United Kingdom | 2027-06-28 ~ 07-02 |
 | **2027-01-26** | [AIM](https://aim2027.com/) | 2027 | Calgary, Alberta, Canada | 2027-06-29 ~ 07-02 |
@@ -99,7 +98,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [ICRA](https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra)<br><sub>IEEE International Conference on Robotics and Automation</sub> | annual<br><sub>May (occasionally early June, e.g. 2026)</sub> | full paper (no abstract-only stage); double-anonymous review; PaperPlaza | No separate abstract stage. Full paper deadline ~September 15 of the previous year (23:59… | 2027 Seoul, South Korea<br><sub>2027-05-24 ~ 05-28</sub> | 2027-09-15 <sub>(2028)</sub> | OPEN |
 | [ICUAS](https://uasconferences.com/2027_icuas/)<br><sub>International Conference on Unmanned Aircraft Systems</sub> | annual<br><sub>June (2025: May; 2020: September due to COVID-19)</sub> | full paper (double-blind review from 2027); invited sessions; tutorials/workshops; UAV co… | February (Feb 4-27 in 2024-2027) | 2027 Fortaleza, Brazil<br><sub>2027-06-14 ~ 06-17</sub> | 2027-02-05 | OPEN |
 | [IROS](https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros)<br><sub>IEEE/RSJ International Conference on Intelligent Robots and Systems</sub> | annual<br><sub>late September to October (Nov in 2019)</sub> | full paper (no abstract-only stage for papers); double-anonymous review; PaperPlaza | No separate abstract stage. Full paper deadline ~March 1 (23:59 US Pacific) of the confer… | 2027 Florence, Italy<br><sub>2027-09-27 ~ 10-01</sub> | 2027-03-01 | OPEN |
-| [RSS](https://roboticsconference.org/)<br><sub>Robotics: Science and Systems</sub> | annual<br><sub>June-July</sub> | full paper, single-track, double-blind; from RSS 2025 a title/abstract registration one w… | Historically late January / early February (AoE) for the full paper (2022: Jan 29; 2023: … | 2027 Athens, Greece<br><sub>2027-07-06 ~ 07-11</sub> | 2026-12-04 | OPEN |
+| [RSS](https://roboticsconference.org/)<br><sub>Robotics: Science and Systems</sub> | annual<br><sub>June-July</sub> | full paper, single-track, double-blind; from RSS 2025 a title/abstract registration one w… | Historically late January / early February (AoE) for the full paper (2022: Jan 29; 2023: … | 2027 Athens, Greece<br><sub>2027-07-06 ~ 07-11</sub> | 2026-12-04 | CLOSED |
 | [UR](https://2026.ubiquitousrobots.org/)<br><sub>International Conference on Ubiquitous Robots (formerly URAI - International Conference on Ubiquitous Robots and Ambient Intelligence, renamed in 2018)</sub> | annual<br><sub>June-July (URAI was held Aug-Oct before 2017)</sub> | full paper (regular 4-8 pages in IEEE Xplore; work-in-progress papers; late-breaking resu… | Late January to late March (2026: Feb 27; 2021: Mar 31; 2020: Jan 31 extended to Feb 15) | 2027 TBA<br><sub>TBA</sub> | – | TBA |
 
 ### 제어 / Control
