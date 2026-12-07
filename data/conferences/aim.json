@@ -186,6 +186,7 @@
       "end_date": "2026-07-10",
       "abstract_deadline": "2026-03-24",
       "source": "https://aim2026.com",
+      "website": "https://aim2026.com/",
       "continent": "Europe"
     },
     {
@@ -198,6 +199,7 @@
       "end_date": "2027-07-02",
       "abstract_deadline": "2027-01-26",
       "source": "https://aim2027.com/",
+      "website": "https://aim2027.com/",
       "continent": "North America"
     }
   ],

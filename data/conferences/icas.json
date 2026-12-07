@@ -27,11 +27,11 @@
     "year": 2028,
     "city": "Montreal",
     "country": "Canada",
-    "start_date": null,
-    "end_date": null,
+    "start_date": "2028-09-17",
+    "end_date": "2028-09-22",
     "abstract_deadline": null,
     "status": "not yet announced",
-    "source": "https://www.icas.org/",
+    "source": "https://www.icas2028.com/",
     "continent": "North America"
   },
   "editions": [
@@ -149,6 +149,7 @@
       "end_date": "2026-09-18",
       "abstract_deadline": "2026-01-24",
       "source": "https://www.icas2026.com/",
+      "website": "https://www.icas2026.com/",
       "continent": "Oceania",
       "notes": "35th Congress. Abstract deadline originally 10 Jan 2026, extended to 24 Jan 2026 23:59 CET; notifications 18 Mar 2026; full paper 15 Jun 2026. icas.org states 13-17 Sep 2026 while icas2026.com states 13-18 Sep 2026 (congress site used). Cross-checked 2026-10-16: end_date 2026-09-18 kept; icas2026.com Key dates show \"13-18 September 2026\" (icas.org: 13-17; 18 Sep = technical tours). Abstract deadline 24 Jan 2026 re-confirmed on https://icas2026.dglr.de/."
     },
@@ -157,13 +158,14 @@
       "city": "Montreal",
       "region": "Quebec",
       "country": "Canada",
-      "venue": null,
-      "start_date": null,
-      "end_date": null,
+      "venue": "Palais des congrès de Montréal",
+      "start_date": "2028-09-17",
+      "end_date": "2028-09-22",
       "abstract_deadline": null,
-      "source": "https://www.icas.org/",
+      "source": "https://www.icas2028.com/",
+      "website": "https://www.icas2028.com/",
       "continent": "North America",
-      "notes": "36th Congress: September 2028 in Montreal, Canada; ICAS says exact dates have not been fixed yet."
+      "notes": "36th Congress: September 2028 in Montreal, Canada; ICAS says exact dates have not been fixed yet. Update 2026-12-07: official ICAS 2028 site (36th Congress, \"Coming Soon\" page) gives 17-22 Sep 2028, Palais des congrès de Montréal; call for papers not yet posted."
     }
   ],
   "sources": [

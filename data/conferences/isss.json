@@ -86,6 +86,7 @@
       "end_date": "2025-07-04",
       "abstract_deadline": "2025-02-14",
       "source": "https://tudelft.nl/lr/isss-2025",
+      "website": "https://tudelft.nl/lr/isss-2025",
       "continent": "Europe",
       "notes": "7th International Symposium on Space Sailing, chaired by Jeannette Heiligers (TU Delft). Cross-checked 2026-10-16: abstract_deadline 2025-02-14 confirmed on the official key-dates list; the 2nd Announcement PDF (and the page's ESA-sponsorship text) give 7 February 2025, the earlier date."
     },
@@ -99,6 +100,7 @@
       "end_date": "2027-06-25",
       "abstract_deadline": "2027-01-29",
       "source": "https://isss2027.pages.surrey.ac.uk/isss2027/",
+      "website": "https://isss2027.pages.surrey.ac.uk/isss2027/",
       "continent": "Europe",
       "notes": "GPT cross-check 2026-11-02: edition only in GPT pass -> added. Official ISSS 2027 site: 8th International Symposium on Space Sailing, 21-25 June 2027, Guildford, United Kingdom, Rik Medlik Building (MS), University of Surrey (Surrey Space Centre partner); abstract submission opens 30 Nov 2026 and closes 29 Jan 2027 (original date, extensions possible); notifications 19 Feb 2027."
     }

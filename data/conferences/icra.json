@@ -213,6 +213,7 @@
       "end_date": "2026-06-05",
       "abstract_deadline": "2025-09-15",
       "source": "https://2026.ieee-icra.org/contribute/call-for-icra-2026-papers-now-accepting-submissions/",
+      "website": "https://2026.ieee-icra.org/",
       "extra_sources": [
         "https://www.servicenow.com/research/event/2026-icra.html",
         "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml",
@@ -231,6 +232,7 @@
       "end_date": "2027-05-28",
       "abstract_deadline": "2026-09-16",
       "source": "https://2027.ieee-icra.org/?p=1964",
+      "website": "https://2027.ieee-icra.org/",
       "extra_sources": [
         "https://2027.ieee-icra.org/",
         "https://2027.ieee-icra.org/announcements/call-for-technical-papers/"

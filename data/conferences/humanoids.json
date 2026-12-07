@@ -154,6 +154,7 @@
       "end_date": "2025-10-02",
       "abstract_deadline": "2025-05-15",
       "source": "https://2025humanoids.org/",
+      "website": "https://2025humanoids.org/",
       "continent": "Asia",
       "extra_sources": [
         "https://robogaku.jp/news/2025/202504211830.html"
@@ -170,6 +171,7 @@
       "end_date": "2026-12-09",
       "abstract_deadline": "2026-07-24",
       "source": "https://2026.ieee-humanoids.org",
+      "website": "https://2026.ieee-humanoids.org/",
       "continent": "North America"
     },
     {

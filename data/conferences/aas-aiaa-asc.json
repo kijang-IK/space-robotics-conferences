@@ -24,15 +24,15 @@
   },
   "next_edition": {
     "year": 2027,
-    "city": null,
-    "country": null,
+    "city": "Colorado Springs",
+    "country": "United States",
     "start_date": null,
     "end_date": null,
     "abstract_deadline": null,
-    "status": "not yet announced",
-    "source": "https://www.space-flight.org/",
-    "notes": "No 2027 ASC page or call on space-flight.org as of 2026-10-16 (docs/2027_summer page returns 404). By pattern: abstracts due late March-April 2027, conference late July/August 2027. A third-party listing (newspaceeconomy.ca) claims 9-12 Aug 2027 in Colorado Springs - unverified.",
-    "continent": null
+    "status": "announced (August 2027); dates and deadline not yet posted",
+    "source": "https://www.space-flight.org/docs/2027_summer/2027_summer.html",
+    "notes": "See the 2027 edition entry.",
+    "continent": "North America"
   },
   "editions": [
     {
@@ -186,8 +186,23 @@
       "end_date": "2026-07-30",
       "abstract_deadline": "2026-03-29",
       "source": "https://www.space-flight.org/docs/2026_summer/2026_summer.html",
+      "website": "https://www.space-flight.org/docs/2026_summer/2026_summer.html",
       "continent": "North America",
       "notes": "Abstract deadline from https://www.space-flight.org/docs/2026_summer/CallForPapers_AASAIAA_ASC_Jul2026.pdf"
+    },
+    {
+      "year": 2027,
+      "city": "Colorado Springs",
+      "region": "Colorado",
+      "country": "United States",
+      "venue": null,
+      "start_date": null,
+      "end_date": null,
+      "abstract_deadline": null,
+      "source": "https://www.space-flight.org/docs/2027_summer/2027_summer.html",
+      "website": "https://www.space-flight.org/docs/2027_summer/2027_summer.html",
+      "continent": "North America",
+      "notes": "Update 2026-12-07: the 2027 page on space-flight.org is now live and says the 2027 ASC \"will be held August in Colorado Springs, CO\". Exact dates are not given; the page still carries the 2026 deadlines (29 Mar 2026) and Canada visa text from the template, so no deadline is taken from it."
     }
   ],
   "sources": [

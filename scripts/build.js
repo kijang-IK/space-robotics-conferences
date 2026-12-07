@@ -43,6 +43,13 @@ function nextDeadline(c) {
   ahead.sort((a, b) => a.abstract_deadline.localeCompare(b.abstract_deadline));
   return ahead[0] || null;
 }
+// Homepage: the nearest upcoming edition's own site once it is out, otherwise the latest past edition's site.
+function home(c) {
+  const ends = (e) => iso(e.end_date) || iso(e.start_date) || `${e.year}-12-31`;
+  const sites = c.editions.filter((e) => e.website).sort((a, b) => a.year - b.year);
+  const hs = sites.find((e) => ends(e) >= AS_OF) || sites[sites.length - 1];
+  return (hs && hs.website) || c.official_url || null;
+}
 function status(e) {
   if (!e || !iso(e.abstract_deadline)) return 'TBA';
   return e.abstract_deadline >= AS_OF ? 'OPEN' : 'CLOSED';
@@ -55,7 +62,7 @@ const csvCell = (v) => {
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 const EDITION_COLS = ['id', 'short_name', 'category', 'year', 'city', 'region', 'country', 'continent', 'venue',
-  'start_date', 'end_date', 'abstract_deadline', 'source'];
+  'start_date', 'end_date', 'abstract_deadline', 'website', 'source'];
 const editionRows = confs.flatMap((c) =>
   c.editions.map((e) => EDITION_COLS.map((k) => csvCell(k in e ? e[k] : c[k]))),
 );
@@ -64,14 +71,14 @@ fs.writeFileSync(path.join(ROOT, 'data', 'editions.csv'),
   [EDITION_COLS.join(','), ...editionRows.map((r) => r.join(','))].join('\n') + '\n');
 
 const UP_COLS = ['id', 'short_name', 'category', 'next_year', 'next_place', 'next_dates', 'next_deadline_for',
-  'next_deadline', 'status', 'official_url'];
+  'next_deadline', 'status', 'homepage', 'official_url'];
 const upRows = confs.map((c) => {
   const ne = nextEdition(c), nd = nextDeadline(c);
   const target = nd || ne;
   return {
     c, ne, nd, deadline: target ? target.abstract_deadline : null, st: nd ? 'OPEN' : status(ne),
     row: [c.id, c.short_name, c.category, ne && ne.year, ne && place(ne), ne && dates(ne), target && target.year,
-      target && target.abstract_deadline, nd ? 'OPEN' : status(ne), c.official_url],
+      target && target.abstract_deadline, nd ? 'OPEN' : status(ne), home(c), c.official_url],
   };
 });
 fs.writeFileSync(path.join(ROOT, 'data', 'upcoming.csv'),
@@ -117,7 +124,7 @@ upRows
   .filter((u) => u.nd)
   .sort((a, b) => a.nd.abstract_deadline.localeCompare(b.nd.abstract_deadline))
   .forEach(({ c, nd }) => {
-    out.push(`| **${nd.abstract_deadline}** | ${link(c.short_name, c.official_url)} | ${nd.year} | ${md(place(nd))} | ${md(dates(nd))} |`);
+    out.push(`| **${nd.abstract_deadline}** | ${link(c.short_name, home(c))} | ${nd.year} | ${md(place(nd))} | ${md(dates(nd))} |`);
   });
 out.push('');
 
@@ -131,7 +138,7 @@ for (const cat of Object.keys(CATEGORY_LABEL)) {
   out.push('| 학회 Conference | 주기·시기 Frequency | 제출 방식 Submission | 통상 마감 Typical deadline | 다음 회차 Next | 마감 Deadline | 상태 Status |');
   out.push('|---|---|---|---|---|---|---|');
   for (const { c, ne, nd, deadline, st } of list) {
-    const name = `${link(c.short_name, c.official_url)}<br><sub>${md(c.full_name)}</sub>`;
+    const name = `${link(c.short_name, home(c))}<br><sub>${md(c.full_name)}</sub>`;
     const when = `${md(c.frequency)}<br><sub>${md(c.typical_month)}</sub>`;
     const nextTxt = ne && ne.year ? `${ne.year} ${md(place(ne))}<br><sub>${md(dates(ne))}</sub>` : 'TBA';
     out.push(`| ${name} | ${when} | ${md(short(c.submission && c.submission.type))} | ${md(short(c.submission && c.submission.typical_abstract_deadline))} | ${nextTxt} | ${md(deadline)}${nd && ne && nd.year !== ne.year ? ` <sub>(${nd.year})</sub>` : ''} | ${st} |`);

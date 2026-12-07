@@ -104,6 +104,7 @@
       "end_date": "2025-10-09",
       "abstract_deadline": "2025-06-15",
       "source": "https://atpi.eventsair.com/25a09--astra-2025/calendar-of-events",
+      "website": "https://atpi.eventsair.com/25a09--astra-2025/",
       "continent": "Europe",
       "notes": "GPT cross-check 2026-11-02: abstract_deadline null vs GPT 2025-06-15 -> filled; official ASTRA 2025 site (ESA Conference Bureau / ATPI) calendar of events lists 'Abstract submission deadline' 15 June 2025 marked 'Extended Deadline'. Leiden/dates per https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Automation_and_Robotics/Proceedings_of_ASTRA"
     }

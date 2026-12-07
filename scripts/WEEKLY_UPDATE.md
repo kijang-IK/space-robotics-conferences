@@ -30,6 +30,11 @@ Prioritise conferences whose deadline is within the next 60 days or still unanno
   sites) may be used only when nothing else exists, and the note must say `(aggregator-only)`.
 - `abstract_deadline` = the main regular abstract/paper submission deadline, including official
   extensions. Exclude late-breaking, poster-only, workshop and grace-period dates.
+- `website` (per edition) = that edition's own homepage (e.g. `https://2027.ieee-iros.org/`).
+  The site links each conference to the nearest upcoming edition's `website` once it exists, otherwise
+  to the latest past edition's `website`, otherwise `official_url`. So whenever a new edition site goes
+  live (even a "coming soon" page with real dates), add that edition (or its `website`) right away.
+  Do not use a placeholder page with no conference content.
 - Optional extra deadlines, shown as separate entries on the site: `abstract_registration_deadline`
   (abstract/intent registration before the main deadline) and `student_paper_deadline` (a separate
   student-session/competition paper deadline, e.g. ISTS). Add them only from a primary source.

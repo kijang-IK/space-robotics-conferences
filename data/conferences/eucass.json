@@ -105,6 +105,7 @@
       "end_date": "2025-07-04",
       "abstract_deadline": "2025-02-15",
       "source": "https://www.eucass.eu/2025/keydates/",
+      "website": "https://www.eucass.eu/2025/",
       "continent": "Europe",
       "notes": "Cross-checked 2026-10-16: abstract_deadline changed 2025-01-15 -> 2025-02-15; official key dates page shows 15 Jan 2025 struck through and 15 Feb 2025 as the abstract deadline."
     },
@@ -118,6 +119,7 @@
       "end_date": "2027-07-02",
       "abstract_deadline": "2027-01-15",
       "source": "https://eucass2027.eu/eucass-keydates/",
+      "website": "https://eucass2027.eu/",
       "continent": "Europe"
     }
   ],

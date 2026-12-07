@@ -202,6 +202,7 @@
       "end_date": "2026-07-17",
       "abstract_deadline": "2026-01-30",
       "source": "https://roboticsconference.org/2026/",
+      "website": "https://roboticsconference.org/2026/",
       "abstract_registration_deadline": "2026-01-23",
       "extra_sources": [
         "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/rss.yml"
@@ -219,6 +220,7 @@
       "end_date": "2027-07-11",
       "abstract_deadline": "2026-12-04",
       "source": "https://roboticsconference.org/information/cfp/",
+      "website": "https://roboticsconference.org/",
       "extra_sources": [
         "https://roboticsconference.org/",
         "https://roboticsconference.org/attending/travel/"

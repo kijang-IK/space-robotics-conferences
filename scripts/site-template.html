@@ -575,7 +575,10 @@ function icon(name) {
   return svg;
 }
 const iso = (v) => (typeof v === 'string' && ISO.test(v) ? v : null);
-const link = (text, url, cls) => (url && /^https?:\/\//i.test(url) ? h('a', { href: url, class: cls }, text) : h('span', { class: cls }, text));
+// An entry links to its own edition's site, else to the conference homepage (see c.home).
+const homeOf = (x) => x.e.website || x.c.home;
+const homeLabel = (c, url) => (url === c.home && c.homeYear ? `공식 홈페이지 (${c.homeYear})` : '공식 홈페이지');
+const link = (text, url, cls) =>(url && /^https?:\/\//i.test(url) ? h('a', { href: url, class: cls }, text) : h('span', { class: cls }, text));
 const place = (e) => (e ? [e.city, e.country].filter(Boolean).join(', ') : '') || '미정';
 const days = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 86400000);
 const pct = (w) => (w < 0.01 ? `${(w * 100).toFixed(1)}%` : `${Math.round(w * 100)}%`);
@@ -612,6 +615,11 @@ const yearFrac = (v) => { const [y] = ymd(v); const len = (Date.UTC(y + 1, 0, 1)
 for (const c of DATA.conferences) {
   const ends = (e) => iso(e.end_date) || iso(e.start_date) || `${e.year}-12-31`;
   c.ne = c.editions.find((e) => ends(e) >= TODAY) || c.next_edition || null;
+  // Homepage: the nearest upcoming edition's own site once it is out, otherwise the latest past edition's site.
+  const sites = c.editions.filter((e) => e.website).sort((a, b) => a.year - b.year);
+  const hs = sites.find((e) => ends(e) >= TODAY) || sites[sites.length - 1];
+  c.home = (hs && hs.website) || c.official_url || null;
+  c.homeYear = hs && ends(hs) < TODAY ? hs.year : null;
   const pool = [...c.editions, c.next_edition].filter(Boolean)
     .filter((e) => iso(e.abstract_deadline) && e.abstract_deadline >= TODAY)
     .sort((a, b) => a.abstract_deadline.localeCompare(b.abstract_deadline));
@@ -822,7 +830,7 @@ function renderFilters() {
 function gcal(x) {
   const p = new URLSearchParams({ action: 'TEMPLATE', text: `${x.c.short_name} ${x.e.year} ${TYPE_KO[x.type]}`,
     dates: `${x.date.replace(/-/g, '')}/${addDays(x.date, 1).replace(/-/g, '')}`,
-    details: `${x.c.full_name}\n${place(x.e)} (${krange(x.e, true)})\n${x.c.official_url || ''}` });
+    details: `${x.c.full_name}\n${place(x.e)} (${krange(x.e, true)})\n${homeOf(x) || ''}` });
   return `https://calendar.google.com/calendar/render?${p}`;
 }
 document.getElementById('ics-btn').addEventListener('click', () => {
@@ -832,8 +840,8 @@ document.getElementById('ics-btn').addEventListener('click', () => {
   const ev = list.map((x) => ['BEGIN:VEVENT', `UID:${x.key}@space-robotics-conferences`, `DTSTAMP:${stamp}`,
     `DTSTART;VALUE=DATE:${x.date.replace(/-/g, '')}`, `DTEND;VALUE=DATE:${addDays(x.date, 1).replace(/-/g, '')}`,
     `SUMMARY:${esc(`${x.c.short_name} ${x.e.year} ${TYPE_KO[x.type]}`)}`,
-    `DESCRIPTION:${esc(`${x.c.full_name}\n${place(x.e)} (${krange(x.e, true)})\n${x.c.official_url || ''}\n출처: ${x.e.source || ''}`)}`,
-    x.c.official_url ? `URL:${x.c.official_url}` : null, 'END:VEVENT'].filter(Boolean).join('\r\n'));
+    `DESCRIPTION:${esc(`${x.c.full_name}\n${place(x.e)} (${krange(x.e, true)})\n${homeOf(x) || ''}\n출처: ${x.e.source || ''}`)}`,
+    homeOf(x) ? `URL:${homeOf(x)}` : null, 'END:VEVENT'].filter(Boolean).join('\r\n'));
   const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//space-robotics-conferences//deadlines//KO', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR'].join('\r\n');
   const a = h('a', null);
   a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
@@ -863,7 +871,7 @@ function renderNext() {
     const soon = isSoon(days(x.date, TODAY));
     return h('div', { class: 'nx' },
       h('div', { style: 'min-width:0' },
-        h('div', { class: 'nm' }, link(`${x.c.short_name} ${x.e.year}`, x.c.official_url)),
+        h('div', { class: 'nm' }, link(`${x.c.short_name} ${x.e.year}`, homeOf(x))),
         h('div', { class: 'meta' }, `${TYPE_KO[x.type]} · ${kdate(x.date)} · ${place(x.e)}`)),
       h('div', { class: 'clock' }, h('b', { class: soon ? 'soon' : null }, leftText(days(x.date, TODAY))), h('span', null, `AoE 마감까지 ${d}일 ${pad(hh)}:${pad(mm)}:${pad(ss)}`)));
   }));
@@ -946,7 +954,7 @@ function card(x) {
     h('div', { class: 'mc-top' },
       h('div', { style: 'min-width:0' },
         h('div', { class: 'kicker' }, h('span', { class: 'type' }, TYPE_KO[x.type]), '·', h('span', null, CAT[x.c.category])),
-        h('h3', null, link(`${x.c.short_name} ${x.e.year}`, x.c.official_url),
+        h('h3', null, link(`${x.c.short_name} ${x.e.year}`, homeOf(x)),
           h('button', { type: 'button', class: 'starbtn', 'aria-pressed': String(starred), 'aria-label': starred ? '내 학회에서 빼기' : '내 학회에 추가', title: '내 학회', onclick: () => toggleStar(x.c.id) }, starred ? '★' : '☆')),
         h('div', { class: 'full' }, x.c.full_name),
         h('div', { class: 'loc' }, icon('pin'), `${place(x.e)} · ${krange(x.e)}`)),
@@ -957,7 +965,7 @@ function card(x) {
       x.e.source ? h('a', { href: x.e.source }, '출처') : null,
       h('button', { type: 'button', 'aria-expanded': String(open), onclick: () => { if (state.open.has(x.key)) state.open.delete(x.key); else state.open.add(x.key); render(); } }, open ? '접기' : '자세히'),
       h('button', { type: 'button', title: '이 학회로 바로 가는 링크 복사', onclick: () => shareLink(urlFor(new URLSearchParams({ c: x.c.id })), `${x.c.short_name} ${x.e.year} 마감`) }, '링크 복사'),
-      x.c.official_url ? h('a', { class: 'go', href: x.c.official_url }, '공식 홈페이지', icon('ext')) : null));
+      homeOf(x) ? h('a', { class: 'go', href: homeOf(x) }, homeLabel(x.c, homeOf(x)), icon('ext')) : null));
   if (open) el.append(h('div', { class: 'detail' }, detail(x.c)));
   return el;
 }
@@ -972,7 +980,7 @@ function predCard(c) {
     h('div', { class: 'mc-top' },
       h('div', { style: 'min-width:0' },
         h('div', { class: 'kicker' }, h('span', { class: 'type' }, '예상 마감'), '·', h('span', null, CAT[c.category]), '·', h('span', null, '공지 전')),
-        h('h3', null, link(`${c.short_name} ${p.year}`, c.official_url),
+        h('h3', null, link(`${c.short_name} ${p.year}`, c.home),
           h('button', { type: 'button', class: 'starbtn', 'aria-pressed': String(starred), 'aria-label': starred ? '내 학회에서 빼기' : '내 학회에 추가', title: '내 학회', onclick: () => toggleStar(c.id) }, starred ? '★' : '☆')),
         h('div', { class: 'full' }, c.full_name),
         h('div', { class: 'loc' }, icon('pin'), ne ? `${place(ne)} · ${krange(ne)}` : '개최지·일정 미정')),
@@ -982,7 +990,7 @@ function predCard(c) {
     h('div', { class: 'mc-foot' },
       h('button', { type: 'button', onclick: () => focusHistory(c.id) }, '과거 일정 보기'),
       h('button', { type: 'button', title: '이 학회로 바로 가는 링크 복사', onclick: () => shareLink(urlFor(new URLSearchParams({ c: c.id })), `${c.short_name} ${p.year} 예상 마감`) }, '링크 복사'),
-      c.official_url ? h('a', { class: 'go', href: c.official_url }, '공식 홈페이지', icon('ext')) : null));
+      c.home ? h('a', { class: 'go', href: c.home }, homeLabel(c, c.home), icon('ext')) : null));
 }
 function renderBoard(list) {
   const ents = entriesFor(list);
@@ -1006,7 +1014,7 @@ function renderBoard(list) {
     frag.append(h('section', { class: 'month' },
       h('div', { class: 'mlbl' }, h('b', null, '시기 미정'), h('span', null, `${hold.length}곳 · 공지 전`)),
       h('div', { class: 'hold' }, hold.map((c) => h('div', { class: 'hold-item' },
-        h('div', { class: 'nm' }, link(c.short_name, c.official_url), state.stars.has(c.id) ? h('span', { style: 'color:var(--primary)' }, '★') : null),
+        h('div', { class: 'nm' }, link(c.short_name, c.home), state.stars.has(c.id) ? h('span', { style: 'color:var(--primary)' }, '★') : null),
         h('div', { class: 'sub' }, c.ne && c.ne.year ? `${c.ne.year} · ${place(c.ne)} · ${krange(c.ne)}` : '다음 회차 미정'),
         predText(c),
         h('div', { style: 'margin-top:6px' }, h('button', { type: 'button', class: 'btn', style: 'padding:2px 10px;font-size:13px', onclick: () => focusHistory(c.id) }, '과거 일정 보기')))))));
@@ -1027,7 +1035,7 @@ function renderCalendar(list) {
       h('h4', null, `${y}년 ${m}월`, h('span', null, `${items.length}건`)),
       items.map((x) => {
         const d = days(x.date, TODAY);
-        const a = h('a', { class: 'ci', href: x.c.official_url || x.e.source },
+        const a = h('a', { class: 'ci', href: homeOf(x) || x.e.source },
           h('span', { class: 'd' }, `${Number(x.date.slice(8))}일 (${wday(x.date)})`),
           h('span', { class: 'nm' }, `${x.c.short_name} ${x.e.year} `, h('small', null, TYPE_KO[x.type])),
           h('span', { class: `l${isSoon(d) ? ' soon' : ''}` }, leftText(d)));
@@ -1151,7 +1159,7 @@ function renderTable(list) {
       : c.pred && c.pred.date && !c.pred.irregular ? [h('div', { class: 'sub' }, `${roughDate(c.pred.date)} 예상`)] : h('span', { class: 'sub' }, '–');
     const tr = h('tr', { class: `row${open ? ' open' : ''}`, tabindex: 0, 'aria-expanded': String(open) },
       h('td', null, h('button', { type: 'button', class: 'starbtn', 'aria-pressed': String(starred), 'aria-label': '내 학회', onclick: (ev) => { ev.stopPropagation(); toggleStar(c.id); } }, starred ? '★' : '☆')),
-      h('td', null, link(c.short_name, c.official_url, 'name'), h('div', { class: 'sub' }, c.full_name)),
+      h('td', null, link(c.short_name, c.home, 'name'), h('div', { class: 'sub' }, c.full_name)),
       h('td', { class: 'nowrap' }, CAT[c.category]),
       h('td', null, c.ne && c.ne.year ? [h('div', null, `${c.ne.year} · ${place(c.ne)}`), h('div', { class: 'sub' }, krange(c.ne))] : h('span', { class: 'sub' }, '미정')),
       h('td', { class: 'nowrap' }, dl),
@@ -1185,7 +1193,7 @@ function detail(c) {
       h('dt', null, '제출 방식'), h('dd', null, sub.type || '–', h('span', { class: 'sub' }, ' (원문)')),
       h('dt', null, '통상 마감'), h('dd', null, sub.typical_abstract_deadline || '–'),
       h('dt', null, '최종본'), h('dd', null, sub.typical_final_deadline || '–'),
-      h('dt', null, '공식 홈페이지'), h('dd', null, link(c.official_url || '–', c.official_url))),
+      h('dt', null, '공식 홈페이지'), h('dd', null, link(c.home || '–', c.home), c.home && c.official_url && c.home !== c.official_url ? h('div', { class: 'sub' }, '시리즈 사이트: ', link(c.official_url, c.official_url)) : null)),
     predText(c),
     (sub.notes || c.notes) ? h('details', { class: 'notes' }, h('summary', null, '검증 메모 (원문)'), h('p', null, [sub.notes, c.notes].filter(Boolean).join('\n\n'))) : null);
   const kwBox = h('div', null, h('h4', null, '발표 키워드'));
@@ -1219,7 +1227,7 @@ function renderMatcher(list) {
   const max = scored[0].score;
   out.replaceChildren(...scored.slice(0, 15).map((x, i) => h('div', { class: 'match' },
     h('span', { class: 'rank' }, i + 1),
-    h('div', { style: 'min-width:0' }, h('div', null, link(x.c.short_name, x.c.official_url, 'name'), state.stars.has(x.c.id) ? h('span', { style: 'color:var(--primary)' }, ' ★') : null),
+    h('div', { style: 'min-width:0' }, h('div', null, link(x.c.short_name, x.c.home, 'name'), state.stars.has(x.c.id) ? h('span', { style: 'color:var(--primary)' }, ' ★') : null),
       h('div', { class: 'score' }, h('span', { class: 'tr' }, h('span', { class: 'fill', style: `width:${(x.score / max) * 100}%` })), h('span', { class: 'v' }, pct(x.score)))),
     h('div', { class: 'why' }, x.hits.map((hh) => `${KW[hh.id].ko} ${pct(hh.w)}`).join(' · ')),
     h('div', { class: 'when' }, x.c.nd ? [h('div', { class: isSoon(x.c.dday) ? 'soon' : 'strong' }, leftText(x.c.dday)), h('div', { class: 'sub' }, kdate(x.c.nd.abstract_deadline, true))]
@@ -1270,7 +1278,7 @@ function renderKeywords(list) {
       cols.map((id) => h('th', { class: `kwh${sk === id ? ' sel' : ''}`, tabindex: 0, title: `${KW[id].ko} / ${KW[id].en}`,
         onclick: () => sortBy(id), onkeydown: (e) => { if (e.key === 'Enter') sortBy(id); } }, h('span', null, KW[id].ko)))));
   const tbody = h('tbody', null, rows.map((c) => h('tr', null,
-    h('th', { class: 'rowh' }, link(c.short_name, c.official_url),
+    h('th', { class: 'rowh' }, link(c.short_name, c.home),
       h('span', { class: 'method', title: methodKo(c.kw.method) }, c.kw.method === 'cfp-topics' ? '추정' : c.kw.method === 'paper-counts' ? '논문' : '세션')),
     cols.map((id) => {
       const k = c.kwMap[id];
@@ -1309,7 +1317,7 @@ function renderVenues(list) {
   paintSort(venueTable, state.vsort);
   venueTable.tBodies[0].replaceChildren(...(rows.length ? rows.map(({ c, e }) => h('tr', null,
     h('td', { class: 'num' }, e.year),
-    h('td', null, link(c.short_name, c.official_url)),
+    h('td', null, link(c.short_name, e.website || c.home)),
     h('td', null, e.city || '–', e.venue ? h('div', { class: 'sub' }, e.venue) : null),
     h('td', null, e.country || '–'),
     h('td', { class: 'nowrap' }, krange(e, true)),

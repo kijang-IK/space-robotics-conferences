@@ -185,6 +185,7 @@
       "end_date": "2026-01-16",
       "abstract_deadline": "2025-05-22",
       "source": "https://www.space-flight.org/docs/2026_winter/2026_winter.html",
+      "website": "https://www.space-flight.org/docs/2026_winter/2026_winter.html",
       "continent": "North America",
       "notes": "36th SFM, part of AIAA SciTech Forum 2026."
     },
@@ -198,6 +199,7 @@
       "end_date": "2027-01-21",
       "abstract_deadline": "2026-10-04",
       "source": "https://www.space-flight.org/docs/2027_winter/2027_winter.html",
+      "website": "https://www.space-flight.org/docs/2027_winter/2027_winter.html",
       "continent": "North America",
       "notes": "37th SFM. Extended ('new') abstract deadline Sunday 4 Oct 2026 per https://www.space-flight.org/docs/2027_winter/CallForPapers_AASAIAA_SFM_Jan2027_Final.pdf"
     }

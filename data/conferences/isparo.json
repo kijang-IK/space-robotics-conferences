@@ -55,6 +55,7 @@
       "end_date": "2025-12-04",
       "abstract_deadline": "2025-08-12",
       "source": "https://www.isparo2025.space/",
+      "website": "https://www.isparo2025.space/",
       "continent": "Asia"
     },
     {
@@ -67,6 +68,7 @@
       "end_date": "2026-11-06",
       "abstract_deadline": "2026-06-24",
       "source": "https://www.isairas-isparo.de/front/content.php?id_article=583",
+      "website": "https://www.isairas-isparo.de/",
       "continent": "Europe"
     },
     {
@@ -79,6 +81,7 @@
       "end_date": "2027-12-09",
       "abstract_deadline": null,
       "source": "https://www.isparo2027.space/",
+      "website": "https://www.isparo2027.space/",
       "continent": "North America",
       "notes": "GPT cross-check 2026-11-02: edition only in GPT pass -> added. Official iSpaRo LinkedIn (1 Feb 2026): Steering Committee 'Call for Letters of Intent' for organizing future editions, 'iSpaRo 2027 LOI submission deadline: end of March 2026'. No host city, dates or deadlines announced as of 2026-11-02 -> all left null. Update 2026-11-19: official site https://www.isparo2027.space/ announces iSpaRo 2027 at MIT Samberg Conference Center, Cambridge, Massachusetts, USA, 6-9 Dec 2027; General Chair Zac Manchester (MIT) (https://www.isparo2027.space/committee/). Important Dates page lists workshop proposals, paper submission, notification, camera-ready and early registration as TBA (23:59 AoE) (https://www.isparo2027.space/important-dates/), so abstract_deadline stays null."
     }
