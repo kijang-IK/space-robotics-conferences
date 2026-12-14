@@ -16,6 +16,7 @@ const CATEGORY_LABEL = {
   control: '제어 / Control',
 };
 
+const isDom = (c) => c.scope === 'domestic';
 const confs = fs
   .readdirSync(DATA)
   .filter((f) => f.endsWith('.json'))
@@ -61,23 +62,23 @@ const csvCell = (v) => {
   const s = Array.isArray(v) ? v.join('; ') : String(v);
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
-const EDITION_COLS = ['id', 'short_name', 'category', 'year', 'city', 'region', 'country', 'continent', 'venue',
+const EDITION_COLS = ['id', 'short_name', 'category', 'scope', 'year', 'city', 'region', 'country', 'continent', 'venue',
   'start_date', 'end_date', 'abstract_deadline', 'website', 'source'];
 const editionRows = confs.flatMap((c) =>
   c.editions.map((e) => EDITION_COLS.map((k) => csvCell(k in e ? e[k] : c[k]))),
 );
-editionRows.sort((a, b) => a[0].localeCompare(b[0]) || Number(a[3]) - Number(b[3]));
+editionRows.sort((a, b) => a[0].localeCompare(b[0]) || Number(a[4]) - Number(b[4]));
 fs.writeFileSync(path.join(ROOT, 'data', 'editions.csv'),
   [EDITION_COLS.join(','), ...editionRows.map((r) => r.join(','))].join('\n') + '\n');
 
-const UP_COLS = ['id', 'short_name', 'category', 'next_year', 'next_place', 'next_dates', 'next_deadline_for',
+const UP_COLS = ['id', 'short_name', 'category', 'scope', 'next_year', 'next_place', 'next_dates', 'next_deadline_for',
   'next_deadline', 'status', 'homepage', 'official_url'];
 const upRows = confs.map((c) => {
   const ne = nextEdition(c), nd = nextDeadline(c);
   const target = nd || ne;
   return {
     c, ne, nd, deadline: target ? target.abstract_deadline : null, st: nd ? 'OPEN' : status(ne),
-    row: [c.id, c.short_name, c.category, ne && ne.year, ne && place(ne), ne && dates(ne), target && target.year,
+    row: [c.id, c.short_name, c.category, c.scope, ne && ne.year, ne && place(ne), ne && dates(ne), target && target.year,
       target && target.abstract_deadline, nd ? 'OPEN' : status(ne), home(c), c.official_url],
   };
 });
@@ -89,8 +90,8 @@ const out = [];
 const nEd = confs.reduce((n, c) => n + c.editions.length, 0);
 out.push('# 우주 · 로봇 분야 주요 국제학회 정리 / Space & Robotics Conferences');
 out.push('');
-out.push('우주·항공우주·로봇·제어 분야 주요 국제학회의 **역대 개최지, 일정, abstract/논문 마감일**을 모아둔 저장소입니다.  ');
-out.push('A curated list of major international conferences in **space, aerospace, robotics and control** — past venues, dates, and abstract/paper deadlines.');
+out.push('우주·항공우주·로봇·제어 분야 주요 국제학회와 국내 학술대회의 **역대 개최지, 일정, abstract/논문 마감일**을 모아둔 저장소입니다.  ');
+out.push('A curated list of major international conferences (plus Korean domestic conferences) in **space, aerospace, robotics and control** — past venues, dates, and abstract/paper deadlines.');
 out.push('');
 out.push('### 🌐 [웹 트래커 열기 / Open the deadline tracker](https://kijang-ik.github.io/space-robotics-conferences/)');
 out.push('');
@@ -104,6 +105,7 @@ out.push('|---|---|');
 out.push('| [`?c=icra`](https://kijang-ik.github.io/space-robotics-conferences/?c=icra) | 특정 학회의 다음 마감 카드로 바로 이동 |');
 out.push('| [`?list=icra,iros,iac`](https://kijang-ik.github.io/space-robotics-conferences/?list=icra,iros,iac) | 고른 학회들만 보기 (내 학회 목록 공유) |');
 out.push('| [`?cat=space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?cat=space-robotics) | 분야 필터 (space, aerospace, space-robotics, robotics, control) |');
+out.push('| [`?scope=dom`](https://kijang-ik.github.io/space-robotics-conferences/?scope=dom) | 국내 학술대회만 보기 (`intl` = 국제학회만) |');
 out.push('| [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |');
 out.push('');
 out.push(`> **기준일 / As of: ${AS_OF}** · 학회 ${confs.length}개 conferences · 개최 기록 ${nEd}건 editions  `);
@@ -114,6 +116,7 @@ out.push('> ⚠️ **검증 상태 / Status:** 2022년 이후 회차는 두 번 
 out.push('');
 out.push('- `OPEN` 공지된 마감일이 기준일 이후 / announced deadline is still ahead · `CLOSED` 마감 지남 / passed · `TBA` 미공지 / not announced');
 out.push('- abstract 단계가 없는 학회(ICRA, IROS 등)는 **full paper 마감일**을 표기합니다. / For full-paper venues (ICRA, IROS, …) the **paper deadline** is shown.');
+out.push('- 국내 학술대회 마감은 한국 시간(KST), 연장된 경우 최종 마감일 기준이며 최초 마감일은 `original_deadline`에 남깁니다. 국내 학회 데이터는 1차 조사 값입니다(교차검증 전). / Korean domestic deadlines are KST; first-pass data, not yet cross-checked.');
 out.push('');
 
 out.push('## 📅 다가오는 마감 / Upcoming Deadlines');
@@ -130,10 +133,10 @@ out.push('');
 
 out.push('## 🗂️ 학회 목록 / Conference List');
 out.push('');
-for (const cat of Object.keys(CATEGORY_LABEL)) {
-  const list = upRows.filter((u) => u.c.category === cat).sort((a, b) => a.c.short_name.localeCompare(b.c.short_name));
+for (const cat of [...Object.keys(CATEGORY_LABEL), 'domestic']) {
+  const list = upRows.filter((u) => (cat === 'domestic' ? isDom(u.c) : u.c.category === cat && !isDom(u.c))).sort((a, b) => a.c.short_name.localeCompare(b.c.short_name));
   if (!list.length) continue;
-  out.push(`### ${CATEGORY_LABEL[cat]}`);
+  out.push(`### ${cat === 'domestic' ? '🇰🇷 국내 학술대회 / Korean Domestic Conferences' : CATEGORY_LABEL[cat]}`);
   out.push('');
   out.push('| 학회 Conference | 주기·시기 Frequency | 제출 방식 Submission | 통상 마감 Typical deadline | 다음 회차 Next | 마감 Deadline | 상태 Status |');
   out.push('|---|---|---|---|---|---|---|');
@@ -148,8 +151,8 @@ for (const cat of Object.keys(CATEGORY_LABEL)) {
 
 out.push('## 🌏 역대 개최지 / Past Venues');
 out.push('');
-for (const cat of Object.keys(CATEGORY_LABEL)) {
-  for (const c of confs.filter((c) => c.category === cat).sort((a, b) => a.short_name.localeCompare(b.short_name))) {
+for (const cat of [...Object.keys(CATEGORY_LABEL), 'domestic']) {
+  for (const c of confs.filter((c) => (cat === 'domestic' ? isDom(c) : c.category === cat && !isDom(c))).sort((a, b) => a.short_name.localeCompare(b.short_name))) {
     out.push(`<details><summary><b>${md(c.short_name)}</b> — ${md(c.full_name)} (${c.editions.length})</summary>`);
     out.push('');
     out.push('| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |');

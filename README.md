@@ -1,7 +1,7 @@
 # 우주 · 로봇 분야 주요 국제학회 정리 / Space & Robotics Conferences
 
-우주·항공우주·로봇·제어 분야 주요 국제학회의 **역대 개최지, 일정, abstract/논문 마감일**을 모아둔 저장소입니다.  
-A curated list of major international conferences in **space, aerospace, robotics and control** — past venues, dates, and abstract/paper deadlines.
+우주·항공우주·로봇·제어 분야 주요 국제학회와 국내 학술대회의 **역대 개최지, 일정, abstract/논문 마감일**을 모아둔 저장소입니다.  
+A curated list of major international conferences (plus Korean domestic conferences) in **space, aerospace, robotics and control** — past venues, dates, and abstract/paper deadlines.
 
 ### 🌐 [웹 트래커 열기 / Open the deadline tracker](https://kijang-ik.github.io/space-robotics-conferences/)
 
@@ -15,9 +15,10 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?c=icra`](https://kijang-ik.github.io/space-robotics-conferences/?c=icra) | 특정 학회의 다음 마감 카드로 바로 이동 |
 | [`?list=icra,iros,iac`](https://kijang-ik.github.io/space-robotics-conferences/?list=icra,iros,iac) | 고른 학회들만 보기 (내 학회 목록 공유) |
 | [`?cat=space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?cat=space-robotics) | 분야 필터 (space, aerospace, space-robotics, robotics, control) |
+| [`?scope=dom`](https://kijang-ik.github.io/space-robotics-conferences/?scope=dom) | 국내 학술대회만 보기 (`intl` = 국제학회만) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-12-14** · 학회 40개 conferences · 개최 기록 400건 editions  
+> **기준일 / As of: 2026-12-14** · 학회 47개 conferences · 개최 기록 478건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -25,6 +26,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 - `OPEN` 공지된 마감일이 기준일 이후 / announced deadline is still ahead · `CLOSED` 마감 지남 / passed · `TBA` 미공지 / not announced
 - abstract 단계가 없는 학회(ICRA, IROS 등)는 **full paper 마감일**을 표기합니다. / For full-paper venues (ICRA, IROS, …) the **paper deadline** is shown.
+- 국내 학술대회 마감은 한국 시간(KST), 연장된 경우 최종 마감일 기준이며 최초 마감일은 `original_deadline`에 남깁니다. 국내 학회 데이터는 1차 조사 값입니다(교차검증 전). / Korean domestic deadlines are KST; first-pass data, not yet cross-checked.
 
 ## 📅 다가오는 마감 / Upcoming Deadlines
 
@@ -40,6 +42,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | **2027-02-28** | [IAC](https://www.iafastro.org/events/iac/) | 2027 | Poznan, Poland | 2027-09-27 ~ 10-01 |
 | **2027-03-01** | [CASE](https://2027.ieeecase.org/) | 2027 | Linz, Austria | 2027-08-23 ~ 08-27 |
 | **2027-03-01** | [IROS](https://2027.ieee-iros.org/) | 2027 | Florence, Italy | 2027-09-27 ~ 10-01 |
+| **2027-04-25** | [ICROS 학술대회](https://2027.icros.org/) | 2027 | Goseong, South Korea | 2027-06-30 ~ 07-03 |
 | **2027-09-15** | [ICRA](https://2027.ieee-icra.org/) | 2028 | Rio de Janeiro, Brazil | 2028-05-15 ~ 05-19 |
 
 ## 🗂️ 학회 목록 / Conference List
@@ -108,6 +111,18 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 |---|---|---|---|---|---|---|
 | [ICCAS](https://2027.iccas.org/)<br><sub>International Conference on Control, Automation and Systems</sub> | annual<br><sub>October-November</sub> | full paper (regular 3-6 pages); late-result papers | Early June to mid July (initially May 31, routinely extended) | 2027 Jeju, South Korea<br><sub>2027-11-02 ~ 11-05</sub> | – | TBA |
 | [IFAC WC](https://conferences.ifac-control.org/wc2029/)<br><sub>IFAC World Congress (World Congress of the International Federation of Automatic Control)</sub> | triennial (every 3 years)<br><sub>July (2026: August)</sub> | full paper (regular/survey papers, 6 pages in IFAC-PapersOnLine; invited sessions/open in… | Late October to early December of the year before the congress (2017: Nov 11, 2016; 2020:… | 2029 Amsterdam, Netherlands<br><sub>2029-07-08 ~ 07-13</sub> | – | TBA |
+
+### 🇰🇷 국내 학술대회 / Korean Domestic Conferences
+
+| 학회 Conference | 주기·시기 Frequency | 제출 방식 Submission | 통상 마감 Typical deadline | 다음 회차 Next | 마감 Deadline | 상태 Status |
+|---|---|---|---|---|---|---|
+| [ICROS 학술대회](https://2027.icros.org/)<br><sub>제어로봇시스템학회 학술대회</sub> | annual<br><sub>June-July (since 2020; May in 2015 and 2017-2019, March in 2016)</sub> | 2-page paper (Korean or English) submitted online through the society's submission system… | Late April / early May for the June-July editions (first announced in the second half of … | 2027 Goseong, South Korea<br><sub>2027-06-30 ~ 07-03</sub> | 2027-04-25 | OPEN |
+| [KRoC](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260604&B_CATE=BBC1)<br><sub>한국로봇종합학술대회</sub> | annual<br><sub>February (January-February 2016-2019 and 2023-2027; moved to August 2020 and May 2021-2022)</sub> | Short paper (1-2 pages) plus a 1-page digest for poster/teaser presentation (2017-2019 CF… | Early-to-late November of the previous year for February editions (initial date about 3 m… | 2027 Hongcheon, South Korea<br><sub>2027-02-14 ~ 02-17</sub> | 2026-11-26 | CLOSED |
+| [KSAS 우주](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 우주학술대회</sub> | annual (since 2023; the 2023 edition was announced as the 1st 우주학술대회)<br><sub>June</sub> | 2-page paper (초록 및 최종본, single online upload; published in the web proceedings), same rul… | Mid-May (May 9-19), about 6 weeks before the late-June meeting; usually after a one-week … | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
+| [KSAS 추계](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 추계학술대회</sub> | annual<br><sub>November</sub> | 2-page paper (초록 및 최종본, single online upload; published unchanged in the web proceedings)… | Second or third week of September (Sep 11-23), about 8-9 weeks before the mid-November me… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
+| [KSAS 춘계](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 춘계학술대회</sub> | annual<br><sub>April (late March to early April since 2024; July in the COVID years 2020-2021)</sub> | 2-page paper (초록 및 최종본, single online upload; the manuscript is published unchanged in th… | Mid-February to mid-March, about 5-6 weeks before the meeting (2015-2019, 2022: Mar 12-18… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
+| [SASE 추계](https://sase.or.kr/proceedings/2025b/post.asp)<br><sub>항공우주시스템공학회 추계학술대회</sub> | annual<br><sub>October-November (September since 2025; December online in 2020)</sub> | Presentation application (title/authors) then a 1-2 page Korean short paper (manuscript) … | Manuscript about 3-7 weeks before the meeting (Aug 25 - Oct 30 in the known years); prese… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
+| [SASE 춘계](https://sase.or.kr/proceedings/2026a/post.asp)<br><sub>항공우주시스템공학회 춘계학술대회</sub> | annual<br><sub>May (late April to late May; postponed to late July in 2020 and 2021)</sub> | Presentation application (title/authors) then a 1-2 page Korean short paper (manuscript) … | Manuscript about 4-6 weeks before the meeting (Mar 21 - Apr 18 in the known years); prese… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
 
 ## 🌏 역대 개최지 / Past Venues
 
@@ -788,6 +803,133 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2023](https://web.archive.org/web/20221208083417/https://www.ifac2023.org/) | Yokohama, Japan | PACIFICO Yokohama | 2023-07-09 ~ 07-14 | 2022-11-11 |
 | [2020](https://ifac2020.org/) | Berlin (virtual), Germany | Entirely virtual (IFAC-V 2020) | 2020-07-12 ~ 07-17 | 2019-10-31 |
 | [2017](https://ifac2017.org/node/41.html) | Toulouse, France | – | 2017-07-09 ~ 07-14 | 2016-11-11 |
+
+</details>
+
+<details><summary><b>ICROS 학술대회</b> — 제어로봇시스템학회 학술대회 (13)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2027](https://2027.icros.org/wp-content/uploads/2026/11/ICROS2027-CFP.pdf) | Goseong, South Korea | 소노캄 델피노 (Sono Calm Delpino) | 2027-06-30 ~ 07-03 | 2027-04-25 |
+| [2026](https://2026.icros.org/) | Daegu, South Korea | 대구 EXCO 서관 (3층) | 2026-07-01 ~ 07-04 | 2026-05-10 |
+| [2025](https://web.archive.org/web/20250715162701/http://2025.icros.org/) | Jeonju, South Korea | 전북대학교 | 2025-06-25 ~ 06-27 | 2025-05-02 |
+| [2024](https://web.archive.org/web/20240725012954/http://2024.icros.org/) | Daejeon, South Korea | 대전컨벤션센터 | 2024-07-02 ~ 07-04 | 2024-05-03 |
+| [2023](https://web.archive.org/web/20231002152826/https://2023.icros.org/) | Samcheok, South Korea | 쏠비치 삼척 | 2023-06-21 ~ 06-23 | 2023-05-07 |
+| [2022](https://web.archive.org/web/20220517113339/http://2022.icros.org/) | Geoje, South Korea | 거제 소노캄 | 2022-06-22 ~ 06-24 | 2022-05-06 |
+| [2021](https://web.archive.org/web/20211018095239/http://2021.icros.org/) | Yeosu, South Korea | 여수 소노캄 (hybrid) | 2021-06-23 ~ 06-25 | 2021-05-06 |
+| [2020](https://web.archive.org/web/20210116024853/http://2020.icros.org/) | Sokcho, South Korea | 델피노리조트 | 2020-07-02 ~ 07-04 | 2020-05-29 |
+| [2019](https://web.archive.org/web/20190616061447/http://icros.org:80/Conference/ConferenceView.asp?AC=1&CODE=CS20181101&CpPage=105) | Gyeongju, South Korea | 경주 코오롱호텔 | 2019-05-16 ~ 05-18 | 2019-03-29 |
+| [2018](https://web.archive.org/web/20180521141101/http://icros.org:80/Conference/ConferenceView.asp?AC=1&CODE=CS20170701&B_CATE=BBC2) | Buan, South Korea | 대명 변산리조트 | 2018-05-17 ~ 05-19 | 2018-03-30 |
+| [2017](https://icros.org/conference/conference01_1.asp?checkPage=list&search1=&search_word=&New_year=2026&B_CATE=BBC2&AC=1&stat_gubun=2&gd_gubun=2&page=1&page2=3) | Sokcho, South Korea | 대명 델피노리조트 | 2017-05-11 ~ 05-13 | – |
+| [2016](https://icros.org/conference/conference01_1.asp?checkPage=list&search1=&search_word=&New_year=2026&B_CATE=BBC2&AC=1&stat_gubun=2&gd_gubun=2&page=1&page2=3) | Seoul, South Korea | 코엑스 (COEX) | 2016-03-10 ~ 03-11 | – |
+| [2015](https://web.archive.org/web/20150314141103/http://icros.org:80/Conference/ConferenceView.asp?AC=1&CODE=CS20141201&CpPage=28) | Daejeon, South Korea | 대전컨벤션센터 (DCC) | 2015-05-06 ~ 05-08 | 2015-03-20 |
+
+</details>
+
+<details><summary><b>KRoC</b> — 한국로봇종합학술대회 (13)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2027](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260604&B_CATE=BBC1) | Hongcheon, South Korea | 소노 비발디파크 (Sono Vivaldi Park convention center) | 2027-02-14 ~ 02-17 | 2026-11-26 |
+| [2026](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20250902&B_CATE=BBC1) | Pyeongchang, South Korea | 알펜시아 컨벤션센터 | 2026-02-04 ~ 02-07 | 2025-11-20 |
+| [2025](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20240802&B_CATE=BBC1) | Pyeongchang, South Korea | 알펜시아 컨벤션센터 | 2025-02-12 ~ 02-14 | 2024-11-07 |
+| [2024](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20230902&B_CATE=BBC1) | Pyeongchang, South Korea | 휘닉스평창 | 2024-02-21 ~ 02-24 | 2023-11-29 |
+| [2023](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20220802&B_CATE=BBC1) | Pyeongchang, South Korea | 휘닉스평창 | 2023-02-15 ~ 02-18 | 2022-11-24 |
+| [2022](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20210902&B_CATE=BBC1) | Pyeongchang, South Korea | 휘닉스평창 | 2022-05-11 ~ 05-14 | 2022-03-24 |
+| [2021](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20201102&B_CATE=BBC1) | Pyeongchang, South Korea | 휘닉스평창 | 2021-05-19 ~ 05-22 | 2021-03-11 |
+| [2020](https://kros.org/conference/conference01_1.asp?checkPage=list&search1=&search_word=&New_year=2026&B_CATE=BBC1&AC=0&stat_gubun=2&gd_gubun=2&page=1&page2=2) | Pyeongchang, South Korea | 휘닉스평창 | 2020-08-17 ~ 08-19 | – |
+| [2019](https://web.archive.org/web/20181124171857/http://www.kros.org/kroc2019/index.php) | Pyeongchang, South Korea | 휘닉스평창 | 2019-01-20 ~ 01-23 | 2018-11-23 |
+| [2018](https://web.archive.org/web/20171211033145/http://www.kros.org/kroc2018/03submission01.php) | Hoengseong, South Korea | 웰리힐리파크 | 2018-01-21 ~ 01-24 | 2017-11-23 |
+| [2017](https://web.archive.org/web/20161127163231/http://www.kros.org/kroc2017/03submission01.php) | Pyeongchang, South Korea | 휘닉스파크 | 2017-02-05 ~ 02-08 | 2016-12-11 |
+| [2016](https://kros.org/conference/conference01_1.asp?checkPage=list&search1=&search_word=&New_year=2026&B_CATE=BBC1&AC=0&stat_gubun=2&gd_gubun=2&page=1&page2=2) | Pyeongchang, South Korea | 휘닉스파크 | 2016-01-24 ~ 01-27 | – |
+| [2015](https://kros.org/conference/conference01_1.asp?checkPage=list&search1=&search_word=&New_year=2026&B_CATE=BBC1&AC=0&stat_gubun=2&gd_gubun=2&page=1&page2=2) | Daejeon, South Korea | 대전컨벤션센터 (DCC) | 2015-05-06 ~ 05-08 | – |
+
+</details>
+
+<details><summary><b>KSAS 우주</b> — 한국항공우주학회 우주학술대회 (4)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20260301) | Busan, South Korea | 파라다이스호텔 부산 | 2026-06-24 ~ 06-26 | 2026-05-15 |
+| [2025](https://web.archive.org/web/20250719085139/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250301&CpPage=1284) | Yeosu, South Korea | 디오션 여수 | 2025-06-25 ~ 06-27 | 2025-05-09 |
+| [2024](https://web.archive.org/web/20240526205754/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240301&CpPage=1249) | Changwon, South Korea | 창원컨벤션센터 | 2024-06-26 ~ 06-28 | 2024-05-17 |
+| [2023](https://web.archive.org/web/20250615214104/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20230201) | Yeosu, South Korea | 소노캄 여수 | 2023-06-28 ~ 06-30 | 2023-05-19 |
+
+</details>
+
+<details><summary><b>KSAS 추계</b> — 한국항공우주학회 추계학술대회 (12)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260701) | Jeongseon, South Korea | 하이원리조트 | 2026-11-10 ~ 11-13 | 2026-09-11 |
+| [2025](https://web.archive.org/web/20260808133527/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250701) | Goseong, South Korea | 델피노리조트 | 2025-11-11 ~ 11-14 | 2025-09-12 |
+| [2024](https://web.archive.org/web/20250719081611/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240701) | Jeongseon, South Korea | 하이원리조트 | 2024-11-13 ~ 11-15 | 2024-09-13 |
+| [2023](https://web.archive.org/web/20231209042847/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20230701&CpPage=1227) | Hongcheon, South Korea | 비발디파크 | 2023-11-15 ~ 11-17 | 2023-09-15 |
+| [2022](https://web.archive.org/web/20240326141437/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20220701) | Jeju, South Korea | 라마다프라자제주호텔 | 2022-11-16 ~ 11-18 | 2022-09-19 |
+| [2021](https://web.archive.org/web/20211021231306/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20210701&CpPage=1171) | Jeju, South Korea | 라마다프라자제주호텔 | 2021-11-17 ~ 11-19 | 2021-09-17 |
+| [2020](https://web.archive.org/web/20220629225807/http://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20200701&CpPage=1157) | Jeju, South Korea | 라마다프라자제주호텔 | 2020-11-18 ~ 11-20 | 2020-09-18 |
+| [2019](https://web.archive.org/web/20200804133525/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20190701) | Jeju, South Korea | 라마다프라자제주호텔 | 2019-11-20 ~ 11-23 | 2019-09-23 |
+| [2018](https://web.archive.org/web/20260415010353/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20180701) | Jeju, South Korea | 라마다프라자제주호텔 | 2018-11-28 ~ 12-01 | 2018-09-17 |
+| [2017](https://web.archive.org/web/20210116085130/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20170801) | Jeju, South Korea | 라마다프라자제주호텔 | 2017-11-15 ~ 11-18 | 2017-09-15 |
+| [2016](https://web.archive.org/web/20191023132906/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20160701) | Jeju, South Korea | 라마다프라자제주호텔 | 2016-11-16 ~ 11-18 | 2016-09-19 |
+| [2015](https://web.archive.org/web/20190819203244/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20150601&CpPage=77) | Jeju, South Korea | 라마다프라자제주호텔 | 2015-11-18 ~ 11-20 | 2015-09-18 |
+
+</details>
+
+<details><summary><b>KSAS 춘계</b> — 한국항공우주학회 춘계학술대회 (12)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20251202) | Jeju, South Korea | 신화월드(제주) | 2026-03-31 ~ 04-03 | 2026-02-23 |
+| [2025](https://web.archive.org/web/20260513030956/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20241201&CpPage=1274) | Jeju, South Korea | 신화월드 랜딩관 | 2025-04-02 ~ 04-04 | 2025-02-21 |
+| [2024](https://web.archive.org/web/20240526215050/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240101&CpPage=1248) | Jeju, South Korea | 라마다프라자제주호텔 | 2024-04-03 ~ 04-05 | 2024-02-23 |
+| [2023](https://web.archive.org/web/20231209040954/http://ksas.or.kr/Conference/ConferenceList.asp?AC=0) | Jeju, South Korea | 라마다프라자제주호텔 | 2023-04-19 ~ 04-21 | – |
+| [2022](https://web.archive.org/web/20220521175600/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20220101&CpPage=1181) | Goseong, South Korea | 델피노 골프앤리조트 | 2022-04-20 ~ 04-22 | 2022-03-14 |
+| [2021](https://web.archive.org/web/20210514184500/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20210201) | Samcheok, South Korea | 쏠비치 삼척 | 2021-07-07 ~ 07-09 | 2021-04-16 |
+| [2020](https://web.archive.org/web/20220629224258/http://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20200101&CpPage=1148) | Goseong, South Korea | 델피노 골프앤리조트 | 2020-07-08 ~ 07-10 | 2020-05-22 |
+| [2019](https://web.archive.org/web/20191229121928/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20190101) | Buan, South Korea | 대명리조트 변산 | 2019-04-17 ~ 04-20 | 2019-03-16 |
+| [2018](https://web.archive.org/web/20200804133714/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20180101) | Goseong, South Korea | 설악 대명리조트 델피노 | 2018-04-18 ~ 04-21 | 2018-03-12 |
+| [2017](https://web.archive.org/web/20201028173607/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20170101) | Samcheok, South Korea | 대명리조트 삼척 쏠비치 | 2017-04-19 ~ 04-22 | 2017-03-17 |
+| [2016](https://web.archive.org/web/20160701103853/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20160101) | Goseong, South Korea | 설악 대명리조트 델피노 | 2016-04-20 ~ 04-22 | 2016-03-18 |
+| [2015](https://web.archive.org/web/20201001162339/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20150101) | Jeongseon, South Korea | 하이원리조트 컨벤션호텔 | 2015-04-22 ~ 04-24 | 2015-03-13 |
+
+</details>
+
+<details><summary><b>SASE 추계</b> — 항공우주시스템공학회 추계학술대회 (12)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2026](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260501&B_CATE=BBC1) | Jeju, South Korea | 롯데호텔 제주 | 2026-09-16 ~ 09-19 | – |
+| [2025](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250501&B_CATE=BBC1) | Jeju, South Korea | 휘닉스 아일랜드 제주 | 2025-09-17 ~ 09-20 | – |
+| [2024](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240601&B_CATE=BBC1) | Jeju, South Korea | 휘닉스 아일랜드 제주 | 2024-10-16 ~ 10-19 | – |
+| [2023](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20230601&B_CATE=BBC1) | Jeju, South Korea | 제주 부영호텔&리조트 | 2023-10-11 ~ 10-14 | 2023-08-25 |
+| [2022](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20220701&B_CATE=BBC1) | Yeosu, South Korea | 여수 디오션리조트 | 2022-11-02 ~ 11-05 | – |
+| [2021](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20210801&B_CATE=BBC1) | Gyeongju, South Korea | 경주 The-K 호텔 | 2021-11-03 ~ 11-06 | – |
+| [2020](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20200801&B_CATE=BBC1) | Online, South Korea | 온라인 학술행사 | 2020-12-09 ~ 12-12 | – |
+| [2019](https://web.archive.org/web/20191016055400/http://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20190501) | Changwon, South Korea | 창원컨벤션센터 | 2019-11-13 ~ 11-16 | 2019-10-30 |
+| [2018](https://web.archive.org/web/20210228061833/http://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20180501&CpPage=67) | Gyeongju, South Korea | 경주 HICO (화백컨벤션센터) | 2018-10-31 ~ 11-02 | 2018-10-12 |
+| [2017](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20170501&B_CATE=BBC1) | Busan, South Korea | 파라다이스 호텔 부산 | 2017-11-01 ~ 11-04 | – |
+| [2016](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20160601&B_CATE=BBC1) | Muju, South Korea | 전라북도 무주 덕유산리조트 티롤호텔 | 2016-11-02 ~ 11-04 | 2016-10-14 |
+| [2015](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20150702&B_CATE=BBC1) | Muju, South Korea | 전북 무주 덕유산 리조트 티롤호텔 | 2015-11-04 ~ 11-06 | 2015-10-26 |
+
+</details>
+
+<details><summary><b>SASE 춘계</b> — 항공우주시스템공학회 춘계학술대회 (12)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2026](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260301&B_CATE=BBC1) | Busan, South Korea | 웨스틴조선호텔 부산 | 2026-05-06 ~ 05-09 | – |
+| [2025](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250101&B_CATE=BBC1) | Yeosu, South Korea | 소노캄 여수 | 2025-05-21 ~ 05-24 | 2025-04-18 |
+| [2024](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240101&B_CATE=BBC1) | Gyeongju, South Korea | 경주 The-K호텔 | 2024-05-08 ~ 05-11 | – |
+| [2023](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20230101&B_CATE=BBC1) | Goseong, South Korea | 고성 소노캄 델피노 | 2023-05-17 ~ 05-20 | – |
+| [2022](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20220101&B_CATE=BBC1) | Seogwipo, South Korea | 서귀포KAL호텔 | 2022-05-18 ~ 05-21 | – |
+| [2021](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20210101&B_CATE=BBC1) | Jeju, South Korea | 제주KAL호텔 / 온라인 (hybrid) | 2021-07-28 ~ 07-31 | – |
+| [2020](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20200101&B_CATE=BBC1) | Jeju, South Korea | 제주KAL호텔 | 2020-07-29 ~ 08-01 | – |
+| [2019](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20181201&B_CATE=BBC1) | Jeju, South Korea | 제주KAL호텔 | 2019-04-24 ~ 04-27 | – |
+| [2018](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20171101&B_CATE=BBC1) | Jeju, South Korea | 제주 KAL 호텔 | 2018-04-25 ~ 04-28 | – |
+| [2017](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20161201&B_CATE=BBC1) | Jeju, South Korea | 롯데시티호텔 제주 | 2017-04-26 ~ 04-28 | 2017-04-12 |
+| [2016](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20151201&B_CATE=BBC1) | Jeju, South Korea | 제주 KAL 호텔 | 2016-05-18 ~ 05-20 | 2016-03-21 |
+| [2015](https://sase.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20150101&B_CATE=BBC1) | Jeju, South Korea | 제주 KAL 호텔 | 2015-05-21 ~ 05-22 | 2015-04-10 |
 
 </details>
 

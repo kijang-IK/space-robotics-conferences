@@ -1,0 +1,98 @@
+{
+  "id": "ksas-space",
+  "short_name": "KSAS 우주",
+  "full_name": "한국항공우주학회 우주학술대회",
+  "full_name_en": null,
+  "scope": "domestic",
+  "category": "space",
+  "organizer": "한국항공우주학회 (The Korean Society for Aeronautical and Space Sciences, KSAS)",
+  "fields": [
+    "space exploration",
+    "space missions and applications",
+    "satellite systems",
+    "space propulsion and launch",
+    "space policy and law"
+  ],
+  "frequency": "annual (since 2023; the 2023 edition was announced as the 1st 우주학술대회)",
+  "typical_month": "June",
+  "official_url": "https://ksas.or.kr/Conference/ConferenceList.asp?AC=0",
+  "deadline_kind": "paper",
+  "deadline_tz": "KST",
+  "submission": {
+    "type": "2-page paper (초록 및 최종본, single online upload; published in the web proceedings), same rules as the KSAS spring/fall meetings; late oral requests may be moved to posters.",
+    "typical_abstract_deadline": "Mid-May (May 9-19), about 6 weeks before the late-June meeting; usually after a one-week extension",
+    "typical_final_deadline": "Same as the submission deadline (no separate camera-ready stage)",
+    "notes": "Submission opens late March (Mar 24-27). Deadline extended by one week in 3 of 4 editions (2023, 2024, 2026); in 2025 the May 9 deadline was followed by a \"수정/보충\" (revision/supplement) period to May 23, which is treated here as a grace period and not stored. 2025 call topics: 우주탐사, 우주임무/활용, 기반공학, 우주인문사회. Values were read from KSAS pages, mostly via Wayback Machine snapshots, because ksas.or.kr refused connections from this machine during most of the 2026-12-14 session."
+  },
+  "next_edition": {
+    "year": 2027,
+    "city": null,
+    "region": null,
+    "country": "South Korea",
+    "venue": null,
+    "start_date": null,
+    "end_date": null,
+    "abstract_deadline": null,
+    "status": "tba",
+    "source": "https://ksas.or.kr/Conference/ConferenceList.asp?AC=0",
+    "continent": "Asia",
+    "notes": "Not announced as of 2026-12-14; the call is normally posted in March. Expect late June 2027 with a deadline in mid-May."
+  },
+  "editions": [
+    {
+      "year": 2023,
+      "city": "Yeosu",
+      "region": "South Jeolla",
+      "country": "South Korea",
+      "venue": "소노캄 여수",
+      "start_date": "2023-06-28",
+      "end_date": "2023-06-30",
+      "abstract_deadline": "2023-05-19",
+      "original_deadline": "2023-05-12",
+      "source": "https://web.archive.org/web/20250615214104/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20230201",
+      "continent": "Asia",
+      "notes": "1st edition (\"제1회 우주학술대회\"). Call page notice: submission deadline extended by one week to May 19 (Fri). Dates, venue and the first announced deadline (2023-03-27 ~ 05-12) from the KSAS conference list, Wayback 20231209040954 (ConferenceList.asp?AC=0). Retrieved 2026-12-14 via Wayback."
+    },
+    {
+      "year": 2024,
+      "city": "Changwon",
+      "region": "South Gyeongsang",
+      "country": "South Korea",
+      "venue": "창원컨벤션센터",
+      "start_date": "2024-06-26",
+      "end_date": "2024-06-28",
+      "abstract_deadline": "2024-05-17",
+      "original_deadline": "2024-05-10",
+      "source": "https://web.archive.org/web/20240526205754/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240301&CpPage=1249",
+      "continent": "Asia",
+      "notes": "Call page notice: deadline extended to May 17 (Fri) at members' request. Dates, venue and the first announced deadline (2024-03-25 ~ 05-10) from the KSAS conference list, Wayback 20240418150638 (ConferenceList.asp?AC=0). Retrieved 2026-12-14 via Wayback."
+    },
+    {
+      "year": 2025,
+      "city": "Yeosu",
+      "region": "South Jeolla",
+      "country": "South Korea",
+      "venue": "디오션 여수",
+      "start_date": "2025-06-25",
+      "end_date": "2025-06-27",
+      "abstract_deadline": "2025-05-09",
+      "source": "https://web.archive.org/web/20250719085139/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250301&CpPage=1284",
+      "continent": "Asia",
+      "notes": "Call poster on the page: 개최일시 2025-06-25 ~ 27, 디오션 여수, 논문(초록 및 최종본) 제출기한 2025-03-24 ~ 05-09. A later notice opened a \"논문제출 수정/보충 기간\" until May 23 (Fri); treated as a revision/grace period, not an extension. Retrieved 2026-12-14 via Wayback."
+    },
+    {
+      "year": 2026,
+      "city": "Busan",
+      "region": null,
+      "country": "South Korea",
+      "venue": "파라다이스호텔 부산",
+      "start_date": "2026-06-24",
+      "end_date": "2026-06-26",
+      "abstract_deadline": "2026-05-15",
+      "original_deadline": "2026-05-08",
+      "source": "https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20260301",
+      "continent": "Asia",
+      "notes": "Call page notice: deadline extended by one week to May 15 (Fri) at members' request; original_deadline derived from the stated one-week extension. Dates and venue from the KSAS past-event list (ConferenceList.asp?AC=99). Retrieved 2026-12-14 (live page)."
+    }
+  ]
+}

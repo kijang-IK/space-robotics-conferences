@@ -1,0 +1,260 @@
+{
+  "id": "icros",
+  "edition_analyzed": 2026,
+  "method": "program-sessions",
+  "method_note": "Domestic-program mapping, lower confidence than the international files: session titles are Korean and many sessions are small or mixed, so mixed sessions were mapped after reading their paper titles. Source: ICROS 2026 (41st, Daegu EXCO, Jul 1-4, 2026) table of contents on the submission system (archived 2026-08-17); ICROS 2027 has not yet taken place. Counted 30 topical oral sessions (231 papers), grouping numbered series (e.g. '외골격 및 재활 로봇 1-2'). Weights are paper-weighted (session sizes range from 4 to 12 papers): each session's papers are split equally across at most 2 keywords; weight = papers mapped / 225. Excluded: 3 award sessions (20 papers: Award Session 1, Award Session 2, [MathWorks] Award Session); 7 poster/competition blocks (338 papers: 학부생 논문 경진대회 1 67, 포스터세션 1 31, 학부생 논문 경진대회 2 93, 포스터세션 2 13, 포스터 세션 3 99, 연구실 소개 포스터 18, IDEA 17) because they have no topical titles; plenary/invited talks, tutorials and special programmes. 1 session had no taxonomy equivalent and was left out of the denominator: SDR(Software Defined Robot) 전환을 위한 차세대 로봇 공용 플랫폼 기술개발 (6 papers; mixed project session on imitation learning, quadruped locomotion, logistics MPC and LLM test generation). Branch/research-group sessions mapped by paper titles: 대전충청지부 (mostly control) -> control-theory; 농업 및 건설로봇 연구회 (diffusion/flow-matching policies, deformable-object modelling) -> robot-learning + manipulation; 지능형 이동 로봇과 사람과의 상호 작용 -> field-robotics + hri; 지능시스템응용 -> ai-ml + perception. Exoskeleton/rehabilitation sessions mapped to medical-robotics. Keywords below 0.02 omitted (foundation-models 0.018, mechanisms 0.018, multi-robot 0.018, uav 0.018); listed weights sum to 0.929. No space-specific session; deployable-structures and space keywords: none found in the oral sessions.",
+  "tracks": [
+    {
+      "name": "외골격 및 재활 로봇",
+      "sessions": 2,
+      "papers": 21,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "소방재난 세션",
+      "sessions": 2,
+      "papers": 12,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "위치 추정 및 자율 항법",
+      "sessions": 1,
+      "papers": 12,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "휴머노이드 및 보행 제어",
+      "sessions": 1,
+      "papers": 12,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "지능형 자율이동 시스템",
+      "sessions": 2,
+      "papers": 12,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "비선형 제어 및 모터/구동기 제어",
+      "sessions": 1,
+      "papers": 11,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "자율주행 및 차량 시스템",
+      "sessions": 1,
+      "papers": 11,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "산업 시스템 및 응용 기술",
+      "sessions": 1,
+      "papers": 11,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "강화학습 및 학습 기반 로봇 제어",
+      "sessions": 1,
+      "papers": 11,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "의료 및 마이크로 로봇",
+      "sessions": 1,
+      "papers": 11,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "안전 제어 및 모델 예측 제어",
+      "sessions": 1,
+      "papers": 10,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "Machine Vision and Deep Learning",
+      "sessions": 2,
+      "papers": 10,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "그리퍼 및 매니퓰레이션 메커니즘",
+      "sessions": 1,
+      "papers": 8,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "머신비전 및 딥러닝",
+      "sessions": 1,
+      "papers": 8,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "드론 및 무인 이동체",
+      "sessions": 1,
+      "papers": 8,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "공간지능 기반 이동 로봇의 자율이동 및 상호작용",
+      "sessions": 1,
+      "papers": 8,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "AI 공정 시스템 모델 및 제어",
+      "sessions": 1,
+      "papers": 7,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "철강공정 계측, 제어, AI 기술",
+      "sessions": 1,
+      "papers": 7,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "가이드 독: 시각장애인 길 안내 로봇 이동지능",
+      "sessions": 1,
+      "papers": 7,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "제어 시스템 응용",
+      "sessions": 1,
+      "papers": 7,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "SDR(Software Defined Robot) 전환을 위한 차세대 로봇 공용 플랫폼 기술개발",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "항법유도제어 기술 및 응용",
+      "sessions": 1,
+      "papers": 5,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "지능형 이동 로봇과 사람과의 상호 작용",
+      "sessions": 1,
+      "papers": 4,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "지능시스템응용",
+      "sessions": 1,
+      "papers": 4,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "대전충청지부",
+      "sessions": 1,
+      "papers": 4,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    },
+    {
+      "name": "농업 및 건설로봇 연구회",
+      "sessions": 1,
+      "papers": 4,
+      "url": "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp"
+    }
+  ],
+  "keywords": [
+    {
+      "id": "medical-robotics",
+      "weight": 0.142,
+      "evidence": "32 of 225 mapped oral papers: 외골격 및 재활 로봇 (21); 의료 및 마이크로 로봇 (11)"
+    },
+    {
+      "id": "control-theory",
+      "weight": 0.14,
+      "evidence": "31.5 of 225 mapped oral papers: 비선형 제어 및 모터/구동기 제어 (11); 자율주행 및 차량 시스템 (11); 안전 제어 및 모델 예측 제어 (10); 제어 시스템 응용 (7); 지능형 자율이동 시스템 (6); 대전충청지부 (4)"
+    },
+    {
+      "id": "field-robotics",
+      "weight": 0.096,
+      "evidence": "21.5 of 225 mapped oral papers: 소방재난 세션 (12); 공간지능 기반 이동 로봇의 자율이동 및 상호작용 (8); 가이드 독: 시각장애인 길 안내 로봇 이동지능 (7); 지능형 이동 로봇과 사람과의 상호 작용 (4)"
+    },
+    {
+      "id": "ai-ml",
+      "weight": 0.069,
+      "evidence": "15.5 of 225 mapped oral papers: 머신비전 및 딥러닝 (8); AI 공정 시스템 모델 및 제어 (7); 철강공정 계측, 제어, AI 기술 (7); Machine Vision and Deep Learning (5); 지능시스템응용 (4)"
+    },
+    {
+      "id": "robot-learning",
+      "weight": 0.058,
+      "evidence": "13 of 225 mapped oral papers: 강화학습 및 학습 기반 로봇 제어 (11); 농업 및 건설로봇 연구회 (4)"
+    },
+    {
+      "id": "automation",
+      "weight": 0.056,
+      "evidence": "12.5 of 225 mapped oral papers: 산업 시스템 및 응용 기술 (11); AI 공정 시스템 모델 및 제어 (7); 철강공정 계측, 제어, AI 기술 (7)"
+    },
+    {
+      "id": "autonomy",
+      "weight": 0.053,
+      "evidence": "12 of 225 mapped oral papers: 위치 추정 및 자율 항법 (12); 지능형 자율이동 시스템 (12)"
+    },
+    {
+      "id": "legged-humanoid",
+      "weight": 0.053,
+      "evidence": "12 of 225 mapped oral papers: 휴머노이드 및 보행 제어 (12)"
+    },
+    {
+      "id": "estimation",
+      "weight": 0.051,
+      "evidence": "11.5 of 225 mapped oral papers: 산업 시스템 및 응용 기술 (11); 제어 시스템 응용 (7); 항법유도제어 기술 및 응용 (5)"
+    },
+    {
+      "id": "perception",
+      "weight": 0.049,
+      "evidence": "11 of 225 mapped oral papers: Machine Vision and Deep Learning (10); 머신비전 및 딥러닝 (8); 지능시스템응용 (4)"
+    },
+    {
+      "id": "slam",
+      "weight": 0.049,
+      "evidence": "11 of 225 mapped oral papers: 위치 추정 및 자율 항법 (12); Machine Vision and Deep Learning (5); 항법유도제어 기술 및 응용 (5)"
+    },
+    {
+      "id": "autonomous-vehicles",
+      "weight": 0.038,
+      "evidence": "8.5 of 225 mapped oral papers: 자율주행 및 차량 시스템 (11); 지능형 자율이동 시스템 (6)"
+    },
+    {
+      "id": "manipulation",
+      "weight": 0.027,
+      "evidence": "6 of 225 mapped oral papers: 그리퍼 및 매니퓰레이션 메커니즘 (8); 농업 및 건설로봇 연구회 (4)"
+    },
+    {
+      "id": "hri",
+      "weight": 0.024,
+      "evidence": "5.5 of 225 mapped oral papers: 가이드 독: 시각장애인 길 안내 로봇 이동지능 (7); 지능형 이동 로봇과 사람과의 상호 작용 (4)"
+    },
+    {
+      "id": "mechatronics",
+      "weight": 0.024,
+      "evidence": "5.5 of 225 mapped oral papers: 비선형 제어 및 모터/구동기 제어 (11)"
+    }
+  ],
+  "top_terms": [
+    "exoskeleton and rehabilitation robots",
+    "fire and disaster response robots",
+    "reinforcement-learning-based robot control",
+    "humanoid and legged locomotion control",
+    "steel-process measurement, control and AI",
+    "localization and autonomous navigation",
+    "guide-dog robots for the visually impaired",
+    "vision-language navigation and spatial intelligence",
+    "AI process-system modelling (batteries, chemical processes)",
+    "medical and micro robots"
+  ],
+  "sources": [
+    "https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp",
+    "https://web.archive.org/web/20260817161323/https://sigongji26a.icros.org/admin/proceedings/TableOfContents_web_2.asp",
+    "https://2026.icros.org/?page_id=49",
+    "https://2026.icros.org/"
+  ],
+  "retrieved": "2026-12-14"
+}

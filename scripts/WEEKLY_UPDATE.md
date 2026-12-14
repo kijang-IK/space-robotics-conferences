@@ -20,7 +20,24 @@ Check, for **every** conference in `data/conferences/`:
   often extend by 1–3 weeks — the final extended date is the one we store),
 - whether `official_url` or the edition `source` URL now redirects or 404s and has a new home.
 
-Prioritise conferences whose deadline is within the next 60 days or still unannounced.
+Prioritise conferences whose deadline is within the next 60 days or still unannounced — but
+**do not stop after the priority ones.** Every file in `data/conferences/` must appear in the log's
+coverage table (section 3) with one of: `changed`, `checked, no change`, `no new info on site`, or
+`could not open (<reason>)`. A run that leaves conferences out is incomplete. If a site fails,
+try its other pages (key dates, call for papers) and a web search before marking it.
+
+### Korean domestic conferences (`"scope": "domestic"`)
+
+- Sources are the society sites, not web search (domestic deadlines are rarely indexed):
+  KSAS `https://ksas.or.kr/Conference/ConferenceList.asp?AC=0`, KROS `https://kros.org/Conference/ConferenceList.asp?AC=0`,
+  SASE `https://www.sase.or.kr/`, ICROS `http://www.icros.org/`, plus each file's `official_url` / edition `source`.
+- These pages are EUC-KR. If WebFetch returns garbled text, use
+  `curl -s -L <url> | node -e "let b=[];process.stdin.on('data',d=>b.push(d)).on('end',()=>console.log(new TextDecoder('euc-kr').decode(Buffer.concat(b)).replace(/<[^>]+>/g,' ')))"`.
+- **Rate limit:** kros.org, sase.or.kr, icros.org and ksas.or.kr blocked our IP after 25–35 quick requests. Open at most
+  ~5 pages per society per run, one at a time, at least 10 seconds apart (`sleep 10`). Start from the society's current
+  conference list; only open an edition page when the list shows something new.
+- Deadlines are KST and are extended often. Store the final date in `abstract_deadline`; when you
+  change it because of an extension, keep the first announced date in `original_deadline`.
 
 ## 2. Rules for editing data
 
@@ -57,8 +74,8 @@ node scripts/build.js
 ```
 
 Write `data/verification/updates/YYYY-MM-DD.md` (the run date) listing every change as a table
-(conference, year, field, old, new, source) plus "checked, no change" for conferences you
-verified, and anything you could not confirm. If nothing changed, still write the file and say so.
+(conference, year, field, old, new, source), then a **coverage table with one row per conference file**
+(id, result, URL opened), and anything you could not confirm. If nothing changed, still write the file and say so.
 
 Then commit and push to `main`:
 

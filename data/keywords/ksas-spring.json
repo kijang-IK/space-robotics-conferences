@@ -1,0 +1,360 @@
+{
+  "id": "ksas-spring",
+  "edition_analyzed": 2026,
+  "method": "program-sessions",
+  "method_note": "Domestic-program mapping, lower confidence than the international files: session titles are Korean, the meeting is a broad aerospace society meeting, and many sessions are Organized Sessions (OS) tied to national R&D projects, so OS sessions and mixed sessions were mapped after reading their paper titles. Source: KSAS 2026 spring meeting (Jeju Shinhwa World, Mar 31-Apr 3, 2026) program PDF \"춘계학술대회 프로그램 v8 (2026-03-24)\" linked from the conference's program page; the page calls it a draft to be updated, and the final version was not retrieved. Counted 108 topical oral sessions (616 papers; session codes WA1-FB10 plus TC6). Weights are paper-weighted: each session's papers are split equally across at most 2 keywords; weight = papers mapped / 599. Excluded: the overseas invited special session (2 talks), the women's career session, 384 posters in 15 division blocks (per the call, posters include late-arriving oral requests, so poster blocks are not purely topical), plenary talks, workshops and policy forums. 3 sessions had no taxonomy equivalent and were left out of the denominator: 항공우주 시험평가 2 (5); 항공우주 시험평가 3 (5); OS: 항공우주개발역사 (7). Mixed session '항공우주정보 AI 활용 2 / 항공우주 시험평가 1' mapped to ai-ml only. Rotorcraft/eVTOL (수직이착륙기 체계) and certification sessions mapped to aircraft-design; K-UAM/UATM/vertiport sessions to air-transport; missile guidance and flight-control sessions to flight-dynamics. Keywords below 0.02 omitted (flight-dynamics 0.019, air-propulsion 0.019, trajectory 0.019, earth-obs 0.018, control-theory 0.015, multi-robot 0.015, space-comm 0.014, osam 0.013, motion-planning 0.01, phm 0.01, space-propulsion 0.009, perception 0.008, foundation-models 0.008, space-science 0.005, rovers 0.004, education 0.003); listed weights sum to 0.809. Space-robotics content is small: one lunar-rover OS (5 papers) and in-orbit servicing/manufacturing OS (8 papers); deployable-structures appears only as single papers inside structures sessions.",
+  "tracks": [
+    {
+      "name": "유도 항법 제어",
+      "sessions": 12,
+      "papers": 69,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "구조 및 재료",
+      "sessions": 7,
+      "papers": 42,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "공기역학 및 응용",
+      "sessions": 6,
+      "papers": 35,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "수직이착륙기 체계",
+      "sessions": 5,
+      "papers": 30,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: K-UAM 안전운용",
+      "sessions": 5,
+      "papers": 29,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "무인기 체계",
+      "sessions": 5,
+      "papers": 28,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "항공우주전자",
+      "sessions": 4,
+      "papers": 22,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "미래항공교통",
+      "sessions": 3,
+      "papers": 18,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "비행체 설계 및 인증",
+      "sessions": 2,
+      "papers": 18,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "우주 탐사",
+      "sessions": 3,
+      "papers": 18,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "우주임무운영",
+      "sessions": 3,
+      "papers": 18,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "인공위성 체계",
+      "sessions": 3,
+      "papers": 17,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 유무인복합 공중전투체계 핵심기술",
+      "sessions": 3,
+      "papers": 16,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 우주안보",
+      "sessions": 3,
+      "papers": 16,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "항공우주정책",
+      "sessions": 3,
+      "papers": 15,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 스페이스파이오니어사업",
+      "sessions": 2,
+      "papers": 12,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 미래항공교통 표준화",
+      "sessions": 2,
+      "papers": 12,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 능동제어위성",
+      "sessions": 2,
+      "papers": 12,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: Space-K 재사용 발사체 핵심 기술 개발",
+      "sessions": 2,
+      "papers": 11,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "추진",
+      "sessions": 2,
+      "papers": 11,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "항공우주정보 AI 활용",
+      "sessions": 2,
+      "papers": 11,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 친환경 미래 비행체 선행연구",
+      "sessions": 2,
+      "papers": 11,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 국방무인기드론",
+      "sessions": 2,
+      "papers": 11,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 우주상황인식",
+      "sessions": 2,
+      "papers": 11,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 한국형 UAM 실증사업 및 핵심기술연구",
+      "sessions": 2,
+      "papers": 10,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "항공우주 시험평가",
+      "sessions": 2,
+      "papers": 10,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 초저궤도 SAR 위성 기술",
+      "sessions": 2,
+      "papers": 10,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 에이전트에서 물리정보 AI 까지 : 항공우주시스템으로의 활용",
+      "sessions": 2,
+      "papers": 10,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 우주서비스 및 제조",
+      "sessions": 2,
+      "papers": 8,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 항공우주개발역사",
+      "sessions": 1,
+      "papers": 7,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 故 박 철 교수님 추모",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 저궤도통신위성기술",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 미래항공기를 위한 친환경 하이브리드 전기추진시스템",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 우주항공 기술사업화",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 생체모방형 무인비행체 기술",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 미래항행교통안전연구",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: SUCA 운용 기술",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 금성탐사 / 관측",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 정지궤도 기상, 우주기상위성 개발현황",
+      "sessions": 1,
+      "papers": 6,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 달 탐사 로버",
+      "sessions": 1,
+      "papers": 5,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 데이터기반 ATM 기술개발",
+      "sessions": 1,
+      "papers": 5,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    },
+    {
+      "name": "OS: 버티포트 FATO 영상감시시스템",
+      "sessions": 1,
+      "papers": 4,
+      "url": "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf"
+    }
+  ],
+  "keywords": [
+    {
+      "id": "air-transport",
+      "weight": 0.123,
+      "evidence": "73.5 of 599 mapped oral papers: 미래항공교통 - UATM/ATM (6); 미래항공교통 - AAM 기체 운용 (6); 미래항공교통 - AAM 운항 / 교통 관리 (6); OS: 미래항공교통 표준화 1 (6); OS: 미래항공교통 표준화 2 (6); OS: K-UAM 안전운용 ( 항행 , 교통관리 ) (6); OS: K-UAM 안전운용 ( 버티포트 운용 · 지원 ) (6); OS: 미래항행교통안전연구 (6); +8 more"
+    },
+    {
+      "id": "aircraft-design",
+      "weight": 0.108,
+      "evidence": "64.5 of 599 mapped oral papers: 비행체 설계 및 인증 - 감항인증 제도 및 정책 연구 (9); 비행체 설계 및 인증 - 신기술 및 미래형 항공기 설계 · 인증 연구 (9); 수직이착륙기체계 - 동축 반전형 회전익기 (6); 수직이착륙기체계 - 설계해석 기법 (6); 수직이착륙기체계 - 안전 & 최적설계 (6); 수직이착륙기체계 - 공력 & 소음 (3); 수직이착륙기체계 - 틸트로터 & eVTOL (3); OS: K-UAM 안전운용 ( 항공기 시범인증 및 적합성 입증 Ⅱ ) (3); +7 more"
+    },
+    {
+      "id": "uav",
+      "weight": 0.084,
+      "evidence": "50.5 of 599 mapped oral papers: OS: 국방무인기드론 2 (6); 무인기 체계 - 무인기 요소기술 (5); OS: 국방무인기드론 1 (5); 공기역학 및 응용 - 드론 및 회전익 비행체 공력 해석 (3); 항공우주전자 - 자율 지능 및 무인기 제어 시스템 (3); 유도 항법 제어 - 무인기 편대 협업 기술 (3); 무인기 체계 - 군집 · 분산 자율운용 및 임무체계 (3); 무인기 체계 - 자율임무 수행 및 비행검증 (3); +7 more"
+    },
+    {
+      "id": "structures",
+      "weight": 0.07,
+      "evidence": "42 of 599 mapped oral papers: 구조 및 재료 - 재료 / 공정 / 시험 (6); 구조 및 재료 - 복합재 (6); 구조 및 재료 - 위성 / 발사체 (6); 구조 및 재료 - 구조해석 I (6); 구조 및 재료 - 구조해석 II (6); 구조 및 재료 - 시험 / 설계 (6); 구조 및 재료 - 구조건전성 / 충돌 (6)"
+    },
+    {
+      "id": "aerodynamics",
+      "weight": 0.063,
+      "evidence": "38 of 599 mapped oral papers: 공기역학 및 응용 - 극초음속 및 희박유동 (6); 공기역학 및 응용 - 풍동시험 및 시험기술 (6); 공기역학 및 응용 - 수치기법 및 유동 모델링 (6); OS: 故 박 철 교수님 추모 (6); 공기역학 및 응용 - 열유동 및 결빙 현상 해석 (5); 공기역학 및 응용 - 드론 및 회전익 비행체 공력 해석 (3); 공기역학 및 응용 - 발사체 및 고속 비행체 공력 해석 (3); 수직이착륙기체계 - 공력 & 소음 (3)"
+    },
+    {
+      "id": "space-systems",
+      "weight": 0.062,
+      "evidence": "37 of 599 mapped oral papers: OS: 스페이스파이오니어사업 1 (6); 우주임무운영 - 우주임무 (6); 인공위성 체계 - 위성체계 및 임무 (5); 인공위성 체계 - 위성제어 및 설계 (3); OS: 스페이스파이오니어사업 2 / 유도항법제어 - 항법 및 센서 모델링 (3); OS: 저궤도통신위성기술 (3); 우주임무운영 - 임무설계 (3); OS: 우주안보 2 (3); +2 more"
+    },
+    {
+      "id": "exploration",
+      "weight": 0.039,
+      "evidence": "23.5 of 599 mapped oral papers: 우주 탐사 1 (6); 우주 탐사 2 (6); 우주 탐사 3 (6); OS: 금성탐사 / 관측 (3); OS: 달 탐사 로버 (2.5)"
+    },
+    {
+      "id": "launch",
+      "weight": 0.038,
+      "evidence": "22.5 of 599 mapped oral papers: OS: Space-K 재사용 발사체 핵심 기술 개발 1 (6); OS: Space-K 재사용 발사체 핵심 기술 개발 2 (5); 공기역학 및 응용 - 발사체 및 고속 비행체 공력 해석 (3); 추 진 - 발사체 및 로켓추진 (3); 유도 항법 제어 - 재사용 발사체 하강 / 재진입 유도 (3); 추 진 - Invited Session, 우주탐사추진 / 우주수송체계 – 재진입 비행체 운용 기술 (2.5)"
+    },
+    {
+      "id": "ai-ml",
+      "weight": 0.036,
+      "evidence": "21.5 of 599 mapped oral papers: 항공우주정보 AI 활용 1 (6); 항공우주정보 AI 활용 2 / 항공우주 시험평가 1 (5); 유도 항법 제어 - 학습 기반 경로설계 / 유도 (3); OS: 데이터기반 ATM 기술개발 (2.5); OS: 에이전트에서 물리정보 AI 까지 : 항공우주시스템으로의 활용 1 (2.5); OS: 에이전트에서 물리정보 AI 까지 : 항공우주시스템으로의 활용 2 (2.5)"
+    },
+    {
+      "id": "spacecraft-gnc",
+      "weight": 0.035,
+      "evidence": "21 of 599 mapped oral papers: OS: 능동제어위성 1 (6); OS: 능동제어위성 2 (6); 인공위성 체계 - 위성제어 및 설계 (3); 유도 항법 제어 - 상대항법 / 랑데부 / 비협조 추정 (3); OS: 우주안보 2 (3)"
+    },
+    {
+      "id": "space-policy",
+      "weight": 0.03,
+      "evidence": "18 of 599 mapped oral papers: OS: 우주항공 기술사업화 (6); 항공우주정책 - 기획 · 관리와 산업 혁신 (6); OS: 우주안보 3 (4); 항공우주정책 - 우주 법 · 국제협력과 인력양성 (2)"
+    },
+    {
+      "id": "ssa-debris",
+      "weight": 0.028,
+      "evidence": "17 of 599 mapped oral papers: OS: 우주상황인식 1 (6); OS: 우주안보 1 (6); OS: 우주상황인식 2 (5)"
+    },
+    {
+      "id": "estimation",
+      "weight": 0.027,
+      "evidence": "16 of 599 mapped oral papers: 유도 항법 제어 - 항법 및 정보 융합 (5); OS: 스페이스파이오니어사업 2 / 유도항법제어 - 항법 및 센서 모델링 (3); 유도 항법 제어 - 상대항법 / 랑데부 / 비협조 추정 (3); 유도 항법 제어 - 비행체 상태추정 및 인식 기술 (2.5); 무인기 체계 - 항법 및 HMI (2.5)"
+    },
+    {
+      "id": "avionics",
+      "weight": 0.023,
+      "evidence": "13.5 of 599 mapped oral papers: 항공우주전자 - 항공우주 하드웨어 설계 및 신뢰성 분석 (5); 항공우주전자 - 자율 지능 및 무인기 제어 시스템 (3); 항공우주전자 - 우주 탐사 , 위성 및 안테나 시스템 기술 (3); 항공우주전자 - 탑재 소프트웨어 및 통신 데이터 최적화 (2.5)"
+    },
+    {
+      "id": "autonomy",
+      "weight": 0.023,
+      "evidence": "14 of 599 mapped oral papers: 유도 항법 제어 - 경로계획 / 충돌회피 및 안전기동 (3); 무인기 체계 - 자율임무 수행 및 비행검증 (3); OS: 유무인복합 공중전투체계 핵심기술 2 (3); OS: 유무인복합 공중전투체계 핵심기술 1 (2.5); OS: 유무인복합 공중전투체계 핵심기술 3 (2.5)"
+    },
+    {
+      "id": "smallsat",
+      "weight": 0.02,
+      "evidence": "12 of 599 mapped oral papers: 인공위성 체계 - 초소형 / 큐브위성 (6); 우주임무운영 - 초소형위성 (6)"
+    }
+  ],
+  "top_terms": [
+    "urban air mobility (K-UAM) operations and certification",
+    "vertiport operations",
+    "manned-unmanned teaming air combat",
+    "space situational awareness and space security",
+    "reusable launch vehicles (Space-K)",
+    "eVTOL and coaxial rotorcraft design",
+    "VLEO SAR satellites",
+    "LLM agents and physics-informed AI for aerospace design",
+    "hybrid-electric propulsion for future aircraft",
+    "on-orbit servicing and in-space manufacturing"
+  ],
+  "sources": [
+    "https://ksas.or.kr/UploadData/Editor/Conference/202603/4AB4FADC257C43CF9EF56C67750BD96F.pdf",
+    "https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20251202&CpPage=1323",
+    "https://web.archive.org/web/20260719181645/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20251202&CpPage=1323"
+  ],
+  "retrieved": "2026-12-14"
+}
