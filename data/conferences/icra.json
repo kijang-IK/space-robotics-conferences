@@ -135,13 +135,13 @@
       "start_date": "2021-05-30",
       "end_date": "2021-06-05",
       "abstract_deadline": "2020-10-31",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/event/1908-icra-2021-call-for-papers-deadline",
+      "source": "https://web.archive.org/web/20201024092858/https://www.ieee-ras.org/about-ras/ras-calendar/event/1908-icra-2021-call-for-papers-deadline",
       "format": "hybrid",
       "extra_sources": [
         "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/",
         "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/icra.yml"
       ],
-      "notes": "Hybrid event. RA-L with ICRA option due 2020-10-15 (IEEE RAS calendar via search). Shifted later than usual due to COVID-19.",
+      "notes": "Hybrid event. RA-L with ICRA option due 2020-10-15 (IEEE RAS calendar via search). Shifted later than usual due to COVID-19. Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/event/1908-icra-2021-call-for-papers-deadline is offline; replaced with a Wayback snapshot from around that edition.",
       "continent": "Asia"
     },
     {

@@ -54,8 +54,9 @@
       "start_date": "2016-08-19",
       "end_date": "2016-08-22",
       "abstract_deadline": null,
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20220117031208/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence",
+      "continent": "Asia",
+      "notes": "Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2017,
@@ -114,8 +115,9 @@
       "start_date": "2021-07-12",
       "end_date": "2021-07-14",
       "abstract_deadline": "2021-03-31",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/2012-ur-2021-call-for-papers-deadline",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20210306072150/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/2012-ur-2021-call-for-papers-deadline",
+      "continent": "Asia",
+      "notes": "Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/2012-ur-2021-call-for-papers-deadline is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2022,
@@ -126,12 +128,12 @@
       "start_date": "2022-07-04",
       "end_date": "2022-07-06",
       "abstract_deadline": "2022-02-18",
-      "source": "https://2022.ubiquitousrobots.org/",
+      "source": "https://web.archive.org/web/20220526194136/http://2022.ubiquitousrobots.org/",
       "continent": "Asia",
       "extra_sources": [
         "https://research.com/conference/19th-international-conference-on-ubiquitous-robots-ur-2022"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2022-02-18 (paper deadline extended to Feb 18, 2022, official 2022.ubiquitousrobots.org)."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2022-02-18 (paper deadline extended to Feb 18, 2022, official 2022.ubiquitousrobots.org). Link check 2026-12-14: original source https://2022.ubiquitousrobots.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2023,
@@ -142,12 +144,12 @@
       "start_date": "2023-06-25",
       "end_date": "2023-06-28",
       "abstract_deadline": "2023-02-18",
-      "source": "https://2023.ubiquitousrobots.org/",
+      "source": "https://web.archive.org/web/20230531231835/http://2023.ubiquitousrobots.org/",
       "continent": "North America",
       "extra_sources": [
         "https://www.proceedings.com/70202.html"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2023-02-18 (regular/WIP papers, extended from Feb 1, official 2023.ubiquitousrobots.org)."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2023-02-18 (regular/WIP papers, extended from Feb 1, official 2023.ubiquitousrobots.org). Link check 2026-12-14: original source https://2023.ubiquitousrobots.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2024,
@@ -158,12 +160,12 @@
       "start_date": "2024-06-24",
       "end_date": "2024-06-27",
       "abstract_deadline": "2024-02-02",
-      "source": "https://2024.ubiquitousrobots.org/call-for-papers/",
+      "source": "https://web.archive.org/web/20240419162222/https://2024.ubiquitousrobots.org/call-for-papers/",
       "continent": "North America",
       "extra_sources": [
         "https://www.proceedings.com/75390.html"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2024-02-02 (regular paper & WIP submission, official UR 2024 call for papers; no extension shown)."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2024-02-02 (regular paper & WIP submission, official UR 2024 call for papers; no extension shown). Link check 2026-12-14: original source https://2024.ubiquitousrobots.org/call-for-papers/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2025,
@@ -174,12 +176,12 @@
       "start_date": "2025-06-30",
       "end_date": "2025-07-02",
       "abstract_deadline": "2025-03-08",
-      "source": "https://2025.ubiquitousrobots.org/",
+      "source": "https://web.archive.org/web/20250522084135/https://2025.ubiquitousrobots.org/",
       "continent": "North America",
       "extra_sources": [
         "https://www.massrobotics.org/event/the-22nd-international-conference-on-ubiquitous-robots/"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2025-03-08 (regular papers & WIP, extended from Feb 14, official 2025.ubiquitousrobots.org)."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2025-03-08 (regular papers & WIP, extended from Feb 14, official 2025.ubiquitousrobots.org). Link check 2026-12-14: original source https://2025.ubiquitousrobots.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2026,

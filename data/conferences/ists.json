@@ -54,8 +54,9 @@
       "start_date": "2017-06-03",
       "end_date": "2017-06-09",
       "abstract_deadline": null,
-      "source": "https://www.city.matsuyama.ehime.jp/shisei/keikaku/ists-ehime-matsuyama.files/istshoukoku1.pdf",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20190921133231/https://www.city.matsuyama.ehime.jp/shisei/keikaku/ists-ehime-matsuyama.files/istshoukoku1.pdf",
+      "continent": "Asia",
+      "notes": "Link check 2026-12-14: original source https://www.city.matsuyama.ehime.jp/shisei/keikaku/ists-ehime-matsuyama.files/istshoukoku1.pdf is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2019,

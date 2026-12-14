@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>우주·로봇 학회 마감 일정</title>
-<meta name="description" content="우주·로봇 분야 주요 국제학회의 마감일, 남은 기간, 과거 일정과 다음 마감 예측, 발표 키워드를 한곳에서 확인하세요.">
+<meta name="description" content="우주·로봇 분야 주요 국제학회와 국내 학술대회의 마감일, 남은 기간, 과거 일정과 다음 마감 예측, 발표 키워드를 한곳에서 확인하세요.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="우주·로봇 학회 마감 일정">
-<meta property="og:description" content="IAC, ICRA, IROS, SciTech, IEEE Aerospace, ECSSMET 등 우주·로봇 주요 학회의 마감까지 남은 기간, 과거 일정과 다음 마감 예측, 발표 키워드. 모든 값에 출처 링크.">
+<meta property="og:description" content="IAC, ICRA, IROS, SciTech 등 국제학회와 한국항공우주학회·한국로봇학회 등 국내 학술대회의 마감까지 남은 기간, 과거 일정과 다음 마감 예측, 발표 키워드. 모든 값에 출처 링크.">
 <meta property="og:url" content="https://kijang-ik.github.io/space-robotics-conferences/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -152,6 +152,24 @@ svg.i { width: 15px; height: 15px; flex: none; vertical-align: -2px; fill: none;
 .sdot:hover, .sdot:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
 .stoday { position: absolute; top: 0; bottom: 0; border-left: 1.5px solid var(--primary); }
 .stoday span { position: absolute; bottom: 4px; left: 4px; font-size: 12px; color: var(--primary); font-weight: 700; white-space: nowrap; }
+
+/* ---------- scope switch (international / domestic) ---------- */
+.scope-wrap { padding-top: 24px; }
+.scope { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; max-width: 680px; padding: 4px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; }
+.scope button { font: inherit; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 10px; border: 0; border-radius: 10px; background: none; color: var(--muted); cursor: pointer; }
+.scope button b { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; }
+.scope button small { font-size: 12.5px; }
+.scope button:hover { color: var(--ink); }
+.scope button[aria-checked="true"] { background: var(--primary); color: var(--surface); box-shadow: var(--shadow); }
+.scope button[aria-checked="true"] small { color: var(--surface); opacity: 0.85; }
+.scope.mini { display: inline-grid; grid-template-columns: repeat(3, auto); justify-content: start; flex: 0 0 auto; width: max-content; max-width: none; padding: 3px; border-radius: 10px; }
+.scope.mini button { flex-direction: row; padding: 5px 10px; border-radius: 7px; }
+.scope.mini button b { font-size: 14px; font-weight: 700; }
+.scope.mini button small { display: none; }
+.sbadge { font-weight: 700; border-radius: 4px; padding: 0 5px; font-size: 12px; }
+.sbadge.dom { color: #fff; background: #c2410c; }
+.sbadge.intl { color: var(--primary); background: var(--primary-soft); }
+@media (max-width: 560px) { .scope button { padding: 10px 4px; } .scope button b { font-size: 15px; } .scope button small { font-size: 11px; } }
 
 /* ---------- toolbar ---------- */
 .toolbar { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--page) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); margin-top: 24px; }
@@ -371,6 +389,7 @@ footer { color: var(--muted); font-size: 13px; padding: 24px 0 40px; border-top:
 </head>
 <body>
 <header class="top">
+  <div class="wrap scope-wrap"><div class="scope" id="scope" role="radiogroup" aria-label="학회 범위 선택"></div></div>
   <div class="wrap top-grid">
     <div>
       <div class="brand">학회 런치 윈도우</div>
@@ -409,6 +428,7 @@ footer { color: var(--muted); font-size: 13px; padding: 24px 0 40px; border-top:
 <div class="toolbar">
   <div class="wrap">
     <div class="tb">
+      <div class="scope mini" id="scope-mini" role="radiogroup" aria-label="학회 범위"></div>
       <label class="search"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
         <input type="search" id="q" placeholder="학회·도시·키워드 검색 (예: ICRA, 제주, GNC, 우주 로봇)" aria-label="학회 검색"></label>
       <div class="tabs" role="tablist" id="tabs">
@@ -587,6 +607,8 @@ const isSoon = (d) => d != null && d >= 0 && d <= SOON;
 const isDom = (c) => c.scope === 'domestic';
 // Domestic (Korean) deadlines close at 23:59 KST, international ones at 23:59 AoE.
 const deadEnd = (x) => Date.parse(`${x.date}T23:59:59${isDom(x.c) ? '+09:00' : '-12:00'}`);
+const inScopeOf = (scope, c) => scope === 'all' || (scope === 'dom') === isDom(c);
+const scopeBadge = (c) => h('span', { class: `sbadge ${isDom(c) ? 'dom' : 'intl'}` }, isDom(c) ? '국내' : '국제');
 const catLabel = (c) => (isDom(c) ? `${CAT[c.category]} · 국내` : CAT[c.category]);
 const addDays = (v, n) => { const d = new Date(`${v}T00:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const ymd = (v) => v.split('-').map(Number);
@@ -698,12 +720,13 @@ ENTRIES.sort((a, b) => a.date.localeCompare(b.date) || a.c.short_name.localeComp
 // ---------- state ----------
 const VIEWS = ['board', 'calendar', 'history', 'table', 'topics', 'venues'];
 const state = {
-  view: store.get('lw-view', 'board'), q: '', cats: new Set(CAT_ORDER), scope: 'all', past: false, starOnly: false, kw: null,
+  view: store.get('lw-view', 'board'), q: '', cats: new Set(CAT_ORDER), scope: store.get('lw-scope', 'all'), past: false, starOnly: false, kw: null,
   stars: new Set(store.get('lw-stars', [])), picks: new Set(store.get('lw-picks', [])),
   sort: { key: 'deadline', dir: 1 }, vsort: { key: 'year', dir: -1 }, heatSort: null, open: new Set(), hopen: new Set(),
   list: null, focus: null,
 };
 if (!VIEWS.includes(state.view)) state.view = 'board';
+if (!['all', 'intl', 'dom'].includes(state.scope)) state.scope = 'all';
 const theme = store.get('lw-theme', null);
 if (theme) document.documentElement.dataset.theme = theme;
 (() => {
@@ -714,7 +737,9 @@ if (theme) document.documentElement.dataset.theme = theme;
   if (P.get('q')) state.q = P.get('q');
   const cats = csv('cat').filter((k) => CAT[k]);
   if (cats.length) state.cats = new Set(cats);
+  // A shared link states its scope; without one it means "all", whatever this visitor last picked.
   if (['dom', 'intl'].includes(P.get('scope'))) state.scope = P.get('scope');
+  else if ([...P.keys()].length) state.scope = 'all';
   if (P.get('past') === '1') state.past = true;
   if (KW[P.get('kw')]) { state.kw = P.get('kw'); state.heatSort = state.kw; }
   const picks = csv('picks').filter((k) => KW[k]);
@@ -762,7 +787,7 @@ async function shareLink(url, title) {
 function matchConf(c, ignoreCat) {
   const q = state.q.trim().toLowerCase();
   return (ignoreCat || state.cats.has(c.category)) &&
-    (ignoreCat || state.scope === 'all' || (state.scope === 'dom') === isDom(c)) &&
+    inScopeOf(state.scope, c) &&
     (!state.starOnly || state.stars.has(c.id)) &&
     (!state.list || state.list.has(c.id)) &&
     (!q || q.split(/\s+/).every((t) => c.hay.includes(t))) &&
@@ -827,11 +852,8 @@ function renderFilters() {
       render();
     })));
   });
-  const scopeChip = (k, label) => chip(state.scope === k, label, base.filter((c) => isDom(c) === (k === 'dom')).length, () => { state.scope = state.scope === k ? 'all' : k; render(); });
-  const scopes = base.some(isDom) || state.scope !== 'all' ? h('span', { class: 'fgroup' }, h('em', null, '범위'), scopeChip('intl', '국제'), scopeChip('dom', '국내')) : null;
   document.getElementById('filters').replaceChildren(...[
     ...groups,
-    scopes,
     h('span', { class: 'vsep' }),
     chip(state.starOnly, '★ 내 학회', state.stars.size, () => { state.starOnly = !state.starOnly; render(); }),
     chip(state.past, '지난 마감 포함', null, () => { state.past = !state.past; render(); }),
@@ -868,18 +890,29 @@ document.getElementById('ics-btn').addEventListener('click', () => {
 });
 
 // ---------- header ----------
+const SCOPES = [['all', '전체', '국제 + 국내'], ['intl', '국제학회', '해외·국제 학술대회'], ['dom', '국내 학술대회', '한국 학회 정기 학술대회']];
+function setScope(k) { state.scope = k; store.set('lw-scope', k); render(); }
+function renderScope() {
+  const n = (k) => DATA.conferences.filter((c) => inScopeOf(k, c)).length;
+  for (const [id, mini] of [['scope', false], ['scope-mini', true]]) {
+    document.getElementById(id).replaceChildren(...SCOPES.map(([k, label, sub]) => h('button', { type: 'button', role: 'radio', 'aria-checked': String(state.scope === k), onclick: () => setScope(k) },
+      h('b', null, mini ? label.replace(' 학술대회', '') : label), h('small', null, `${sub} · ${n(k)}곳`))));
+  }
+}
+const scopedEntries = () => ENTRIES.filter((x) => inScopeOf(state.scope, x.c));
 function renderStats() {
-  const up = ENTRIES.filter((x) => x.date >= TODAY);
+  const up = scopedEntries().filter((x) => x.date >= TODAY);
+  const confs = DATA.conferences.filter((c) => inScopeOf(state.scope, c));
   const stat = (b, t) => h('div', { class: 'stat' }, h('b', null, b), h('span', null, t));
   document.getElementById('stats').replaceChildren(
-    stat(DATA.conferences.length, '학회'), stat(up.length, '다가오는 마감'),
+    stat(confs.length, '학회'), stat(up.length, '다가오는 마감'),
     stat(up.filter((x) => days(x.date, TODAY) <= SOON).length, '30일 이내'),
-    stat(DATA.conferences.filter((c) => c.pred && c.pred.date && !c.pred.irregular).length, '다음 마감 예상'));
+    stat(confs.filter((c) => c.pred && c.pred.date && !c.pred.irregular).length, '다음 마감 예상'));
   document.getElementById('next-ref').textContent = `AoE 기준 (국내 학회 KST) · 자료 확인 ${kdate(DATA.asOf, true)}`;
 }
 function renderNext() {
   const nowMs = Date.now();
-  const next = ENTRIES.filter((x) => deadEnd(x) > nowMs).slice(0, 4);
+  const next = scopedEntries().filter((x) => deadEnd(x) > nowMs).slice(0, 4);
   const box = document.getElementById('next-list');
   if (!next.length) { box.replaceChildren(h('p', { class: 'sub' }, '예정된 마감이 없습니다.')); return; }
   box.replaceChildren(...next.map((x) => {
@@ -895,7 +928,7 @@ function renderNext() {
 }
 setInterval(renderNext, 1000);
 function updateTitle() {
-  const nxt = ENTRIES.find((x) => deadEnd(x) > Date.now());
+  const nxt = scopedEntries().find((x) => deadEnd(x) > Date.now());
   document.title = nxt ? `${nxt.c.short_name} 마감 ${days(nxt.date, TODAY)}일 전 · 우주·로봇 학회 마감 일정` : '우주·로봇 학회 마감 일정';
 }
 
@@ -970,7 +1003,7 @@ function card(x) {
   const el = h('article', { class: `card mc${d < 0 ? ' past' : ''}`, id: `card-${x.key}` },
     h('div', { class: 'mc-top' },
       h('div', { style: 'min-width:0' },
-        h('div', { class: 'kicker' }, h('span', { class: 'type' }, TYPE_KO[x.type]), '·', h('span', null, catLabel(x.c))),
+        h('div', { class: 'kicker' }, scopeBadge(x.c), h('span', { class: 'type' }, TYPE_KO[x.type]), '·', h('span', null, CAT[x.c.category])),
         h('h3', null, link(`${x.c.short_name} ${x.e.year}`, homeOf(x)),
           h('button', { type: 'button', class: 'starbtn', 'aria-pressed': String(starred), 'aria-label': starred ? '내 학회에서 빼기' : '내 학회에 추가', title: '내 학회', onclick: () => toggleStar(x.c.id) }, starred ? '★' : '☆')),
         h('div', { class: 'full' }, x.c.full_name),
@@ -996,7 +1029,7 @@ function predCard(c) {
   return h('article', { class: 'card mc pc', id: `card-${c.id}-pred` },
     h('div', { class: 'mc-top' },
       h('div', { style: 'min-width:0' },
-        h('div', { class: 'kicker' }, h('span', { class: 'type' }, '예상 마감'), '·', h('span', null, catLabel(c)), '·', h('span', null, '공지 전')),
+        h('div', { class: 'kicker' }, scopeBadge(c), h('span', { class: 'type' }, '예상 마감'), '·', h('span', null, CAT[c.category]), '·', h('span', null, '공지 전')),
         h('h3', null, link(`${c.short_name} ${p.year}`, c.home),
           h('button', { type: 'button', class: 'starbtn', 'aria-pressed': String(starred), 'aria-label': starred ? '내 학회에서 빼기' : '내 학회에 추가', title: '내 학회', onclick: () => toggleStar(c.id) }, starred ? '★' : '☆')),
         h('div', { class: 'full' }, c.full_name),
@@ -1367,6 +1400,7 @@ function renderVenues(list) {
 function render() {
   hideTip();
   const list = filtered();
+  renderScope(); renderStats(); renderNext(); updateTitle();
   renderFilters();
   renderStrip(list);
   document.querySelectorAll('#tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.view === state.view)));

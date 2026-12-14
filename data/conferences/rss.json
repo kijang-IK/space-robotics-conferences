@@ -57,11 +57,11 @@
       "start_date": "2016-06-18",
       "end_date": "2016-06-22",
       "abstract_deadline": "2016-01-28",
-      "source": "https://rss2016.engin.umich.edu/callforpapers.html",
+      "source": "https://web.archive.org/web/20161115070146/http://rss2016.engin.umich.edu:80/callforpapers.html",
       "extra_sources": [
         "https://rss2016.engin.umich.edu"
       ],
-      "notes": "Workshops Jun 18-19, main conference Jun 20-22. Deadline Jan 28, 2016 AoE.",
+      "notes": "Workshops Jun 18-19, main conference Jun 20-22. Deadline Jan 28, 2016 AoE. Link check 2026-12-14: original source https://rss2016.engin.umich.edu/callforpapers.html is offline; replaced with a Wayback snapshot from around that edition.",
       "continent": "North America"
     },
     {

@@ -93,11 +93,11 @@
       "start_date": "2018-10-01",
       "end_date": "2018-10-05",
       "abstract_deadline": "2018-03-01",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/event/1143-iros-2018-call-for-papers-deadline",
+      "source": "https://web.archive.org/web/20180220011734/http://ieee-ras.org:80/about-ras/ras-calendar/event/1143-iros-2018-call-for-papers-deadline",
       "extra_sources": [
         "https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/"
       ],
-      "notes": "RA-L with IROS option deadline 2018-02-24.",
+      "notes": "RA-L with IROS option deadline 2018-02-24. Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/event/1143-iros-2018-call-for-papers-deadline is offline; replaced with a Wayback snapshot from around that edition.",
       "continent": "Europe"
     },
     {
@@ -109,12 +109,12 @@
       "start_date": "2019-11-04",
       "end_date": "2019-11-08",
       "abstract_deadline": "2019-03-01",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/event/1553-iros-2019-call-for-papers-deadline",
+      "source": "https://web.archive.org/web/20190721235418/https://www.ieee-ras.org/about-ras/ras-calendar/event/1553-iros-2019-call-for-papers-deadline",
       "extra_sources": [
         "https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/",
         "https://www.cityu.edu.hk/iros2019/about"
       ],
-      "notes": "RA-L with IROS option deadline Feb 1, 2019 extended to Feb 24, 2019.",
+      "notes": "RA-L with IROS option deadline Feb 1, 2019 extended to Feb 24, 2019. Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/event/1553-iros-2019-call-for-papers-deadline is offline; replaced with a Wayback snapshot from around that edition.",
       "continent": "Asia"
     },
     {
@@ -214,14 +214,14 @@
       "start_date": "2025-10-19",
       "end_date": "2025-10-25",
       "abstract_deadline": "2025-03-02",
-      "source": "https://www.iros25.org/",
+      "source": "https://web.archive.org/web/20250601112321/https://www.iros25.org/",
       "extra_sources": [
         "https://github.com/ccfddl/ccf-deadlines/blob/main/conference/AI/iros.yml",
         "https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros/iros-past-and-future-venues/",
         "https://iten.ieee-ies.org/past-events/2025/2025-iros-international-conference-on-intelligent-robots/",
         "https://www.vicon.com/event/iros-2025/"
       ],
-      "notes": "Deadline March 1, 2025 (UTC-8) per ccf-deadlines/ServiceNow; IEEE IES listing says March 2. Official iros25.org had an expired certificate. Cross-checked 2026-10-16: abstract_deadline changed 2025-03-01 -> 2025-03-02; official iros25.org states the contributed-paper deadline was extended to March 2, 2025 (23:59 PST) after a server breakdown.",
+      "notes": "Deadline March 1, 2025 (UTC-8) per ccf-deadlines/ServiceNow; IEEE IES listing says March 2. Official iros25.org had an expired certificate. Cross-checked 2026-10-16: abstract_deadline changed 2025-03-01 -> 2025-03-02; official iros25.org states the contributed-paper deadline was extended to March 2, 2025 (23:59 PST) after a server breakdown. Link check 2026-12-14: original source https://www.iros25.org/ is offline; replaced with a Wayback snapshot from around that edition.",
       "continent": "Asia"
     },
     {

@@ -27,17 +27,17 @@
   },
   "next_edition": {
     "year": 2027,
-    "city": null,
-    "region": null,
+    "city": "Hongcheon",
+    "region": "Gangwon",
     "country": "South Korea",
-    "venue": null,
-    "start_date": null,
-    "end_date": null,
+    "venue": "비발디파크 (Vivaldi Park)",
+    "start_date": "2027-11-09",
+    "end_date": "2027-11-12",
     "abstract_deadline": null,
     "status": "tba",
-    "source": "https://ksas.or.kr/Conference/ConferenceList.asp?AC=0",
+    "source": null,
     "continent": "Asia",
-    "notes": "Not announced as of 2026-12-14; the fall call is normally posted in July. Expect mid-November 2027 with a deadline around Sep 10-17."
+    "notes": "Dates and venue provided by the tracker maintainer on 2026-12-14; not yet confirmed on the KSAS conference list (ksas.or.kr was unreachable from our network). Submission deadline not announced."
   },
   "editions": [
     {
@@ -204,6 +204,19 @@
       "source": "https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260701",
       "continent": "Asia",
       "notes": "Call page: 제출 마감일 2026년 9월 4일 (struck through) 11일(금) \"(온라인 접수, 기한연장)\"; notice: extended to Sep 11, no further extension or late submission. Pre-registration deadline Oct 30. Retrieved 2026-12-14 (live page)."
+    },
+    {
+      "year": 2027,
+      "city": "Hongcheon",
+      "region": "Gangwon",
+      "country": "South Korea",
+      "venue": "비발디파크 (Vivaldi Park)",
+      "start_date": "2027-11-09",
+      "end_date": "2027-11-12",
+      "abstract_deadline": null,
+      "source": null,
+      "continent": "Asia",
+      "notes": "Dates and venue provided by the tracker maintainer on 2026-12-14; not yet confirmed on the KSAS conference list (ksas.or.kr was unreachable from our network). Submission deadline not announced."
     }
   ]
 }

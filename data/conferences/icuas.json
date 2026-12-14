@@ -114,8 +114,9 @@
       "start_date": "2021-06-15",
       "end_date": "2021-06-18",
       "abstract_deadline": null,
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/1962-icuas-2021",
-      "continent": "Europe"
+      "source": "https://web.archive.org/web/20210414115052/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/1962-icuas-2021",
+      "continent": "Europe",
+      "notes": "Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/1962-icuas-2021 is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2022,

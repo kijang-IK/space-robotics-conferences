@@ -113,8 +113,9 @@
       "start_date": "2021-10-12",
       "end_date": "2021-10-15",
       "abstract_deadline": "2021-06-07",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20210507001459/https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline",
+      "continent": "Asia",
+      "notes": "Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2022,
@@ -125,12 +126,12 @@
       "start_date": "2022-11-27",
       "end_date": "2022-12-01",
       "abstract_deadline": "2022-07-31",
-      "source": "https://2022.iccas.org/",
+      "source": "https://web.archive.org/web/20220524020233/http://2022.iccas.org/",
       "continent": "Asia",
       "extra_sources": [
         "https://icros.org/eng/sub/sub04_1.asp"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2022-07-31 (regular papers, extended from Jun 30, official 2022.iccas.org)."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2022-07-31 (regular papers, extended from Jun 30, official 2022.iccas.org). Link check 2026-12-14: original source https://2022.iccas.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2023,
@@ -141,12 +142,12 @@
       "start_date": "2023-10-17",
       "end_date": "2023-10-20",
       "abstract_deadline": "2023-06-30",
-      "source": "https://2023.iccas.org/",
+      "source": "https://web.archive.org/web/20230602174737/https://2023.iccas.org/",
       "continent": "Asia",
       "extra_sources": [
         "https://icros.org/eng/sub/sub04_1.asp"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2023-06-30 (initial paper submission, extended from Jun 16, official 2023.iccas.org)."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2023-06-30 (initial paper submission, extended from Jun 16, official 2023.iccas.org). Link check 2026-12-14: original source https://2023.iccas.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2024,
@@ -157,12 +158,12 @@
       "start_date": "2024-10-29",
       "end_date": "2024-11-01",
       "abstract_deadline": "2024-06-14",
-      "source": "https://2024.iccas.org/",
+      "source": "https://web.archive.org/web/20240531210415/https://2024.iccas.org/",
       "continent": "Asia",
       "extra_sources": [
         "https://icros.org/eng/sub/sub04_1.asp"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2024-06-14 (initial paper submission, extended from May 31, official 2024.iccas.org)."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2024-06-14 (initial paper submission, extended from May 31, official 2024.iccas.org). Link check 2026-12-14: original source https://2024.iccas.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2025,

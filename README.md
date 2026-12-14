@@ -18,7 +18,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?scope=dom`](https://kijang-ik.github.io/space-robotics-conferences/?scope=dom) | 국내 학술대회만 보기 (`intl` = 국제학회만) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-12-14** · 학회 47개 conferences · 개최 기록 478건 editions  
+> **기준일 / As of: 2026-12-14** · 학회 47개 conferences · 개최 기록 481건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -118,9 +118,9 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 |---|---|---|---|---|---|---|
 | [ICROS 학술대회](https://2027.icros.org/)<br><sub>제어로봇시스템학회 학술대회</sub> | annual<br><sub>June-July (since 2020; May in 2015 and 2017-2019, March in 2016)</sub> | 2-page paper (Korean or English) submitted online through the society's submission system… | Late April / early May for the June-July editions (first announced in the second half of … | 2027 Goseong, South Korea<br><sub>2027-06-30 ~ 07-03</sub> | 2027-04-25 | OPEN |
 | [KRoC](https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260604&B_CATE=BBC1)<br><sub>한국로봇종합학술대회</sub> | annual<br><sub>February (January-February 2016-2019 and 2023-2027; moved to August 2020 and May 2021-2022)</sub> | Short paper (1-2 pages) plus a 1-page digest for poster/teaser presentation (2017-2019 CF… | Early-to-late November of the previous year for February editions (initial date about 3 m… | 2027 Hongcheon, South Korea<br><sub>2027-02-14 ~ 02-17</sub> | 2026-11-26 | CLOSED |
-| [KSAS 우주](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 우주학술대회</sub> | annual (since 2023; the 2023 edition was announced as the 1st 우주학술대회)<br><sub>June</sub> | 2-page paper (초록 및 최종본, single online upload; published in the web proceedings), same rul… | Mid-May (May 9-19), about 6 weeks before the late-June meeting; usually after a one-week … | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
-| [KSAS 추계](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 추계학술대회</sub> | annual<br><sub>November</sub> | 2-page paper (초록 및 최종본, single online upload; published unchanged in the web proceedings)… | Second or third week of September (Sep 11-23), about 8-9 weeks before the mid-November me… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
-| [KSAS 춘계](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 춘계학술대회</sub> | annual<br><sub>April (late March to early April since 2024; July in the COVID years 2020-2021)</sub> | 2-page paper (초록 및 최종본, single online upload; the manuscript is published unchanged in th… | Mid-February to mid-March, about 5-6 weeks before the meeting (2015-2019, 2022: Mar 12-18… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
+| [KSAS 우주](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 우주학술대회</sub> | annual (since 2023; the 2023 edition was announced as the 1st 우주학술대회)<br><sub>June</sub> | 2-page paper (초록 및 최종본, single online upload; published in the web proceedings), same rul… | Mid-May (May 9-19), about 6 weeks before the late-June meeting; usually after a one-week … | 2027 Gyeongju, South Korea<br><sub>2027-06-23 ~ 06-25</sub> | – | TBA |
+| [KSAS 추계](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 추계학술대회</sub> | annual<br><sub>November</sub> | 2-page paper (초록 및 최종본, single online upload; published unchanged in the web proceedings)… | Second or third week of September (Sep 11-23), about 8-9 weeks before the mid-November me… | 2027 Hongcheon, South Korea<br><sub>2027-11-09 ~ 11-12</sub> | – | TBA |
+| [KSAS 춘계](https://ksas.or.kr/Conference/ConferenceList.asp?AC=0)<br><sub>한국항공우주학회 춘계학술대회</sub> | annual<br><sub>April (late March to early April since 2024; July in the COVID years 2020-2021)</sub> | 2-page paper (초록 및 최종본, single online upload; the manuscript is published unchanged in th… | Mid-February to mid-March, about 5-6 weeks before the meeting (2015-2019, 2022: Mar 12-18… | 2027 Seogwipo, South Korea<br><sub>2027-04-06 ~ 04-09</sub> | – | TBA |
 | [SASE 추계](https://sase.or.kr/proceedings/2025b/post.asp)<br><sub>항공우주시스템공학회 추계학술대회</sub> | annual<br><sub>October-November (September since 2025; December online in 2020)</sub> | Presentation application (title/authors) then a 1-2 page Korean short paper (manuscript) … | Manuscript about 3-7 weeks before the meeting (Aug 25 - Oct 30 in the known years); prese… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
 | [SASE 춘계](https://sase.or.kr/proceedings/2026a/post.asp)<br><sub>항공우주시스템공학회 춘계학술대회</sub> | annual<br><sub>May (late April to late May; postponed to late July in 2020 and 2021)</sub> | Presentation application (title/authors) then a 1-2 page Korean short paper (manuscript) … | Manuscript about 4-6 weeks before the meeting (Mar 21 - Apr 18 in the known years); prese… | 2027 South Korea<br><sub>TBA</sub> | – | TBA |
 
@@ -206,7 +206,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2021](https://spaceoneers.io/events/16th-european-conference-on-spacecraft-structures-materials-and-environmental-testing-ecssmet2021/) | Virtual | Virtual (originally planned for 8-12 June 2020 in Braunschweig) | 2021-03-23 ~ 03-25 | – |
 | [2018](https://ntrs.nasa.gov/citations/20180004816) | Noordwijk, Netherlands | ESA-ESTEC | 2018-05-28 ~ 06-01 | – |
 | [2016](http://acuriousguy.blogspot.com/2016/08/a-preview-of-14th-european-conference.html) | Toulouse, France | Centre de Congrès Pierre Baudis | 2016-09-27 ~ 09-30 | – |
-| [2014](https://www.esa.int/TEC/Structures/SEMHOQLJC0F_0.html) | Braunschweig, Germany | Steigenberger Parkhotel Braunschweig | 2014-04-01 ~ 04-04 | – |
+| [2014](https://web.archive.org/web/20140428190321/http://www.esa.int/TEC/Structures/SEMHOQLJC0F_0.html) | Braunschweig, Germany | Steigenberger Parkhotel Braunschweig | 2014-04-01 ~ 04-04 | – |
 
 </details>
 
@@ -372,7 +372,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2023](https://ists.ne.jp/the34th/callforpapers/) | Kurume, Japan | Kurume City Plaza | 2023-06-03 ~ 06-09 | 2022-11-14 |
 | [2022](https://ists.ne.jp/the33rd/call_for_papers/37/) | Beppu (online), Japan | All-online (planned for Beppu, Oita) | 2022-02-26 ~ 03-04 | 2021-08-26 |
 | [2019](https://cfml.eng.hokudai.ac.jp/en/news/news_20190613_en.html) | Fukui, Japan | – | 2019-06-15 ~ 06-21 | – |
-| [2017](https://www.city.matsuyama.ehime.jp/shisei/keikaku/ists-ehime-matsuyama.files/istshoukoku1.pdf) | Matsuyama, Japan | Himegin Hall (Ehime Prefectural Citizens' Culture Center) | 2017-06-03 ~ 06-09 | – |
+| [2017](https://web.archive.org/web/20190921133231/https://www.city.matsuyama.ehime.jp/shisei/keikaku/ists-ehime-matsuyama.files/istshoukoku1.pdf) | Matsuyama, Japan | Himegin Hall (Ehime Prefectural Citizens' Culture Center) | 2017-06-03 ~ 06-09 | – |
 | [2015](https://archive.ists.ne.jp/conference/past30/) | Kobe, Japan | Kobe Convention Center | 2015-07-04 ~ 07-10 | – |
 
 </details>
@@ -464,12 +464,12 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
 | [2026](https://smartconf.jp/content/apisat2026/) | Sapporo, Japan | Sapporo Convention Center | 2026-10-27 ~ 10-29 | 2026-06-05 |
-| [2025](https://apisat2025.org/) | Seoul, South Korea | Seoul Olympic Parktel | 2025-10-27 ~ 10-29 | 2025-06-13 |
+| [2025](https://web.archive.org/web/20250602102449/https://apisat2025.org/) | Seoul, South Korea | Seoul Olympic Parktel | 2025-10-27 ~ 10-29 | 2025-06-13 |
 | [2024](https://www.raes.org.au/eventdetails/24186/asia-pacific-international-symposium-on-aerospace-technology-2024) | Adelaide, Australia | Adelaide Convention Centre | 2024-10-28 ~ 10-30 | 2024-06-27 |
 | [2023](http://2023.apisat.org/) | Lingshui, China | The Westin Blue Bay Resort & Spa | 2023-10-16 ~ 10-18 | 2023-05-31 |
 | [2022](https://smartconf.jp/content/apisat2022) | Niigata, Japan | Toki Messe Niigata Convention Center | 2022-10-12 ~ 10-14 | 2022-05-23 |
 | [2021](https://link.springer.com/article/10.1007/s42405-022-00520-0) | Jeju, South Korea | Ramada Plaza Jeju Hotel (hybrid format) | 2021-11-15 ~ 11-17 | – |
-| [2020](https://apisat2021.org/) | TBA | Not held: postponed to 2021 (Jeju) because of COVID-19 | TBA | – |
+| [2020](https://web.archive.org/web/20210413213944/http://apisat2021.org/) | TBA | Not held: postponed to 2021 (Jeju) because of COVID-19 | TBA | – |
 | [2019](https://www.raes.org.au/eventdetails/3372/apisat-2019) | Gold Coast, Australia | Surfers Paradise Marriott Resort & Spa | 2019-12-04 ~ 12-06 | – |
 | [2018](https://www.raes.org.au/news-item/790/apisat-2018-call-for-papers) | Chengdu, China | – | 2018-10-16 ~ 10-18 | – |
 | [2017](https://www.jsass.or.jp/webe/conference/809/) | Seoul, South Korea | Seoul Olympic Parktel | 2017-10-16 ~ 10-18 | – |
@@ -663,8 +663,8 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2022](https://www.humanoids2022.org/) | Ginowan, Okinawa, Japan | Okinawa Convention Center | 2022-11-28 ~ 11-30 | 2022-07-15 |
 | [2020](https://humanoids2020.dlr.de/) | Munich (virtual), Germany | Fully virtual (originally planned for Munich, Dec 2020; postponed to July 2021) | 2021-07-19 ~ 07-21 | – |
 | [2019](https://www.ieee-ras.org/about-ras/ras-calendar/event/1599-humanoids-2019-call-for-papers-deadline) | Toronto, Canada | – | 2019-10-15 ~ 10-17 | 2019-07-07 |
-| [2018](https://www.ieee-ras.org/about-ras/ras-calendar/event/1399-humanoids-2018-call-for-papers-deadline) | Beijing, China | Beijing Friendship Hotel | 2018-11-06 ~ 11-09 | 2018-07-20 |
-| [2017](https://www.ieee-ras.org/about-ras/ras-calendar/event/1206-humanoids-2017-ieee-ras-international-conference-on-humanoid-robots) | Birmingham, United Kingdom | The REP Theatre | 2017-11-15 ~ 11-17 | 2017-07-25 |
+| [2018](https://web.archive.org/web/20180708050036/http://www.ieee-ras.org:80/about-ras/ras-calendar/event/1399-humanoids-2018-call-for-papers-deadline) | Beijing, China | Beijing Friendship Hotel | 2018-11-06 ~ 11-09 | 2018-07-20 |
+| [2017](https://web.archive.org/web/20171101055512/http://www.ieee-ras.org:80/about-ras/ras-calendar/event/1206-humanoids-2017-ieee-ras-international-conference-on-humanoid-robots) | Birmingham, United Kingdom | The REP Theatre | 2017-11-15 ~ 11-17 | 2017-07-25 |
 | [2016](https://www.ieee-ras.org/humanoid-robotics/activities) | Cancun, Mexico | – | 2016-11-15 ~ 11-17 | – |
 | [2015](https://ewh.ieee.org/soc/ras/conf/fullysponsored/humanoids/2015/www.humanoids2015.org/main/index.html) | Seoul, South Korea | Korea Institute of Science and Technology (KIST) | 2015-11-03 ~ 11-05 | 2015-07-07 |
 
@@ -683,7 +683,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2024](https://2024.ieee-icra.org/) | Yokohama, Japan | PACIFICO Yokohama | 2024-05-13 ~ 05-17 | 2023-09-15 |
 | [2023](https://github.com/paperswithcode/ai-deadlines/blob/gh-pages/_data/conferences.yml) | London, United Kingdom | ExCeL London | 2023-05-29 ~ 06-02 | 2022-09-15 |
 | [2022](https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2022/icra2022.org/contribute/call-for-papers.html) | Philadelphia, United States | Pennsylvania Convention Center | 2022-05-23 ~ 05-27 | 2021-09-15 |
-| [2021](https://www.ieee-ras.org/about-ras/ras-calendar/event/1908-icra-2021-call-for-papers-deadline) | Xi'an, China | Xi'an International Convention and Exhibition Center | 2021-05-30 ~ 06-05 | 2020-10-31 |
+| [2021](https://web.archive.org/web/20201024092858/https://www.ieee-ras.org/about-ras/ras-calendar/event/1908-icra-2021-call-for-papers-deadline) | Xi'an, China | Xi'an International Convention and Exhibition Center | 2021-05-30 ~ 06-05 | 2020-10-31 |
 | [2020](https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/) | Paris, France | Palais des Congres de Paris (planned; held virtually) | 2020-05-31 ~ 08-31 | 2019-09-15 |
 | [2019](https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2019/www.icra2019.org/program/important-dates.html) | Montreal, Canada | Palais des congres de Montreal (Montreal Convention Centre) | 2019-05-20 ~ 05-24 | 2018-09-15 |
 | [2018](https://confident-conference.org/index.php/ICRA_2018) | Brisbane, Australia | Brisbane Convention & Exhibition Centre | 2018-05-21 ~ 05-25 | 2017-09-15 |
@@ -703,7 +703,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2024](https://www.myhuiban.com/conference/4734?lang=en-us) | Chania, Crete, Greece | Center of Mediterranean Architecture (KAM), Great Arsenal | 2024-06-04 ~ 06-07 | 2024-02-04 |
 | [2023](https://web.archive.org/web/20230206134117/http://www.uasconferences.com/2023_icuas/call-for-papers/) | Warsaw, Poland | Lazarski University | 2023-06-06 ~ 06-09 | 2023-02-01 |
 | [2022](https://web.archive.org/web/20220518102507/http://www.uasconferences.com/2022_icuas/important-dates/) | Dubrovnik, Croatia | – | 2022-06-21 ~ 06-24 | 2022-02-27 |
-| [2021](https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/1962-icuas-2021) | Athens, Greece | Divani Caravel Hotel | 2021-06-15 ~ 06-18 | – |
+| [2021](https://web.archive.org/web/20210414115052/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/1962-icuas-2021) | Athens, Greece | Divani Caravel Hotel | 2021-06-15 ~ 06-18 | – |
 | [2020](https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/icuas/ICUAS2020/www.uasconferences.com/2020_icuas/index.html) | Athens, Greece | Divani Caravel Hotel | 2020-09-01 ~ 09-04 | – |
 | [2019](https://www.ieee-ras.org/aerial-robotics-and-unmanned-aerial-vehicles/activities) | Atlanta, Georgia, United States | – | 2019-06-11 ~ 06-14 | – |
 | [2018](https://www.ieee-ras.org/about-ras/ras-calendar/day/06-14-2018) | Dallas, Texas, United States | Dallas Marriott City Center | 2018-06-12 ~ 06-15 | – |
@@ -720,14 +720,14 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2028](https://www.besydney.com.au/news-insights/australia-s-robotics-research-credentials-open-door-to-20b-global-ai-robotics-industry/) | Sydney, Australia | International Convention Centre Sydney (ICC Sydney) | 2028-10-02 ~ 10-06 | – |
 | [2027](https://www.ieee-ras.org/event/call-for-papers-paper-submission-deadline-iros-2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-27403-0/) | Florence, Italy | Fortezza da Basso | 2027-09-27 ~ 10-01 | 2027-03-01 |
 | [2026](https://2026.ieee-iros.org/contribute/call-for-papers/) | Pittsburgh, United States | David L. Lawrence Convention Center | 2026-09-27 ~ 10-01 | 2026-03-02 |
-| [2025](https://www.iros25.org/) | Hangzhou, China | Hangzhou International Expo Center | 2025-10-19 ~ 10-25 | 2025-03-02 |
+| [2025](https://web.archive.org/web/20250601112321/https://www.iros25.org/) | Hangzhou, China | Hangzhou International Expo Center | 2025-10-19 ~ 10-25 | 2025-03-02 |
 | [2024](https://web.archive.org/web/20240314034318/https://iros2024-abudhabi.org/cfp) | Abu Dhabi, United Arab Emirates | ADNEC (Abu Dhabi National Exhibition Centre) | 2024-10-14 ~ 10-18 | 2024-03-15 |
 | [2023](https://2023.ieee-iros.org/) | Detroit, United States | Huntington Place | 2023-10-01 ~ 10-05 | 2023-03-02 |
 | [2022](https://iros2022.org/) | Kyoto, Japan | Kyoto International Conference Center | 2022-10-23 ~ 10-27 | 2022-03-01 |
 | [2021](https://github.com/paperswithcode/ai-deadlines/blob/gh-pages/_data/conferences.yml) | Prague, Czech Republic | Virtual (planned at O2 universum, Prague) | 2021-09-27 ~ 10-01 | 2021-03-01 |
 | [2020](https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.html) | Las Vegas, United States | Virtual (on-demand); originally planned for Las Vegas | 2020-10-25 ~ 10-29 | 2020-03-01 |
-| [2019](https://www.ieee-ras.org/about-ras/ras-calendar/event/1553-iros-2019-call-for-papers-deadline) | Macau, China | The Venetian Macao | 2019-11-04 ~ 11-08 | 2019-03-01 |
-| [2018](https://www.ieee-ras.org/about-ras/ras-calendar/event/1143-iros-2018-call-for-papers-deadline) | Madrid, Spain | Madrid Municipal Conference Centre | 2018-10-01 ~ 10-05 | 2018-03-01 |
+| [2019](https://web.archive.org/web/20190721235418/https://www.ieee-ras.org/about-ras/ras-calendar/event/1553-iros-2019-call-for-papers-deadline) | Macau, China | The Venetian Macao | 2019-11-04 ~ 11-08 | 2019-03-01 |
+| [2018](https://web.archive.org/web/20180220011734/http://ieee-ras.org:80/about-ras/ras-calendar/event/1143-iros-2018-call-for-papers-deadline) | Madrid, Spain | Madrid Municipal Conference Centre | 2018-10-01 ~ 10-05 | 2018-03-01 |
 | [2017](https://www.ieee-ras.org/about-ras/latest-news/iros-2017-call-for-contributions) | Vancouver, Canada | Vancouver Convention Centre | 2017-09-24 ~ 09-28 | 2017-03-01 |
 | [2016](https://confcal.vrvis.at/conferences/iros/iros-2016/) | Daejeon, South Korea | Daejeon Convention Center | 2016-10-09 ~ 10-14 | 2016-03-01 |
 | [2015](https://www.ieee-ras.org/component/rseventspro/print/401-iros-2015-ieee-rsj-international-conference-on-intelligent-robots-and-systems?Itemid=101) | Hamburg, Germany | Congress Center Hamburg (CCH) | 2015-09-28 ~ 10-02 | 2015-03-01 |
@@ -749,7 +749,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2019](https://www.brainlinks-braintools.uni-freiburg.de/news/id/601/) | Freiburg im Breisgau, Germany | Messe Freiburg (main program); University of Freiburg Faculty of Engineering campus (workshops) | 2019-06-22 ~ 06-26 | 2019-02-01 |
 | [2018](https://confident-conference.org/index.php/Event:RSS_2018) | Pittsburgh, United States | – | 2018-06-26 ~ 06-30 | 2018-02-01 |
 | [2017](https://www.microsoft.com/en-us/research/wp-json/wp/v2/msr-event/391388) | Cambridge, MA, United States | MIT (Kresge Auditorium) | 2017-07-12 ~ 07-16 | – |
-| [2016](https://rss2016.engin.umich.edu/callforpapers.html) | Ann Arbor, United States | University of Michigan (Rackham Auditorium) | 2016-06-18 ~ 06-22 | 2016-01-28 |
+| [2016](https://web.archive.org/web/20161115070146/http://rss2016.engin.umich.edu:80/callforpapers.html) | Ann Arbor, United States | University of Michigan (Rackham Auditorium) | 2016-06-18 ~ 06-22 | 2016-01-28 |
 | [2015](https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2014-November/027492.html) | Rome, Italy | Sapienza University of Rome | 2015-07-13 ~ 07-17 | 2015-01-22 |
 
 </details>
@@ -759,16 +759,16 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
 | [2026](https://2026.ubiquitousrobots.org/) | Ibaraki, Osaka, Japan | Ritsumeikan University, Osaka Ibaraki Campus (OIC) | 2026-07-15 ~ 07-18 | 2026-02-27 |
-| [2025](https://2025.ubiquitousrobots.org/) | College Station, Texas, United States | Texas A&M University | 2025-06-30 ~ 07-02 | 2025-03-08 |
-| [2024](https://2024.ubiquitousrobots.org/call-for-papers/) | New York, New York, United States | NYU Kimmel Center for University Life | 2024-06-24 ~ 06-27 | 2024-02-02 |
-| [2023](https://2023.ubiquitousrobots.org/) | Honolulu, Hawaii, United States | Hawai'i Convention Center | 2023-06-25 ~ 06-28 | 2023-02-18 |
-| [2022](https://2022.ubiquitousrobots.org/) | Jeju, South Korea | Ramada Plaza Jeju | 2022-07-04 ~ 07-06 | 2022-02-18 |
-| [2021](https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/2012-ur-2021-call-for-papers-deadline) | Gangneung, South Korea | Lakai Sandpine Resort (hybrid) | 2021-07-12 ~ 07-14 | 2021-03-31 |
+| [2025](https://web.archive.org/web/20250522084135/https://2025.ubiquitousrobots.org/) | College Station, Texas, United States | Texas A&M University | 2025-06-30 ~ 07-02 | 2025-03-08 |
+| [2024](https://web.archive.org/web/20240419162222/https://2024.ubiquitousrobots.org/call-for-papers/) | New York, New York, United States | NYU Kimmel Center for University Life | 2024-06-24 ~ 06-27 | 2024-02-02 |
+| [2023](https://web.archive.org/web/20230531231835/http://2023.ubiquitousrobots.org/) | Honolulu, Hawaii, United States | Hawai'i Convention Center | 2023-06-25 ~ 06-28 | 2023-02-18 |
+| [2022](https://web.archive.org/web/20220526194136/http://2022.ubiquitousrobots.org/) | Jeju, South Korea | Ramada Plaza Jeju | 2022-07-04 ~ 07-06 | 2022-02-18 |
+| [2021](https://web.archive.org/web/20210306072150/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/2012-ur-2021-call-for-papers-deadline) | Gangneung, South Korea | Lakai Sandpine Resort (hybrid) | 2021-07-12 ~ 07-14 | 2021-03-31 |
 | [2020](https://cvim.ipsj.or.jp/imageml-archive/image/2020-February/003890.html) | Kyoto (virtual), Japan | Online (originally Ritsumeikan University Suzaku Campus) | 2020-06-22 ~ 06-26 | 2020-02-15 |
 | [2019](https://www.ieee-ras.org/about-ras/ras-calendar/event/1585-ur-2019-call-for-papers-deadline) | Jeju, South Korea | Maison Glad Jeju | 2019-06-24 ~ 06-27 | – |
 | [2018](https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/ur/ur2018/ubiquitousrobots.org/2018/index.html) | Honolulu, Hawaii, United States | Hawai'i Convention Center | 2018-06-26 ~ 06-30 | – |
 | [2017](https://www.aconf.org/conf_99544.html) | Jeju, South Korea | Maison Glad Jeju | 2017-06-28 ~ 07-01 | – |
-| [2016](https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence) | Xi'an, China | Sofitel Xian on Renmin Square | 2016-08-19 ~ 08-22 | – |
+| [2016](https://web.archive.org/web/20220117031208/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence) | Xi'an, China | Sofitel Xian on Renmin Square | 2016-08-19 ~ 08-22 | – |
 | [2015](https://www.aconf.org/conf_62068.html) | Goyang, South Korea | KINTEX | 2015-10-28 ~ 10-30 | 2015-07-20 |
 
 </details>
@@ -780,10 +780,10 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2027](https://icros.org/eng/sub/sub04_1.asp) | Jeju, South Korea | Sheraton Jeju Hotel | 2027-11-02 ~ 11-05 | – |
 | [2026](https://2026.iccas.org/) | Sapporo, Japan | Hotel Emisia Sapporo | 2026-10-27 ~ 10-30 | 2026-06-15 |
 | [2025](https://2025.iccas.org/) | Incheon, South Korea | Songdo ConvensiA | 2025-11-04 ~ 11-07 | 2025-07-04 |
-| [2024](https://2024.iccas.org/) | Jeju, South Korea | Jeju Shinhwa World | 2024-10-29 ~ 11-01 | 2024-06-14 |
-| [2023](https://2023.iccas.org/) | Yeosu, South Korea | Yeosu Venezia Hotel & Utop Marina Hotel | 2023-10-17 ~ 10-20 | 2023-06-30 |
-| [2022](https://2022.iccas.org/) | Busan, South Korea | BEXCO (hybrid) | 2022-11-27 ~ 12-01 | 2022-07-31 |
-| [2021](https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline) | Jeju, South Korea | Ramada Plaza Jeju | 2021-10-12 ~ 10-15 | 2021-06-07 |
+| [2024](https://web.archive.org/web/20240531210415/https://2024.iccas.org/) | Jeju, South Korea | Jeju Shinhwa World | 2024-10-29 ~ 11-01 | 2024-06-14 |
+| [2023](https://web.archive.org/web/20230602174737/https://2023.iccas.org/) | Yeosu, South Korea | Yeosu Venezia Hotel & Utop Marina Hotel | 2023-10-17 ~ 10-20 | 2023-06-30 |
+| [2022](https://web.archive.org/web/20220524020233/http://2022.iccas.org/) | Busan, South Korea | BEXCO (hybrid) | 2022-11-27 ~ 12-01 | 2022-07-31 |
+| [2021](https://web.archive.org/web/20210507001459/https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline) | Jeju, South Korea | Ramada Plaza Jeju | 2021-10-12 ~ 10-15 | 2021-06-07 |
 | [2020](https://icros.org/eng/sub/sub04_1.asp) | Busan (online), South Korea | BEXCO (Online) | 2020-10-13 ~ 10-16 | – |
 | [2019](https://www.ieee-ras.org/about-ras/ras-calendar/event/1684-call-for-papers-iccas-2019) | Jeju, South Korea | ICC Jeju | 2019-10-15 ~ 10-18 | 2019-06-30 |
 | [2018](https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2018/2018.iccas.org/index8a92.html?page_id=75) | PyeongChang, South Korea | YongPyong Resort | 2018-10-17 ~ 10-20 | 2018-06-17 |
@@ -846,10 +846,11 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 </details>
 
-<details><summary><b>KSAS 우주</b> — 한국항공우주학회 우주학술대회 (4)</summary>
+<details><summary><b>KSAS 우주</b> — 한국항공우주학회 우주학술대회 (5)</summary>
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
+| 2027 | Gyeongju, South Korea | – | 2027-06-23 ~ 06-25 | – |
 | [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20260301) | Busan, South Korea | 파라다이스호텔 부산 | 2026-06-24 ~ 06-26 | 2026-05-15 |
 | [2025](https://web.archive.org/web/20250719085139/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250301&CpPage=1284) | Yeosu, South Korea | 디오션 여수 | 2025-06-25 ~ 06-27 | 2025-05-09 |
 | [2024](https://web.archive.org/web/20240526205754/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240301&CpPage=1249) | Changwon, South Korea | 창원컨벤션센터 | 2024-06-26 ~ 06-28 | 2024-05-17 |
@@ -857,10 +858,11 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 </details>
 
-<details><summary><b>KSAS 추계</b> — 한국항공우주학회 추계학술대회 (12)</summary>
+<details><summary><b>KSAS 추계</b> — 한국항공우주학회 추계학술대회 (13)</summary>
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
+| 2027 | Hongcheon, South Korea | 비발디파크 (Vivaldi Park) | 2027-11-09 ~ 11-12 | – |
 | [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260701) | Jeongseon, South Korea | 하이원리조트 | 2026-11-10 ~ 11-13 | 2026-09-11 |
 | [2025](https://web.archive.org/web/20260808133527/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250701) | Goseong, South Korea | 델피노리조트 | 2025-11-11 ~ 11-14 | 2025-09-12 |
 | [2024](https://web.archive.org/web/20250719081611/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240701) | Jeongseon, South Korea | 하이원리조트 | 2024-11-13 ~ 11-15 | 2024-09-13 |
@@ -876,10 +878,11 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 </details>
 
-<details><summary><b>KSAS 춘계</b> — 한국항공우주학회 춘계학술대회 (12)</summary>
+<details><summary><b>KSAS 춘계</b> — 한국항공우주학회 춘계학술대회 (13)</summary>
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
+| 2027 | Seogwipo, South Korea | 제주신화월드 (Jeju Shinhwa World) | 2027-04-06 ~ 04-09 | – |
 | [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20251202) | Jeju, South Korea | 신화월드(제주) | 2026-03-31 ~ 04-03 | 2026-02-23 |
 | [2025](https://web.archive.org/web/20260513030956/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20241201&CpPage=1274) | Jeju, South Korea | 신화월드 랜딩관 | 2025-04-02 ~ 04-04 | 2025-02-21 |
 | [2024](https://web.archive.org/web/20240526215050/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240101&CpPage=1248) | Jeju, South Korea | 라마다프라자제주호텔 | 2024-04-03 ~ 04-05 | 2024-02-23 |

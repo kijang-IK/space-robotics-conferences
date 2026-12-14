@@ -27,17 +27,17 @@
   },
   "next_edition": {
     "year": 2027,
-    "city": null,
-    "region": null,
+    "city": "Seogwipo",
+    "region": "Jeju",
     "country": "South Korea",
-    "venue": null,
-    "start_date": null,
-    "end_date": null,
+    "venue": "제주신화월드 (Jeju Shinhwa World)",
+    "start_date": "2027-04-06",
+    "end_date": "2027-04-09",
     "abstract_deadline": null,
     "status": "tba",
-    "source": "https://ksas.or.kr/Conference/ConferenceList.asp?AC=0",
+    "source": null,
     "continent": "Asia",
-    "notes": "Not yet announced on the KSAS conference list as of 2026-12-14 (the 2026 call was posted in December 2025 and opened Jan 2, 2026). Expect late March/early April 2027 with a deadline in mid/late February."
+    "notes": "Dates and venue provided by the tracker maintainer on 2026-12-14; not yet confirmed on the KSAS conference list (ksas.or.kr was unreachable from our network). Submission deadline not announced."
   },
   "editions": [
     {
@@ -200,6 +200,19 @@
       "source": "https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20251202",
       "continent": "Asia",
       "notes": "Call page: 제출기한 2026-01-02 ~ 2월 13일 (struck through) 2월 23일(월); notice: extended to Feb 23 at members' request, no further extension possible. Pre-registration deadline Mar 13. Retrieved 2026-12-14 (live page)."
+    },
+    {
+      "year": 2027,
+      "city": "Seogwipo",
+      "region": "Jeju",
+      "country": "South Korea",
+      "venue": "제주신화월드 (Jeju Shinhwa World)",
+      "start_date": "2027-04-06",
+      "end_date": "2027-04-09",
+      "abstract_deadline": null,
+      "source": null,
+      "continent": "Asia",
+      "notes": "Dates and venue provided by the tracker maintainer on 2026-12-14; not yet confirmed on the KSAS conference list (ksas.or.kr was unreachable from our network). Submission deadline not announced."
     }
   ]
 }

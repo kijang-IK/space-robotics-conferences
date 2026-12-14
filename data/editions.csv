@@ -106,12 +106,12 @@ apisat,APISAT,aerospace,,2016,Toyama,Toyama,Japan,Asia,Toyama International Conf
 apisat,APISAT,aerospace,,2017,Seoul,,South Korea,Asia,Seoul Olympic Parktel,2017-10-16,2017-10-18,,,https://www.jsass.or.jp/webe/conference/809/
 apisat,APISAT,aerospace,,2018,Chengdu,Sichuan,China,Asia,,2018-10-16,2018-10-18,,,https://www.raes.org.au/news-item/790/apisat-2018-call-for-papers
 apisat,APISAT,aerospace,,2019,Gold Coast,Queensland,Australia,Oceania,Surfers Paradise Marriott Resort & Spa,2019-12-04,2019-12-06,,,https://www.raes.org.au/eventdetails/3372/apisat-2019
-apisat,APISAT,aerospace,,2020,,,,,Not held: postponed to 2021 (Jeju) because of COVID-19,,,,,https://apisat2021.org/
+apisat,APISAT,aerospace,,2020,,,,,Not held: postponed to 2021 (Jeju) because of COVID-19,,,,,https://web.archive.org/web/20210413213944/http://apisat2021.org/
 apisat,APISAT,aerospace,,2021,Jeju,Jeju,South Korea,Asia,Ramada Plaza Jeju Hotel (hybrid format),2021-11-15,2021-11-17,,,https://link.springer.com/article/10.1007/s42405-022-00520-0
 apisat,APISAT,aerospace,,2022,Niigata,Niigata,Japan,Asia,Toki Messe Niigata Convention Center,2022-10-12,2022-10-14,2022-05-23,,https://smartconf.jp/content/apisat2022
 apisat,APISAT,aerospace,,2023,Lingshui,Hainan,China,Asia,The Westin Blue Bay Resort & Spa,2023-10-16,2023-10-18,2023-05-31,,http://2023.apisat.org/
 apisat,APISAT,aerospace,,2024,Adelaide,South Australia,Australia,Oceania,Adelaide Convention Centre,2024-10-28,2024-10-30,2024-06-27,,https://www.raes.org.au/eventdetails/24186/asia-pacific-international-symposium-on-aerospace-technology-2024
-apisat,APISAT,aerospace,,2025,Seoul,,South Korea,Asia,Seoul Olympic Parktel,2025-10-27,2025-10-29,2025-06-13,,https://apisat2025.org/
+apisat,APISAT,aerospace,,2025,Seoul,,South Korea,Asia,Seoul Olympic Parktel,2025-10-27,2025-10-29,2025-06-13,,https://web.archive.org/web/20250602102449/https://apisat2025.org/
 apisat,APISAT,aerospace,,2026,Sapporo,Hokkaido,Japan,Asia,Sapporo Convention Center,2026-10-27,2026-10-29,2026-06-05,https://smartconf.jp/content/apisat2026/,https://smartconf.jp/content/apisat2026/
 astra,ASTRA,space-robotics,,2015,Noordwijk,South Holland,Netherlands,Europe,ESA ESTEC,2015-05-11,2015-05-13,,,https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Automation_and_Robotics/Proceedings_of_ASTRA
 astra,ASTRA,space-robotics,,2017,Leiden,South Holland,Netherlands,Europe,,2017-06-20,2017-06-22,,,https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Automation_and_Robotics/Proceedings_of_ASTRA
@@ -143,7 +143,7 @@ corl,CoRL,robotics,,2023,Atlanta,,United States,North America,,2023-11-06,2023-1
 corl,CoRL,robotics,,2024,Munich,,Germany,Europe,,2024-11-06,2024-11-09,2024-06-06,,https://github.com/paperswithcode/ai-deadlines/blob/gh-pages/_data/conferences.yml
 corl,CoRL,robotics,,2025,Seoul,,South Korea,Asia,COEX Convention & Exhibition Center,2025-09-27,2025-09-30,2025-04-30,,https://2025.corl.org/
 corl,CoRL,robotics,,2026,Austin,,United States,North America,JW Marriott Austin / Hilton Austin (Bass Hall for reception),2026-11-09,2026-11-12,2026-05-28,https://2026.corl.org/,https://2026.corl.org/
-ecssmet,ECSSMET,space,,2014,Braunschweig,Lower Saxony,Germany,Europe,Steigenberger Parkhotel Braunschweig,2014-04-01,2014-04-04,,,https://www.esa.int/TEC/Structures/SEMHOQLJC0F_0.html
+ecssmet,ECSSMET,space,,2014,Braunschweig,Lower Saxony,Germany,Europe,Steigenberger Parkhotel Braunschweig,2014-04-01,2014-04-04,,,https://web.archive.org/web/20140428190321/http://www.esa.int/TEC/Structures/SEMHOQLJC0F_0.html
 ecssmet,ECSSMET,space,,2016,Toulouse,Occitanie,France,Europe,Centre de Congrès Pierre Baudis,2016-09-27,2016-09-30,,,http://acuriousguy.blogspot.com/2016/08/a-preview-of-14th-european-conference.html
 ecssmet,ECSSMET,space,,2018,Noordwijk,South Holland,Netherlands,Europe,ESA-ESTEC,2018-05-28,2018-06-01,,,https://ntrs.nasa.gov/citations/20180004816
 ecssmet,ECSSMET,space,,2021,Virtual,,,,Virtual (originally planned for 8-12 June 2020 in Braunschweig),2021-03-23,2021-03-25,,,https://spaceoneers.io/events/16th-european-conference-on-spacecraft-structures-materials-and-environmental-testing-ecssmet2021/
@@ -173,8 +173,8 @@ eucass,EUCASS,aerospace,,2025,Rome,Lazio,Italy,Europe,Congress Center Auditorium
 eucass,EUCASS,aerospace,,2027,Glasgow,Scotland,United Kingdom,Europe,Scottish Event Campus (SEC) (per spaceagenda listing; not confirmed on official site),2027-06-28,2027-07-02,2027-01-15,https://eucass2027.eu/,https://eucass2027.eu/eucass-keydates/
 humanoids,Humanoids,robotics,,2015,Seoul,,South Korea,Asia,Korea Institute of Science and Technology (KIST),2015-11-03,2015-11-05,2015-07-07,,https://ewh.ieee.org/soc/ras/conf/fullysponsored/humanoids/2015/www.humanoids2015.org/main/index.html
 humanoids,Humanoids,robotics,,2016,Cancun,,Mexico,North America,,2016-11-15,2016-11-17,,,https://www.ieee-ras.org/humanoid-robotics/activities
-humanoids,Humanoids,robotics,,2017,Birmingham,,United Kingdom,Europe,The REP Theatre,2017-11-15,2017-11-17,2017-07-25,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1206-humanoids-2017-ieee-ras-international-conference-on-humanoid-robots
-humanoids,Humanoids,robotics,,2018,Beijing,,China,Asia,Beijing Friendship Hotel,2018-11-06,2018-11-09,2018-07-20,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1399-humanoids-2018-call-for-papers-deadline
+humanoids,Humanoids,robotics,,2017,Birmingham,,United Kingdom,Europe,The REP Theatre,2017-11-15,2017-11-17,2017-07-25,,https://web.archive.org/web/20171101055512/http://www.ieee-ras.org:80/about-ras/ras-calendar/event/1206-humanoids-2017-ieee-ras-international-conference-on-humanoid-robots
+humanoids,Humanoids,robotics,,2018,Beijing,,China,Asia,Beijing Friendship Hotel,2018-11-06,2018-11-09,2018-07-20,,https://web.archive.org/web/20180708050036/http://www.ieee-ras.org:80/about-ras/ras-calendar/event/1399-humanoids-2018-call-for-papers-deadline
 humanoids,Humanoids,robotics,,2019,Toronto,,Canada,North America,,2019-10-15,2019-10-17,2019-07-07,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1599-humanoids-2019-call-for-papers-deadline
 humanoids,Humanoids,robotics,,2020,Munich (virtual),,Germany,Europe,"Fully virtual (originally planned for Munich, Dec 2020; postponed to July 2021)",2021-07-19,2021-07-21,,,https://humanoids2020.dlr.de/
 humanoids,Humanoids,robotics,,2022,"Ginowan, Okinawa",,Japan,Asia,Okinawa Convention Center,2022-11-28,2022-11-30,2022-07-15,,https://www.humanoids2022.org/
@@ -262,10 +262,10 @@ iccas,ICCAS,control,,2017,Jeju,,South Korea,Asia,Ramada Plaza Jeju,2017-10-18,20
 iccas,ICCAS,control,,2018,PyeongChang,,South Korea,Asia,YongPyong Resort,2018-10-17,2018-10-20,2018-06-17,,https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2018/2018.iccas.org/index8a92.html?page_id=75
 iccas,ICCAS,control,,2019,Jeju,,South Korea,Asia,ICC Jeju,2019-10-15,2019-10-18,2019-06-30,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1684-call-for-papers-iccas-2019
 iccas,ICCAS,control,,2020,Busan (online),,South Korea,Asia,BEXCO (Online),2020-10-13,2020-10-16,,,https://icros.org/eng/sub/sub04_1.asp
-iccas,ICCAS,control,,2021,Jeju,,South Korea,Asia,Ramada Plaza Jeju,2021-10-12,2021-10-15,2021-06-07,,https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline
-iccas,ICCAS,control,,2022,Busan,,South Korea,Asia,BEXCO (hybrid),2022-11-27,2022-12-01,2022-07-31,,https://2022.iccas.org/
-iccas,ICCAS,control,,2023,Yeosu,,South Korea,Asia,Yeosu Venezia Hotel & Utop Marina Hotel,2023-10-17,2023-10-20,2023-06-30,,https://2023.iccas.org/
-iccas,ICCAS,control,,2024,Jeju,,South Korea,Asia,Jeju Shinhwa World,2024-10-29,2024-11-01,2024-06-14,,https://2024.iccas.org/
+iccas,ICCAS,control,,2021,Jeju,,South Korea,Asia,Ramada Plaza Jeju,2021-10-12,2021-10-15,2021-06-07,,https://web.archive.org/web/20210507001459/https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline
+iccas,ICCAS,control,,2022,Busan,,South Korea,Asia,BEXCO (hybrid),2022-11-27,2022-12-01,2022-07-31,,https://web.archive.org/web/20220524020233/http://2022.iccas.org/
+iccas,ICCAS,control,,2023,Yeosu,,South Korea,Asia,Yeosu Venezia Hotel & Utop Marina Hotel,2023-10-17,2023-10-20,2023-06-30,,https://web.archive.org/web/20230602174737/https://2023.iccas.org/
+iccas,ICCAS,control,,2024,Jeju,,South Korea,Asia,Jeju Shinhwa World,2024-10-29,2024-11-01,2024-06-14,,https://web.archive.org/web/20240531210415/https://2024.iccas.org/
 iccas,ICCAS,control,,2025,Incheon,,South Korea,Asia,Songdo ConvensiA,2025-11-04,2025-11-07,2025-07-04,,https://2025.iccas.org/
 iccas,ICCAS,control,,2026,Sapporo,,Japan,Asia,Hotel Emisia Sapporo,2026-10-27,2026-10-30,2026-06-15,https://2026.iccas.org/,https://2026.iccas.org/
 iccas,ICCAS,control,,2027,Jeju,,South Korea,Asia,Sheraton Jeju Hotel,2027-11-02,2027-11-05,,https://2027.iccas.org/,https://icros.org/eng/sub/sub04_1.asp
@@ -275,7 +275,7 @@ icra,ICRA,robotics,,2017,Singapore,,Singapore,Asia,"Sands Expo and Convention Ce
 icra,ICRA,robotics,,2018,Brisbane,,Australia,Oceania,Brisbane Convention & Exhibition Centre,2018-05-21,2018-05-25,2017-09-15,,https://confident-conference.org/index.php/ICRA_2018
 icra,ICRA,robotics,,2019,Montreal,,Canada,North America,Palais des congres de Montreal (Montreal Convention Centre),2019-05-20,2019-05-24,2018-09-15,,https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/ICRA2019/www.icra2019.org/program/important-dates.html
 icra,ICRA,robotics,,2020,Paris,,France,Europe,Palais des Congres de Paris (planned; held virtually),2020-05-31,2020-08-31,2019-09-15,,https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/
-icra,ICRA,robotics,,2021,Xi'an,,China,Asia,Xi'an International Convention and Exhibition Center,2021-05-30,2021-06-05,2020-10-31,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1908-icra-2021-call-for-papers-deadline
+icra,ICRA,robotics,,2021,Xi'an,,China,Asia,Xi'an International Convention and Exhibition Center,2021-05-30,2021-06-05,2020-10-31,,https://web.archive.org/web/20201024092858/https://www.ieee-ras.org/about-ras/ras-calendar/event/1908-icra-2021-call-for-papers-deadline
 icra,ICRA,robotics,,2022,Philadelphia,,United States,North America,Pennsylvania Convention Center,2022-05-23,2022-05-27,2021-09-15,,https://ewh.ieee.org/soc/ras/conf/fullysponsored/icra/2022/icra2022.org/contribute/call-for-papers.html
 icra,ICRA,robotics,,2023,London,,United Kingdom,Europe,ExCeL London,2023-05-29,2023-06-02,2022-09-15,,https://github.com/paperswithcode/ai-deadlines/blob/gh-pages/_data/conferences.yml
 icra,ICRA,robotics,,2024,Yokohama,,Japan,Asia,PACIFICO Yokohama,2024-05-13,2024-05-17,2023-09-15,,https://2024.ieee-icra.org/
@@ -304,7 +304,7 @@ icuas,ICUAS,robotics,,2017,"Miami, Florida",,United States,North America,Miami M
 icuas,ICUAS,robotics,,2018,"Dallas, Texas",,United States,North America,Dallas Marriott City Center,2018-06-12,2018-06-15,,,https://www.ieee-ras.org/about-ras/ras-calendar/day/06-14-2018
 icuas,ICUAS,robotics,,2019,"Atlanta, Georgia",,United States,North America,,2019-06-11,2019-06-14,,,https://www.ieee-ras.org/aerial-robotics-and-unmanned-aerial-vehicles/activities
 icuas,ICUAS,robotics,,2020,Athens,,Greece,Europe,Divani Caravel Hotel,2020-09-01,2020-09-04,,,https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/icuas/ICUAS2020/www.uasconferences.com/2020_icuas/index.html
-icuas,ICUAS,robotics,,2021,Athens,,Greece,Europe,Divani Caravel Hotel,2021-06-15,2021-06-18,,,https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/1962-icuas-2021
+icuas,ICUAS,robotics,,2021,Athens,,Greece,Europe,Divani Caravel Hotel,2021-06-15,2021-06-18,,,https://web.archive.org/web/20210414115052/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/1962-icuas-2021
 icuas,ICUAS,robotics,,2022,Dubrovnik,,Croatia,Europe,,2022-06-21,2022-06-24,2022-02-27,,https://web.archive.org/web/20220518102507/http://www.uasconferences.com/2022_icuas/important-dates/
 icuas,ICUAS,robotics,,2023,Warsaw,,Poland,Europe,Lazarski University,2023-06-06,2023-06-09,2023-02-01,,https://web.archive.org/web/20230206134117/http://www.uasconferences.com/2023_icuas/call-for-papers/
 icuas,ICUAS,robotics,,2024,"Chania, Crete",,Greece,Europe,"Center of Mediterranean Architecture (KAM), Great Arsenal",2024-06-04,2024-06-07,2024-02-04,,https://www.myhuiban.com/conference/4734?lang=en-us
@@ -334,14 +334,14 @@ ifac_wc,IFAC WC,control,,2032,"Honolulu, Hawaii",,United States,North America,,,
 iros,IROS,robotics,,2015,Hamburg,,Germany,Europe,Congress Center Hamburg (CCH),2015-09-28,2015-10-02,2015-03-01,,https://www.ieee-ras.org/component/rseventspro/print/401-iros-2015-ieee-rsj-international-conference-on-intelligent-robots-and-systems?Itemid=101
 iros,IROS,robotics,,2016,Daejeon,,South Korea,Asia,Daejeon Convention Center,2016-10-09,2016-10-14,2016-03-01,,https://confcal.vrvis.at/conferences/iros/iros-2016/
 iros,IROS,robotics,,2017,Vancouver,,Canada,North America,Vancouver Convention Centre,2017-09-24,2017-09-28,2017-03-01,,https://www.ieee-ras.org/about-ras/latest-news/iros-2017-call-for-contributions
-iros,IROS,robotics,,2018,Madrid,,Spain,Europe,Madrid Municipal Conference Centre,2018-10-01,2018-10-05,2018-03-01,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1143-iros-2018-call-for-papers-deadline
-iros,IROS,robotics,,2019,Macau,,China,Asia,The Venetian Macao,2019-11-04,2019-11-08,2019-03-01,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1553-iros-2019-call-for-papers-deadline
+iros,IROS,robotics,,2018,Madrid,,Spain,Europe,Madrid Municipal Conference Centre,2018-10-01,2018-10-05,2018-03-01,,https://web.archive.org/web/20180220011734/http://ieee-ras.org:80/about-ras/ras-calendar/event/1143-iros-2018-call-for-papers-deadline
+iros,IROS,robotics,,2019,Macau,,China,Asia,The Venetian Macao,2019-11-04,2019-11-08,2019-03-01,,https://web.archive.org/web/20190721235418/https://www.ieee-ras.org/about-ras/ras-calendar/event/1553-iros-2019-call-for-papers-deadline
 iros,IROS,robotics,,2020,Las Vegas,,United States,North America,Virtual (on-demand); originally planned for Las Vegas,2020-10-25,2020-10-29,2020-03-01,,https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/2submission/CallforPapers.html
 iros,IROS,robotics,,2021,Prague,,Czech Republic,Europe,"Virtual (planned at O2 universum, Prague)",2021-09-27,2021-10-01,2021-03-01,,https://github.com/paperswithcode/ai-deadlines/blob/gh-pages/_data/conferences.yml
 iros,IROS,robotics,,2022,Kyoto,,Japan,Asia,Kyoto International Conference Center,2022-10-23,2022-10-27,2022-03-01,,https://iros2022.org/
 iros,IROS,robotics,,2023,Detroit,,United States,North America,Huntington Place,2023-10-01,2023-10-05,2023-03-02,,https://2023.ieee-iros.org/
 iros,IROS,robotics,,2024,Abu Dhabi,,United Arab Emirates,Asia,ADNEC (Abu Dhabi National Exhibition Centre),2024-10-14,2024-10-18,2024-03-15,,https://web.archive.org/web/20240314034318/https://iros2024-abudhabi.org/cfp
-iros,IROS,robotics,,2025,Hangzhou,,China,Asia,Hangzhou International Expo Center,2025-10-19,2025-10-25,2025-03-02,,https://www.iros25.org/
+iros,IROS,robotics,,2025,Hangzhou,,China,Asia,Hangzhou International Expo Center,2025-10-19,2025-10-25,2025-03-02,,https://web.archive.org/web/20250601112321/https://www.iros25.org/
 iros,IROS,robotics,,2026,Pittsburgh,,United States,North America,David L. Lawrence Convention Center,2026-09-27,2026-10-01,2026-03-02,https://2026.ieee-iros.org/,https://2026.ieee-iros.org/contribute/call-for-papers/
 iros,IROS,robotics,,2027,Florence,,Italy,Europe,Fortezza da Basso,2027-09-27,2027-10-01,2027-03-01,https://2027.ieee-iros.org/,https://www.ieee-ras.org/event/call-for-papers-paper-submission-deadline-iros-2027-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-27403-0/
 iros,IROS,robotics,,2028,Sydney,,Australia,Oceania,International Convention Centre Sydney (ICC Sydney),2028-10-02,2028-10-06,,,https://www.besydney.com.au/news-insights/australia-s-robotics-research-credentials-open-door-to-20b-global-ai-robotics-industry/
@@ -355,7 +355,7 @@ isss,ISSS,space,,2023,New York,New York,United States,North America,"New York Ci
 isss,ISSS,space,,2025,Delft,South Holland,Netherlands,Europe,"Echo building, Delft University of Technology",2025-06-30,2025-07-04,2025-02-14,https://tudelft.nl/lr/isss-2025,https://tudelft.nl/lr/isss-2025
 isss,ISSS,space,,2027,Guildford,Surrey,United Kingdom,Europe,"Rik Medlik Building (MS), University of Surrey Stag Hill campus",2027-06-21,2027-06-25,2027-01-29,https://isss2027.pages.surrey.ac.uk/isss2027/,https://isss2027.pages.surrey.ac.uk/isss2027/
 ists,ISTS,space,,2015,Kobe,Hyogo,Japan,Asia,Kobe Convention Center,2015-07-04,2015-07-10,,,https://archive.ists.ne.jp/conference/past30/
-ists,ISTS,space,,2017,Matsuyama,Ehime,Japan,Asia,Himegin Hall (Ehime Prefectural Citizens' Culture Center),2017-06-03,2017-06-09,,,https://www.city.matsuyama.ehime.jp/shisei/keikaku/ists-ehime-matsuyama.files/istshoukoku1.pdf
+ists,ISTS,space,,2017,Matsuyama,Ehime,Japan,Asia,Himegin Hall (Ehime Prefectural Citizens' Culture Center),2017-06-03,2017-06-09,,,https://web.archive.org/web/20190921133231/https://www.city.matsuyama.ehime.jp/shisei/keikaku/ists-ehime-matsuyama.files/istshoukoku1.pdf
 ists,ISTS,space,,2019,Fukui,Fukui,Japan,Asia,,2019-06-15,2019-06-21,,,https://cfml.eng.hokudai.ac.jp/en/news/news_20190613_en.html
 ists,ISTS,space,,2022,Beppu (online),Oita,Japan,Asia,"All-online (planned for Beppu, Oita)",2022-02-26,2022-03-04,2021-08-26,,https://ists.ne.jp/the33rd/call_for_papers/37/
 ists,ISTS,space,,2023,Kurume,Fukuoka,Japan,Asia,Kurume City Plaza,2023-06-03,2023-06-09,2022-11-14,,https://ists.ne.jp/the34th/callforpapers/
@@ -386,10 +386,12 @@ ksas-fall,KSAS 추계,aerospace,domestic,2023,Hongcheon,Gangwon,South Korea,Asia
 ksas-fall,KSAS 추계,aerospace,domestic,2024,Jeongseon,Gangwon,South Korea,Asia,하이원리조트,2024-11-13,2024-11-15,2024-09-13,,https://web.archive.org/web/20250719081611/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240701
 ksas-fall,KSAS 추계,aerospace,domestic,2025,Goseong,Gangwon,South Korea,Asia,델피노리조트,2025-11-11,2025-11-14,2025-09-12,,https://web.archive.org/web/20260808133527/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250701
 ksas-fall,KSAS 추계,aerospace,domestic,2026,Jeongseon,Gangwon,South Korea,Asia,하이원리조트,2026-11-10,2026-11-13,2026-09-11,,https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260701
+ksas-fall,KSAS 추계,aerospace,domestic,2027,Hongcheon,Gangwon,South Korea,Asia,비발디파크 (Vivaldi Park),2027-11-09,2027-11-12,,,
 ksas-space,KSAS 우주,space,domestic,2023,Yeosu,South Jeolla,South Korea,Asia,소노캄 여수,2023-06-28,2023-06-30,2023-05-19,,https://web.archive.org/web/20250615214104/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20230201
 ksas-space,KSAS 우주,space,domestic,2024,Changwon,South Gyeongsang,South Korea,Asia,창원컨벤션센터,2024-06-26,2024-06-28,2024-05-17,,https://web.archive.org/web/20240526205754/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240301&CpPage=1249
 ksas-space,KSAS 우주,space,domestic,2025,Yeosu,South Jeolla,South Korea,Asia,디오션 여수,2025-06-25,2025-06-27,2025-05-09,,https://web.archive.org/web/20250719085139/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250301&CpPage=1284
 ksas-space,KSAS 우주,space,domestic,2026,Busan,,South Korea,Asia,파라다이스호텔 부산,2026-06-24,2026-06-26,2026-05-15,,https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20260301
+ksas-space,KSAS 우주,space,domestic,2027,Gyeongju,North Gyeongsang,South Korea,Asia,,2027-06-23,2027-06-25,,,
 ksas-spring,KSAS 춘계,aerospace,domestic,2015,Jeongseon,Gangwon,South Korea,Asia,하이원리조트 컨벤션호텔,2015-04-22,2015-04-24,2015-03-13,,https://web.archive.org/web/20201001162339/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20150101
 ksas-spring,KSAS 춘계,aerospace,domestic,2016,Goseong,Gangwon,South Korea,Asia,설악 대명리조트 델피노,2016-04-20,2016-04-22,2016-03-18,,https://web.archive.org/web/20160701103853/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20160101
 ksas-spring,KSAS 춘계,aerospace,domestic,2017,Samcheok,Gangwon,South Korea,Asia,대명리조트 삼척 쏠비치,2017-04-19,2017-04-22,2017-03-17,,https://web.archive.org/web/20201028173607/http://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20170101
@@ -402,8 +404,9 @@ ksas-spring,KSAS 춘계,aerospace,domestic,2023,Jeju,Jeju,South Korea,Asia,라�
 ksas-spring,KSAS 춘계,aerospace,domestic,2024,Jeju,Jeju,South Korea,Asia,라마다프라자제주호텔,2024-04-03,2024-04-05,2024-02-23,,https://web.archive.org/web/20240526215050/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240101&CpPage=1248
 ksas-spring,KSAS 춘계,aerospace,domestic,2025,Jeju,Jeju,South Korea,Asia,신화월드 랜딩관,2025-04-02,2025-04-04,2025-02-21,,https://web.archive.org/web/20260513030956/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20241201&CpPage=1274
 ksas-spring,KSAS 춘계,aerospace,domestic,2026,Jeju,Jeju,South Korea,Asia,신화월드(제주),2026-03-31,2026-04-03,2026-02-23,,https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20251202
+ksas-spring,KSAS 춘계,aerospace,domestic,2027,Seogwipo,Jeju,South Korea,Asia,제주신화월드 (Jeju Shinhwa World),2027-04-06,2027-04-09,,,
 rss,RSS,robotics,,2015,Rome,,Italy,Europe,Sapienza University of Rome,2015-07-13,2015-07-17,2015-01-22,,https://mailman.srv.cs.cmu.edu/pipermail/connectionists/2014-November/027492.html
-rss,RSS,robotics,,2016,Ann Arbor,,United States,North America,University of Michigan (Rackham Auditorium),2016-06-18,2016-06-22,2016-01-28,,https://rss2016.engin.umich.edu/callforpapers.html
+rss,RSS,robotics,,2016,Ann Arbor,,United States,North America,University of Michigan (Rackham Auditorium),2016-06-18,2016-06-22,2016-01-28,,https://web.archive.org/web/20161115070146/http://rss2016.engin.umich.edu:80/callforpapers.html
 rss,RSS,robotics,,2017,"Cambridge, MA",,United States,North America,MIT (Kresge Auditorium),2017-07-12,2017-07-16,,,https://www.microsoft.com/en-us/research/wp-json/wp/v2/msr-event/391388
 rss,RSS,robotics,,2018,Pittsburgh,,United States,North America,,2018-06-26,2018-06-30,2018-02-01,,https://confident-conference.org/index.php/Event:RSS_2018
 rss,RSS,robotics,,2019,Freiburg im Breisgau,,Germany,Europe,Messe Freiburg (main program); University of Freiburg Faculty of Engineering campus (workshops),2019-06-22,2019-06-26,2019-02-01,,https://www.brainlinks-braintools.uni-freiburg.de/news/id/601/
@@ -466,14 +469,14 @@ spie-ssnde,SPIE SS+NDE,aerospace,,2025,Vancouver,British Columbia,Canada,North A
 spie-ssnde,SPIE SS+NDE,aerospace,,2026,Vancouver,British Columbia,Canada,North America,Sheraton Vancouver Wall Centre,2026-03-16,2026-03-19,2025-09-10,,https://web.archive.org/web/20251010221056/https://spie.org/documents/cfp-flyers/SS26/SSN01.pdf
 spie-ssnde,SPIE SS+NDE,aerospace,,2027,Vancouver,British Columbia,Canada,North America,,2027-03-22,2027-03-25,2026-09-30,,https://spie.org/conferences-and-exhibitions/smart-structures-nde/presenters/abstract-submission-guidelines
 ur,UR,robotics,,2015,Goyang,,South Korea,Asia,KINTEX,2015-10-28,2015-10-30,2015-07-20,,https://www.aconf.org/conf_62068.html
-ur,UR,robotics,,2016,Xi'an,,China,Asia,Sofitel Xian on Renmin Square,2016-08-19,2016-08-22,,,https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence
+ur,UR,robotics,,2016,Xi'an,,China,Asia,Sofitel Xian on Renmin Square,2016-08-19,2016-08-22,,,https://web.archive.org/web/20220117031208/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence
 ur,UR,robotics,,2017,Jeju,,South Korea,Asia,Maison Glad Jeju,2017-06-28,2017-07-01,,,https://www.aconf.org/conf_99544.html
 ur,UR,robotics,,2018,"Honolulu, Hawaii",,United States,North America,Hawai'i Convention Center,2018-06-26,2018-06-30,,,https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/ur/ur2018/ubiquitousrobots.org/2018/index.html
 ur,UR,robotics,,2019,Jeju,,South Korea,Asia,Maison Glad Jeju,2019-06-24,2019-06-27,,,https://www.ieee-ras.org/about-ras/ras-calendar/event/1585-ur-2019-call-for-papers-deadline
 ur,UR,robotics,,2020,Kyoto (virtual),,Japan,Asia,Online (originally Ritsumeikan University Suzaku Campus),2020-06-22,2020-06-26,2020-02-15,,https://cvim.ipsj.or.jp/imageml-archive/image/2020-February/003890.html
-ur,UR,robotics,,2021,Gangneung,,South Korea,Asia,Lakai Sandpine Resort (hybrid),2021-07-12,2021-07-14,2021-03-31,,https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/2012-ur-2021-call-for-papers-deadline
-ur,UR,robotics,,2022,Jeju,,South Korea,Asia,Ramada Plaza Jeju,2022-07-04,2022-07-06,2022-02-18,,https://2022.ubiquitousrobots.org/
-ur,UR,robotics,,2023,"Honolulu, Hawaii",,United States,North America,Hawai'i Convention Center,2023-06-25,2023-06-28,2023-02-18,,https://2023.ubiquitousrobots.org/
-ur,UR,robotics,,2024,"New York, New York",,United States,North America,NYU Kimmel Center for University Life,2024-06-24,2024-06-27,2024-02-02,,https://2024.ubiquitousrobots.org/call-for-papers/
-ur,UR,robotics,,2025,"College Station, Texas",,United States,North America,Texas A&M University,2025-06-30,2025-07-02,2025-03-08,,https://2025.ubiquitousrobots.org/
+ur,UR,robotics,,2021,Gangneung,,South Korea,Asia,Lakai Sandpine Resort (hybrid),2021-07-12,2021-07-14,2021-03-31,,https://web.archive.org/web/20210306072150/https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/event/2012-ur-2021-call-for-papers-deadline
+ur,UR,robotics,,2022,Jeju,,South Korea,Asia,Ramada Plaza Jeju,2022-07-04,2022-07-06,2022-02-18,,https://web.archive.org/web/20220526194136/http://2022.ubiquitousrobots.org/
+ur,UR,robotics,,2023,"Honolulu, Hawaii",,United States,North America,Hawai'i Convention Center,2023-06-25,2023-06-28,2023-02-18,,https://web.archive.org/web/20230531231835/http://2023.ubiquitousrobots.org/
+ur,UR,robotics,,2024,"New York, New York",,United States,North America,NYU Kimmel Center for University Life,2024-06-24,2024-06-27,2024-02-02,,https://web.archive.org/web/20240419162222/https://2024.ubiquitousrobots.org/call-for-papers/
+ur,UR,robotics,,2025,"College Station, Texas",,United States,North America,Texas A&M University,2025-06-30,2025-07-02,2025-03-08,,https://web.archive.org/web/20250522084135/https://2025.ubiquitousrobots.org/
 ur,UR,robotics,,2026,"Ibaraki, Osaka",,Japan,Asia,"Ritsumeikan University, Osaka Ibaraki Campus (OIC)",2026-07-15,2026-07-18,2026-02-27,https://2026.ubiquitousrobots.org/,https://2026.ubiquitousrobots.org/

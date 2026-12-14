@@ -65,8 +65,9 @@
       "start_date": "2017-11-15",
       "end_date": "2017-11-17",
       "abstract_deadline": "2017-07-25",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/event/1206-humanoids-2017-ieee-ras-international-conference-on-humanoid-robots",
-      "continent": "Europe"
+      "source": "https://web.archive.org/web/20171101055512/http://www.ieee-ras.org:80/about-ras/ras-calendar/event/1206-humanoids-2017-ieee-ras-international-conference-on-humanoid-robots",
+      "continent": "Europe",
+      "notes": "Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/event/1206-humanoids-2017-ieee-ras-international-conference-on-humanoid-robots is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2018,
@@ -77,8 +78,9 @@
       "start_date": "2018-11-06",
       "end_date": "2018-11-09",
       "abstract_deadline": "2018-07-20",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/event/1399-humanoids-2018-call-for-papers-deadline",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20180708050036/http://www.ieee-ras.org:80/about-ras/ras-calendar/event/1399-humanoids-2018-call-for-papers-deadline",
+      "continent": "Asia",
+      "notes": "Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/event/1399-humanoids-2018-call-for-papers-deadline is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2019,

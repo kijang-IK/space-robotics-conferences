@@ -175,8 +175,9 @@
       "start_date": null,
       "end_date": null,
       "abstract_deadline": null,
-      "source": "https://apisat2021.org/",
-      "continent": null
+      "source": "https://web.archive.org/web/20210413213944/http://apisat2021.org/",
+      "continent": null,
+      "notes": "Link check 2026-12-14: original source https://apisat2021.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2021,
@@ -236,9 +237,9 @@
       "start_date": "2025-10-27",
       "end_date": "2025-10-29",
       "abstract_deadline": "2025-06-13",
-      "source": "https://apisat2025.org/",
+      "source": "https://web.archive.org/web/20250602102449/https://apisat2025.org/",
       "continent": "Asia",
-      "notes": "Cross-checked 2026-10-16: abstract_deadline changed 2025-05-30 -> 2025-06-13; official site shows the May 1-30 call extended to 13 Jun 2025."
+      "notes": "Cross-checked 2026-10-16: abstract_deadline changed 2025-05-30 -> 2025-06-13; official site shows the May 1-30 call extended to 13 Jun 2025. Link check 2026-12-14: original source https://apisat2025.org/ is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2026,

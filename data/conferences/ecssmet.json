@@ -43,9 +43,9 @@
       "start_date": "2014-04-01",
       "end_date": "2014-04-04",
       "abstract_deadline": null,
-      "source": "https://www.esa.int/TEC/Structures/SEMHOQLJC0F_0.html",
+      "source": "https://web.archive.org/web/20140428190321/http://www.esa.int/TEC/Structures/SEMHOQLJC0F_0.html",
       "continent": "Europe",
-      "notes": "13th edition; proceedings published as ESA SP-727 (https://ndlsearch.ndl.go.jp/books/R100000002-I027801668)."
+      "notes": "13th edition; proceedings published as ESA SP-727 (https://ndlsearch.ndl.go.jp/books/R100000002-I027801668). Link check 2026-12-14: original source https://www.esa.int/TEC/Structures/SEMHOQLJC0F_0.html is offline; replaced with a Wayback snapshot from around that edition."
     },
     {
       "year": 2016,
