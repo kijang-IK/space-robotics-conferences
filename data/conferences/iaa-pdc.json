@@ -26,10 +26,11 @@
     "country": "Canada",
     "start_date": "2027-05-03",
     "end_date": "2027-05-07",
-    "abstract_deadline": "2026-11-23",
+    "abstract_deadline": "2026-12-20",
     "status": "open",
-    "source": "https://iaaspace.org/event/10th-iaa-planetary-defense-conference-2027/",
-    "continent": "North America"
+    "source": "https://iaaspace.org/event/10th-iaa-planetary-defense-conference/",
+    "continent": "North America",
+    "notes": "Weekly update 2026-12-14: abstract_deadline 2026-11-23 → 2026-12-20 (official extended deadline for receipt of abstracts; 2026-11-23 now applies only to the student competition)"
   },
   "editions": [
     {
@@ -124,11 +125,12 @@
       "venue": "McGill University",
       "start_date": "2027-05-03",
       "end_date": "2027-05-07",
-      "abstract_deadline": "2026-11-23",
-      "source": "https://iaaspace.org/event/10th-iaa-planetary-defense-conference-2027/",
+      "abstract_deadline": "2026-12-20",
+      "source": "https://iaaspace.org/event/10th-iaa-planetary-defense-conference/",
       "website": "https://iaaspace.org/event/10th-iaa-planetary-defense-conference-2027/",
       "edition": "10th IAA PDC",
-      "continent": "North America"
+      "continent": "North America",
+      "notes": "Weekly update 2026-12-14: abstract_deadline 2026-11-23 → 2026-12-20 (official extended deadline for receipt of abstracts; 2026-11-23 now applies only to the student competition)"
     }
   ],
   "sources": [
