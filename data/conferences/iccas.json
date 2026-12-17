@@ -13,22 +13,22 @@
   ],
   "frequency": "annual",
   "typical_month": "October-November",
-  "official_url": "https://2026.iccas.org/",
+  "official_url": "https://2027.iccas.org/",
   "submission": {
     "type": "full paper (regular 3-6 pages); late-result papers",
-    "typical_abstract_deadline": "Early June to mid July (initially May 31, routinely extended)",
-    "typical_final_deadline": "Late August (camera-ready, e.g., Aug 31, 2026)",
-    "notes": "No separate abstract stage. 'abstract_deadline' holds the full-paper submission deadline (final value after extensions where known). ICCAS 2026: official site shows full paper 'May 31, 2026' and 'June 15, 2026' (the second appears to be an extension; RAS calendar lists May 31); late-result papers Jul 15; notification Jul 31; camera-ready Aug 31, 2026 (all Pacific Time)."
+    "typical_abstract_deadline": "First announced May 31 in most years; final date mid June to early July after extension",
+    "typical_final_deadline": "Late August (camera-ready, e.g., Aug 31, 2027)",
+    "notes": "No separate abstract stage: 'abstract_deadline' is the full-paper deadline (final value after extensions), 'original_deadline' the first announced one. Every edition 2015-2026 was extended; for 2017-2026, where both dates are known, by 14 to 34 days (median 29). An extension is not guaranteed. ICCAS 2027: full paper May 31, notification Jul 31, camera-ready Aug 31, 2027 (all Pacific Time)."
   },
   "next_edition": {
-    "year": 2026,
-    "city": "Sapporo",
-    "country": "Japan",
-    "start_date": "2026-10-27",
-    "end_date": "2026-10-30",
-    "abstract_deadline": "2026-06-15",
-    "status": "closed",
-    "source": "https://2026.iccas.org/",
+    "year": 2027,
+    "city": "Jeju",
+    "country": "South Korea",
+    "start_date": "2027-11-02",
+    "end_date": "2027-11-05",
+    "abstract_deadline": "2027-05-31",
+    "status": "open",
+    "source": "https://2027.iccas.org/",
     "continent": "Asia"
   },
   "editions": [
@@ -40,9 +40,13 @@
       "venue": "BEXCO",
       "start_date": "2015-10-13",
       "end_date": "2015-10-16",
-      "abstract_deadline": null,
-      "source": "https://icros.org/eng/sub/sub04_1.asp",
-      "continent": "Asia"
+      "abstract_deadline": "2015-06-05",
+      "source": "https://web.archive.org/web/20150511235439/http://2015.iccas.org:80/main/",
+      "continent": "Asia",
+      "extra_sources": [
+        "https://icros.org/eng/sub/sub04_1.asp"
+      ],
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Full papers extended to Jun 5 (site notice 2015-05-11); the first announced date was not found."
     },
     {
       "year": 2016,
@@ -52,9 +56,13 @@
       "venue": "HICO",
       "start_date": "2016-10-16",
       "end_date": "2016-10-19",
-      "abstract_deadline": null,
-      "source": "https://icros.org/eng/sub/sub04_1.asp",
-      "continent": "Asia"
+      "abstract_deadline": "2016-05-27",
+      "source": "https://web.archive.org/web/20160517103216/http://2016.iccas.org:80/sub/sub01_3.asp",
+      "continent": "Asia",
+      "extra_sources": [
+        "https://icros.org/eng/sub/sub04_1.asp"
+      ],
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Full papers May 27, marked \"Extended\"; the first announced date was not found."
     },
     {
       "year": 2017,
@@ -65,8 +73,13 @@
       "start_date": "2017-10-18",
       "end_date": "2017-10-21",
       "abstract_deadline": "2017-07-15",
-      "source": "https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2017/2017.iccas.org/index8db2.html?page_id=17",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20170706060559/http://2017.iccas.org/",
+      "continent": "Asia",
+      "original_deadline": "2017-06-15",
+      "extra_sources": [
+        "https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2017/2017.iccas.org/index8db2.html?page_id=17"
+      ],
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Regular papers Jun 15 -> Jun 30 -> Jul 15 (\"Finally extended\")."
     },
     {
       "year": 2018,
@@ -77,8 +90,13 @@
       "start_date": "2018-10-17",
       "end_date": "2018-10-20",
       "abstract_deadline": "2018-06-17",
-      "source": "https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2018/2018.iccas.org/index8a92.html?page_id=75",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20180703165728/http://2018.iccas.org/",
+      "continent": "Asia",
+      "original_deadline": "2018-05-31",
+      "extra_sources": [
+        "https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2018/2018.iccas.org/index8a92.html?page_id=75"
+      ],
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Regular papers May 31 -> Jun 17."
     },
     {
       "year": 2019,
@@ -89,8 +107,13 @@
       "start_date": "2019-10-15",
       "end_date": "2019-10-18",
       "abstract_deadline": "2019-06-30",
-      "source": "https://www.ieee-ras.org/about-ras/ras-calendar/event/1684-call-for-papers-iccas-2019",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20190715175841/http://2019.iccas.org/",
+      "continent": "Asia",
+      "original_deadline": "2019-05-31",
+      "extra_sources": [
+        "https://www.ieee-ras.org/about-ras/ras-calendar/event/1684-call-for-papers-iccas-2019"
+      ],
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Regular papers May 31 -> Jun 30."
     },
     {
       "year": 2020,
@@ -100,9 +123,14 @@
       "venue": "BEXCO (Online)",
       "start_date": "2020-10-13",
       "end_date": "2020-10-16",
-      "abstract_deadline": null,
-      "source": "https://icros.org/eng/sub/sub04_1.asp",
-      "continent": "Asia"
+      "abstract_deadline": "2020-06-20",
+      "source": "https://web.archive.org/web/20200924132445/http://2020.iccas.org/?page_id=61&uid=2&mod=document",
+      "continent": "Asia",
+      "original_deadline": "2020-05-31",
+      "extra_sources": [
+        "https://icros.org/eng/sub/sub04_1.asp"
+      ],
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Regular papers May 31 -> Jun 20 (organizer notice of 2020-06-11). No snapshot survives between that notice and September, so a further extension cannot be excluded."
     },
     {
       "year": 2021,
@@ -112,10 +140,14 @@
       "venue": "Ramada Plaza Jeju",
       "start_date": "2021-10-12",
       "end_date": "2021-10-15",
-      "abstract_deadline": "2021-06-07",
-      "source": "https://web.archive.org/web/20210507001459/https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline",
+      "abstract_deadline": "2021-07-05",
+      "source": "https://web.archive.org/web/20210727054330/http://2021.iccas.org/",
       "continent": "Asia",
-      "notes": "Link check 2026-12-14: original source https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline is offline; replaced with a Wayback snapshot from around that edition."
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Corrected from 2021-06-07: that was the first date; full papers were extended to Jul 5.",
+      "original_deadline": "2021-06-07",
+      "extra_sources": [
+        "https://web.archive.org/web/20210507001459/https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline"
+      ]
     },
     {
       "year": 2022,
@@ -126,12 +158,14 @@
       "start_date": "2022-11-27",
       "end_date": "2022-12-01",
       "abstract_deadline": "2022-07-31",
-      "source": "https://web.archive.org/web/20220524020233/http://2022.iccas.org/",
+      "source": "https://web.archive.org/web/20221007181019/http://2022.iccas.org/",
       "continent": "Asia",
       "extra_sources": [
-        "https://icros.org/eng/sub/sub04_1.asp"
+        "https://icros.org/eng/sub/sub04_1.asp",
+        "https://web.archive.org/web/20220524020233/http://2022.iccas.org/"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2022-07-31 (regular papers, extended from Jun 30, official 2022.iccas.org). Link check 2026-12-14: original source https://2022.iccas.org/ is offline; replaced with a Wayback snapshot from around that edition."
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Regular papers Jun 30 -> Jul 31.",
+      "original_deadline": "2022-06-30"
     },
     {
       "year": 2023,
@@ -142,12 +176,14 @@
       "start_date": "2023-10-17",
       "end_date": "2023-10-20",
       "abstract_deadline": "2023-06-30",
-      "source": "https://web.archive.org/web/20230602174737/https://2023.iccas.org/",
+      "source": "https://web.archive.org/web/20230923133036/http://2023.iccas.org/",
       "continent": "Asia",
       "extra_sources": [
-        "https://icros.org/eng/sub/sub04_1.asp"
+        "https://icros.org/eng/sub/sub04_1.asp",
+        "https://web.archive.org/web/20230602174737/https://2023.iccas.org/"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2023-06-30 (initial paper submission, extended from Jun 16, official 2023.iccas.org). Link check 2026-12-14: original source https://2023.iccas.org/ is offline; replaced with a Wayback snapshot from around that edition."
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Initial papers May 31 -> Jun 16 -> Jun 30.",
+      "original_deadline": "2023-05-31"
     },
     {
       "year": 2024,
@@ -158,12 +194,14 @@
       "start_date": "2024-10-29",
       "end_date": "2024-11-01",
       "abstract_deadline": "2024-06-14",
-      "source": "https://web.archive.org/web/20240531210415/https://2024.iccas.org/",
+      "source": "https://web.archive.org/web/20240623234858/http://2024.iccas.org/",
       "continent": "Asia",
       "extra_sources": [
-        "https://icros.org/eng/sub/sub04_1.asp"
+        "https://icros.org/eng/sub/sub04_1.asp",
+        "https://web.archive.org/web/20240531210415/https://2024.iccas.org/"
       ],
-      "notes": "Cross-checked 2026-10-16: abstract_deadline filled 2024-06-14 (initial paper submission, extended from May 31, official 2024.iccas.org). Link check 2026-12-14: original source https://2024.iccas.org/ is offline; replaced with a Wayback snapshot from around that edition."
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Initial papers May 31 -> Jun 14.",
+      "original_deadline": "2024-05-31"
     },
     {
       "year": 2025,
@@ -174,8 +212,13 @@
       "start_date": "2025-11-04",
       "end_date": "2025-11-07",
       "abstract_deadline": "2025-07-04",
-      "source": "https://2025.iccas.org/",
-      "continent": "Asia"
+      "source": "https://web.archive.org/web/20250713084234/http://2025.iccas.org/",
+      "continent": "Asia",
+      "original_deadline": "2025-05-31",
+      "extra_sources": [
+        "https://2025.iccas.org/"
+      ],
+      "notes": "Checked 2026-12-17 against the official site (Wayback snapshot): Full papers May 31 -> Jun 15 -> Jul 4."
     },
     {
       "year": 2026,
@@ -188,7 +231,9 @@
       "abstract_deadline": "2026-06-15",
       "source": "https://2026.iccas.org/",
       "website": "https://2026.iccas.org/",
-      "continent": "Asia"
+      "continent": "Asia",
+      "original_deadline": "2026-05-31",
+      "notes": "Checked 2026-12-17 against the official site: Full papers May 31 -> Jun 15."
     },
     {
       "year": 2027,
@@ -198,13 +243,18 @@
       "venue": "Sheraton Jeju Hotel",
       "start_date": "2027-11-02",
       "end_date": "2027-11-05",
-      "abstract_deadline": null,
-      "source": "https://icros.org/eng/sub/sub04_1.asp",
+      "abstract_deadline": "2027-05-31",
+      "source": "https://2027.iccas.org/",
       "website": "https://2027.iccas.org/",
-      "continent": "Asia"
+      "continent": "Asia",
+      "extra_sources": [
+        "https://icros.org/eng/sub/sub04_1.asp"
+      ],
+      "notes": "Checked 2026-12-17 against the official site: Full papers May 31, 2027 (Pacific Time) on the official site. Late-result papers are also listed as May 31 there; in 2026 that date was Jul 15, so it may change. Notification Jul 31, camera-ready Aug 31."
     }
   ],
   "sources": [
+    "https://2027.iccas.org/",
     "https://icros.org/eng/sub/sub04_1.asp",
     "https://2025.iccas.org/?page_id=949",
     "https://2026.iccas.org/",
@@ -215,7 +265,7 @@
     "https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2018/2018.iccas.org/index8a92.html?page_id=75",
     "https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2017/2017.iccas.org/index8db2.html?page_id=17"
   ],
-  "notes": "Next edition ICCAS 2026 (26th) in Sapporo, Japan, Oct 27-30, 2026 - still upcoming as of 2026-10-16 but submissions closed (full papers May 31 -> June 15, 2026; late-result papers July 15, 2026). The 26th edition is the first in the list held outside Korea. ICCAS 2027 (27th) is announced by ICROS: Nov 2-5, 2027, Sheraton Jeju Hotel, Jeju, Korea (General Co-Chair Jinwhan Kim, KAIST); its paper deadline is NOT yet published (2027.iccas.org had an invalid certificate). 2026 deadline: RAS calendar lists May 31, 2026; official site shows both May 31 and June 15 (June 15 recorded as the final extended date - verify). 2025: official site shows May 31, June 15 and July 04 (bold) - July 4, 2025 recorded as final. 2024 end date: ICROS list says Nov 1; 2025 site history page says Nov 2; an aggregator says Nov 1 (Nov 1 used). 2019 deadline June 30 was an extended date. Deadlines for 2015, 2016, 2020, 2022-2024 not verified (null). Many unrelated events also use the 'ICCAS' acronym (e.g., itrgroup events in India/UK, WASET Tokyo) - not this conference.",
+  "notes": "Annual flagship international conference of ICROS (Korea); ICCAS 2026 (26th, Sapporo) was the first in this list held outside Korea. ICCAS 2027 (27th): Nov 2-5, 2027, Sheraton Jeju. 2024 end date: ICROS list says Nov 1; the 2025 site history page says Nov 2 (Nov 1 used). Many unrelated events also use the 'ICCAS' acronym (e.g., ITR Group events, WASET) - not this conference.",
   "verification": {
     "claude": "researched 2026-10-16",
     "crosscheck": "independent blind re-research of 2022+ editions, conflicts adjudicated 2026-10-16",

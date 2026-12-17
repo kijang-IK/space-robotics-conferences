@@ -18,7 +18,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?scope=dom`](https://kijang-ik.github.io/space-robotics-conferences/?scope=dom) | 국내 학술대회만 보기 (`intl` = 국제학회만) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-12-14** · 학회 47개 conferences · 개최 기록 481건 editions  
+> **기준일 / As of: 2026-12-17** · 학회 47개 conferences · 개최 기록 481건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -43,6 +43,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | **2027-03-01** | [CASE](https://2027.ieeecase.org/) | 2027 | Linz, Austria | 2027-08-23 ~ 08-27 |
 | **2027-03-01** | [IROS](https://2027.ieee-iros.org/) | 2027 | Florence, Italy | 2027-09-27 ~ 10-01 |
 | **2027-04-25** | [ICROS 학술대회](https://2027.icros.org/) | 2027 | Goseong, South Korea | 2027-06-30 ~ 07-03 |
+| **2027-05-31** | [ICCAS](https://2027.iccas.org/) | 2027 | Jeju, South Korea | 2027-11-02 ~ 11-05 |
 | **2027-09-15** | [ICRA](https://2027.ieee-icra.org/) | 2028 | Rio de Janeiro, Brazil | 2028-05-15 ~ 05-19 |
 
 ## 🗂️ 학회 목록 / Conference List
@@ -109,7 +110,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 학회 Conference | 주기·시기 Frequency | 제출 방식 Submission | 통상 마감 Typical deadline | 다음 회차 Next | 마감 Deadline | 상태 Status |
 |---|---|---|---|---|---|---|
-| [ICCAS](https://2027.iccas.org/)<br><sub>International Conference on Control, Automation and Systems</sub> | annual<br><sub>October-November</sub> | full paper (regular 3-6 pages); late-result papers | Early June to mid July (initially May 31, routinely extended) | 2027 Jeju, South Korea<br><sub>2027-11-02 ~ 11-05</sub> | – | TBA |
+| [ICCAS](https://2027.iccas.org/)<br><sub>International Conference on Control, Automation and Systems</sub> | annual<br><sub>October-November</sub> | full paper (regular 3-6 pages); late-result papers | First announced May 31 in most years; final date mid June to early July after extension | 2027 Jeju, South Korea<br><sub>2027-11-02 ~ 11-05</sub> | 2027-05-31 | OPEN |
 | [IFAC WC](https://conferences.ifac-control.org/wc2029/)<br><sub>IFAC World Congress (World Congress of the International Federation of Automatic Control)</sub> | triennial (every 3 years)<br><sub>July (2026: August)</sub> | full paper (regular/survey papers, 6 pages in IFAC-PapersOnLine; invited sessions/open in… | Late October to early December of the year before the congress (2017: Nov 11, 2016; 2020:… | 2029 Amsterdam, Netherlands<br><sub>2029-07-08 ~ 07-13</sub> | – | TBA |
 
 ### 🇰🇷 국내 학술대회 / Korean Domestic Conferences
@@ -777,19 +778,19 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
-| [2027](https://icros.org/eng/sub/sub04_1.asp) | Jeju, South Korea | Sheraton Jeju Hotel | 2027-11-02 ~ 11-05 | – |
+| [2027](https://2027.iccas.org/) | Jeju, South Korea | Sheraton Jeju Hotel | 2027-11-02 ~ 11-05 | 2027-05-31 |
 | [2026](https://2026.iccas.org/) | Sapporo, Japan | Hotel Emisia Sapporo | 2026-10-27 ~ 10-30 | 2026-06-15 |
-| [2025](https://2025.iccas.org/) | Incheon, South Korea | Songdo ConvensiA | 2025-11-04 ~ 11-07 | 2025-07-04 |
-| [2024](https://web.archive.org/web/20240531210415/https://2024.iccas.org/) | Jeju, South Korea | Jeju Shinhwa World | 2024-10-29 ~ 11-01 | 2024-06-14 |
-| [2023](https://web.archive.org/web/20230602174737/https://2023.iccas.org/) | Yeosu, South Korea | Yeosu Venezia Hotel & Utop Marina Hotel | 2023-10-17 ~ 10-20 | 2023-06-30 |
-| [2022](https://web.archive.org/web/20220524020233/http://2022.iccas.org/) | Busan, South Korea | BEXCO (hybrid) | 2022-11-27 ~ 12-01 | 2022-07-31 |
-| [2021](https://web.archive.org/web/20210507001459/https://www.ieee-ras.org/about-ras/ras-calendar/event/2018-iccas-2021-call-for-papers-deadline) | Jeju, South Korea | Ramada Plaza Jeju | 2021-10-12 ~ 10-15 | 2021-06-07 |
-| [2020](https://icros.org/eng/sub/sub04_1.asp) | Busan (online), South Korea | BEXCO (Online) | 2020-10-13 ~ 10-16 | – |
-| [2019](https://www.ieee-ras.org/about-ras/ras-calendar/event/1684-call-for-papers-iccas-2019) | Jeju, South Korea | ICC Jeju | 2019-10-15 ~ 10-18 | 2019-06-30 |
-| [2018](https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2018/2018.iccas.org/index8a92.html?page_id=75) | PyeongChang, South Korea | YongPyong Resort | 2018-10-17 ~ 10-20 | 2018-06-17 |
-| [2017](https://ewh.ieee.org/soc/ras/conf/technicallycosponsored/iccas/iccas2017/2017.iccas.org/index8db2.html?page_id=17) | Jeju, South Korea | Ramada Plaza Jeju | 2017-10-18 ~ 10-21 | 2017-07-15 |
-| [2016](https://icros.org/eng/sub/sub04_1.asp) | Gyeongju, South Korea | HICO | 2016-10-16 ~ 10-19 | – |
-| [2015](https://icros.org/eng/sub/sub04_1.asp) | Busan, South Korea | BEXCO | 2015-10-13 ~ 10-16 | – |
+| [2025](https://web.archive.org/web/20250713084234/http://2025.iccas.org/) | Incheon, South Korea | Songdo ConvensiA | 2025-11-04 ~ 11-07 | 2025-07-04 |
+| [2024](https://web.archive.org/web/20240623234858/http://2024.iccas.org/) | Jeju, South Korea | Jeju Shinhwa World | 2024-10-29 ~ 11-01 | 2024-06-14 |
+| [2023](https://web.archive.org/web/20230923133036/http://2023.iccas.org/) | Yeosu, South Korea | Yeosu Venezia Hotel & Utop Marina Hotel | 2023-10-17 ~ 10-20 | 2023-06-30 |
+| [2022](https://web.archive.org/web/20221007181019/http://2022.iccas.org/) | Busan, South Korea | BEXCO (hybrid) | 2022-11-27 ~ 12-01 | 2022-07-31 |
+| [2021](https://web.archive.org/web/20210727054330/http://2021.iccas.org/) | Jeju, South Korea | Ramada Plaza Jeju | 2021-10-12 ~ 10-15 | 2021-07-05 |
+| [2020](https://web.archive.org/web/20200924132445/http://2020.iccas.org/?page_id=61&uid=2&mod=document) | Busan (online), South Korea | BEXCO (Online) | 2020-10-13 ~ 10-16 | 2020-06-20 |
+| [2019](https://web.archive.org/web/20190715175841/http://2019.iccas.org/) | Jeju, South Korea | ICC Jeju | 2019-10-15 ~ 10-18 | 2019-06-30 |
+| [2018](https://web.archive.org/web/20180703165728/http://2018.iccas.org/) | PyeongChang, South Korea | YongPyong Resort | 2018-10-17 ~ 10-20 | 2018-06-17 |
+| [2017](https://web.archive.org/web/20170706060559/http://2017.iccas.org/) | Jeju, South Korea | Ramada Plaza Jeju | 2017-10-18 ~ 10-21 | 2017-07-15 |
+| [2016](https://web.archive.org/web/20160517103216/http://2016.iccas.org:80/sub/sub01_3.asp) | Gyeongju, South Korea | HICO | 2016-10-16 ~ 10-19 | 2016-05-27 |
+| [2015](https://web.archive.org/web/20150511235439/http://2015.iccas.org:80/main/) | Busan, South Korea | BEXCO | 2015-10-13 ~ 10-16 | 2015-06-05 |
 
 </details>
 
