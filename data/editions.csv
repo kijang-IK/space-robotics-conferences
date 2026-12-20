@@ -11,7 +11,7 @@ aas-aiaa-asc,ASC,space,,2023,Big Sky,Montana,United States,North America,Big Sky
 aas-aiaa-asc,ASC,space,,2024,Broomfield,Colorado,United States,North America,Omni Interlocken Resort,2024-08-11,2024-08-15,2024-04-19,,https://web.archive.org/web/20240414113423/https://www.space-flight.org/docs/2024_summer/2024_summer.html
 aas-aiaa-asc,ASC,space,,2025,Boston,Massachusetts,United States,North America,Hyatt Regency Boston,2025-08-10,2025-08-14,2025-04-18,,https://www.space-flight.org/docs/2025_summer/2025_summer.html
 aas-aiaa-asc,ASC,space,,2026,Whistler,British Columbia,Canada,North America,Hilton Whistler Resort & Spa,2026-07-26,2026-07-30,2026-03-29,https://www.space-flight.org/docs/2026_summer/2026_summer.html,https://www.space-flight.org/docs/2026_summer/2026_summer.html
-aas-aiaa-asc,ASC,space,,2027,Colorado Springs,Colorado,United States,North America,,,,,https://www.space-flight.org/docs/2027_summer/2027_summer.html,https://www.space-flight.org/docs/2027_summer/2027_summer.html
+aas-aiaa-asc,ASC,space,,2027,Colorado Springs,Colorado,United States,North America,,2027-08-01,2027-08-05,,https://www.space-flight.org/docs/2027_summer/2027_summer.html,https://www.space-flight.org/docs/2027_summer/2027_summer.html
 aas-aiaa-sfm,SFM,space,,2015,Williamsburg,Virginia,United States,North America,Williamsburg Lodge,2015-01-11,2015-01-15,2014-09-15,,https://www.space-flight.org/docs/2015_winter/2015_winter.html
 aas-aiaa-sfm,SFM,space,,2016,Napa,California,United States,North America,Embassy Suites Napa Valley,2016-02-14,2016-02-18,2015-10-19,,https://www.space-flight.org/docs/2016_winter/2016_winter.html
 aas-aiaa-sfm,SFM,space,,2017,San Antonio,Texas,United States,North America,Marriott Plaza San Antonio,2017-02-05,2017-02-09,2016-10-07,,https://www.space-flight.org/docs/2017_winter/2017_winter.html
@@ -360,7 +360,7 @@ ists,ISTS,space,,2019,Fukui,Fukui,Japan,Asia,,2019-06-15,2019-06-21,,,https://cf
 ists,ISTS,space,,2022,Beppu (online),Oita,Japan,Asia,"All-online (planned for Beppu, Oita)",2022-02-26,2022-03-04,2021-08-26,,https://ists.ne.jp/the33rd/call_for_papers/37/
 ists,ISTS,space,,2023,Kurume,Fukuoka,Japan,Asia,Kurume City Plaza,2023-06-03,2023-06-09,2022-11-14,,https://ists.ne.jp/the34th/callforpapers/
 ists,ISTS,space,,2025,Tokushima,Tokushima,Japan,Asia,ASTY Tokushima,2025-07-12,2025-07-18,2024-11-19,https://ists.ne.jp/the35th/,https://ists.ne.jp/the35th/whatsnew/page/2
-ists,ISTS,space,,2027,Toyama,Toyama,Japan,Asia,Toyama International Conference Center,2027-07-17,2027-07-23,2026-12-17,https://ists.ne.jp/the36th/,https://ists.ne.jp/the36th/wp-content/uploads/2026/02/ISTS_A2_20260225_B_04-mini.pdf
+ists,ISTS,space,,2027,Toyama,Toyama,Japan,Asia,Toyama International Conference Center,2027-07-17,2027-07-23,2027-01-15,https://ists.ne.jp/the36th/,https://ists.ne.jp/the36th/
 kroc,KRoC,robotics,domestic,2015,Daejeon,,South Korea,Asia,대전컨벤션센터 (DCC),2015-05-06,2015-05-08,,,https://kros.org/conference/conference01_1.asp?checkPage=list&search1=&search_word=&New_year=2026&B_CATE=BBC1&AC=0&stat_gubun=2&gd_gubun=2&page=1&page2=2
 kroc,KRoC,robotics,domestic,2016,Pyeongchang,Gangwon,South Korea,Asia,휘닉스파크,2016-01-24,2016-01-27,,,https://kros.org/conference/conference01_1.asp?checkPage=list&search1=&search_word=&New_year=2026&B_CATE=BBC1&AC=0&stat_gubun=2&gd_gubun=2&page=1&page2=2
 kroc,KRoC,robotics,domestic,2017,Pyeongchang,Gangwon,South Korea,Asia,휘닉스파크,2017-02-05,2017-02-08,2016-12-11,,https://web.archive.org/web/20161127163231/http://www.kros.org/kroc2017/03submission01.php

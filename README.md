@@ -18,7 +18,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?scope=dom`](https://kijang-ik.github.io/space-robotics-conferences/?scope=dom) | 국내 학술대회만 보기 (`intl` = 국제학회만) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-12-17** · 학회 47개 conferences · 개최 기록 481건 editions  
+> **기준일 / As of: 2026-12-20** · 학회 47개 conferences · 개최 기록 481건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -32,9 +32,9 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 마감 Deadline | 학회 Conference | 회차 Edition | 개최지 Location | 일정 Dates |
 |---|---|---|---|---|
-| **2026-12-17** | [ISTS](https://ists.ne.jp/the36th/) | 2027 | Toyama, Japan | 2027-07-17 ~ 07-23 |
 | **2026-12-20** | [IAA PDC](https://iaaspace.org/event/10th-iaa-planetary-defense-conference-2027/) | 2027 | Montreal, Quebec, Canada | 2027-05-03 ~ 05-07 |
 | **2027-01-15** | [EUCASS](https://eucass2027.eu/) | 2027 | Glasgow, United Kingdom | 2027-06-28 ~ 07-02 |
+| **2027-01-15** | [ISTS](https://ists.ne.jp/the36th/) | 2027 | Toyama, Japan | 2027-07-17 ~ 07-23 |
 | **2027-01-26** | [AIM](https://aim2027.com/) | 2027 | Calgary, Alberta, Canada | 2027-06-29 ~ 07-02 |
 | **2027-01-29** | [ISSS](https://isss2027.pages.surrey.ac.uk/isss2027/) | 2027 | Guildford, United Kingdom | 2027-06-21 ~ 06-25 |
 | **2027-02-01** | [IAA SpaceAI](https://www.iaa-spaceai.org/) | 2027 | Singapore, Singapore | 2027-07-11 ~ 07-15 |
@@ -54,7 +54,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 |---|---|---|---|---|---|---|
 | [AAS GN&C Conference (Breckenridge)](https://aas-rocky-mountain-section.org/)<br><sub>Annual AAS Guidance, Navigation and Control Conference (AAS Rocky Mountain Section)</sub> | annual<br><sub>late January / early February</sub> | abstract-only submission (paper or poster) via the AAS GN&C abstract system; papers appea… | early-to-mid September of the previous year (6 Sep 2024, 8 Sep 2025, 14 Sep 2026) | 2027 Breckenridge, United States<br><sub>2027-02-05 ~ 02-10</sub> | 2026-09-14 | CLOSED |
 | [AMS](https://aeromechanisms.com/)<br><sub>Aerospace Mechanisms Symposium</sub> | Biennial (even years), alternating with ESMATS in odd years<br><sub>May</sub> | Summary of about 1000 words plus figures (4 pages max) e-mailed to the general chair; acc… | Mid-to-late November of the year before (about 6 months before the symposium) | 2028 Kennedy Space Center, United States<br><sub>TBA</sub> | – | TBA |
-| [ASC](https://www.space-flight.org/docs/2027_summer/2027_summer.html)<br><sub>AAS/AIAA Astrodynamics Specialist Conference</sub> | annual<br><sub>August (July in 2026; September in 2016)</sub> | extended abstract or draft manuscript (PDF, min. 1,000 words) + 100-word condensed abstra… | early-to-mid April of the event year (late March for 2026) | 2027 Colorado Springs, United States<br><sub>TBA</sub> | – | TBA |
+| [ASC](https://www.space-flight.org/docs/2027_summer/2027_summer.html)<br><sub>AAS/AIAA Astrodynamics Specialist Conference</sub> | annual<br><sub>August (July in 2026; September in 2016)</sub> | extended abstract or draft manuscript (PDF, min. 1,000 words) + 100-word condensed abstra… | early-to-mid April of the event year (late March for 2026) | 2027 Colorado Springs, United States<br><sub>2027-08-01 ~ 08-05</sub> | – | TBA |
 | [ASCEND](https://www.ascend.events/)<br><sub>ASCEND (Accelerating Space Commerce, Exploration, and New Discovery)</sub> | annual (since 2020)<br><sub>May (2026-2027); earlier October/November (2020-2023) and July (2024-2025); June listed for 2028</sub> | abstract of minimum 1,000 words (Word/PDF via ScholarOne) for technical papers; separate … | late September / early October of the previous year (25 Sep 2025 extended, for ASCEND 202… | 2027 Washington, United States<br><sub>2027-05-18 ~ 05-20</sub> | 2026-10-08 | CLOSED |
 | [ECSSMET](https://ecssmet2026.welcome-manager.de/)<br><sub>European Conference on Spacecraft Structures, Materials and Environmental Testing</sub> | Roughly every two years but irregular (2014, 2016, 2018, 2021 virtual, 2023, 2024, 2026)<br><sub>Varies: March-June or September</sub> | Abstract submission reviewed by the technical committee, then a full paper for the procee… | About 4-6 months before the conference | TBA | – | TBA |
 | [ESA GNC & ICATT](https://atpi.eventsair.com/gncicatt/)<br><sub>ESA International Conference on Guidance, Navigation & Control Systems (GNC), joint with the International Conference on Astrodynamics Tools and Techniques (ICATT) since 2021</sub> | Irregular, about every 2-3 years (GNC: 2014, 2017, 2021, 2023, 2026; ICATT standalone in 2016 and 2018)<br><sub>June (2014-2023); late September - early October (2026)</sub> | Abstract submission, then a mandatory full paper (PDF, STIX Two Text font, ESA template);… | About 7 months before the event (2026: 27 Feb 2026) | TBA | – | TBA |
@@ -68,7 +68,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [IAA STC (formerly STM Conference)](https://iaaspace.org/event/13th-space-traffic-conference-2027/)<br><sub>Space Traffic Conference (formerly Annual Space Traffic Management Conference; 'IAA-UT Space Traffic Management Conference')</sub> | annual<br><sub>February-March (Austin era); November/January (Embry-Riddle era)</sub> | abstract (max 500 words, emailed) -> full paper | October of the preceding year for 2027 edition (14 Oct 2026); 2021 edition: 8 Jan 2021 | 2027 Austin, TX, United States<br><sub>2027-03-03 ~ 03-04</sub> | 2026-10-14 | CLOSED |
 | [IAC](https://www.iafastro.org/events/iac/)<br><sub>International Astronautical Congress</sub> | annual<br><sub>September/October</sub> | abstract-only for selection (max 400 words, no tables/drawings), followed by full manuscr… | 28 February (23:59 CET) of the congress year; IAF has frequently extended by about one we… | 2027 Poznan, Poland<br><sub>2027-09-27 ~ 10-01</sub> | 2027-02-28 | OPEN |
 | [ISSS](https://isss2027.pages.surrey.ac.uk/isss2027/)<br><sub>International Symposium on Space Sailing (International Symposium on Solar Sailing until 2019)</sub> | Every 2-4 years (2007, 2010, 2013, 2017, 2019, 2023, 2025)<br><sub>Varies (January, June-August)</sub> | Abstract submission for oral or poster presentation; full papers optional (not required t… | About 3-4.5 months before the symposium | 2027 Guildford, United Kingdom<br><sub>2027-06-21 ~ 06-25</sub> | 2027-01-29 | OPEN |
-| [ISTS](https://ists.ne.jp/the36th/)<br><sub>International Symposium on Space Technology and Science</sub> | Biennial (odd years; the 33rd ran in Feb-Mar 2022)<br><sub>June-July</sub> | Online abstract submission, then a full paper upload; 'No Paper, No Presentation' policy | About 7-8 months before the event (Oct-Dec of the previous year) | 2027 Toyama, Japan<br><sub>2027-07-17 ~ 07-23</sub> | 2026-12-17 | OPEN |
+| [ISTS](https://ists.ne.jp/the36th/)<br><sub>International Symposium on Space Technology and Science</sub> | Biennial (odd years; the 33rd ran in Feb-Mar 2022)<br><sub>June-July</sub> | Online abstract submission, then a full paper upload; 'No Paper, No Presentation' policy | About 7-8 months before the event (Oct-Dec of the previous year) | 2027 Toyama, Japan<br><sub>2027-07-17 ~ 07-23</sub> | 2027-01-15 | OPEN |
 | [SFM](https://www.space-flight.org/docs/2027_winter/2027_winter.html)<br><sub>AAS/AIAA Space Flight Mechanics Meeting</sub> | annual<br><sub>January (February in 2016, 2017, 2021)</sub> | extended abstract or draft manuscript (PDF, min. 1,000 words) + 100-word condensed abstra… | AAS-hosted (odd years): mid-September to early October of the previous year; SciTech-colo… | 2027 New Orleans, United States<br><sub>2027-01-17 ~ 01-21</sub> | 2026-10-04 | CLOSED |
 | [SmallSat](https://smallsat.org/)<br><sub>Small Satellite Conference (Annual AIAA/USU Conference on Small Satellites)</sub> | annual<br><sub>August</sub> | abstract submission for technical sessions (Research & Academia and Enterprise tracks; al… | early February (5 Feb 2026, 11:59 PM MT) | 2027 United States<br><sub>2027-08-01 ~ 08-04</sub> | – | TBA |
 
@@ -165,7 +165,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
-| [2027](https://www.space-flight.org/docs/2027_summer/2027_summer.html) | Colorado Springs, United States | – | TBA | – |
+| [2027](https://www.space-flight.org/docs/2027_summer/2027_summer.html) | Colorado Springs, United States | – | 2027-08-01 ~ 08-05 | – |
 | [2026](https://www.space-flight.org/docs/2026_summer/2026_summer.html) | Whistler, Canada | Hilton Whistler Resort & Spa | 2026-07-26 ~ 07-30 | 2026-03-29 |
 | [2025](https://www.space-flight.org/docs/2025_summer/2025_summer.html) | Boston, United States | Hyatt Regency Boston | 2025-08-10 ~ 08-14 | 2025-04-18 |
 | [2024](https://web.archive.org/web/20240414113423/https://www.space-flight.org/docs/2024_summer/2024_summer.html) | Broomfield, United States | Omni Interlocken Resort | 2024-08-11 ~ 08-15 | 2024-04-19 |
@@ -368,7 +368,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
-| [2027](https://ists.ne.jp/the36th/wp-content/uploads/2026/02/ISTS_A2_20260225_B_04-mini.pdf) | Toyama, Japan | Toyama International Conference Center | 2027-07-17 ~ 07-23 | 2026-12-17 |
+| [2027](https://ists.ne.jp/the36th/) | Toyama, Japan | Toyama International Conference Center | 2027-07-17 ~ 07-23 | 2027-01-15 |
 | [2025](https://ists.ne.jp/the35th/whatsnew/page/2) | Tokushima, Japan | ASTY Tokushima | 2025-07-12 ~ 07-18 | 2024-11-19 |
 | [2023](https://ists.ne.jp/the34th/callforpapers/) | Kurume, Japan | Kurume City Plaza | 2023-06-03 ~ 06-09 | 2022-11-14 |
 | [2022](https://ists.ne.jp/the33rd/call_for_papers/37/) | Beppu (online), Japan | All-online (planned for Beppu, Oita) | 2022-02-26 ~ 03-04 | 2021-08-26 |

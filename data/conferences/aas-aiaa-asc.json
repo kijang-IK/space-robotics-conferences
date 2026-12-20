@@ -26,12 +26,12 @@
     "year": 2027,
     "city": "Colorado Springs",
     "country": "United States",
-    "start_date": null,
-    "end_date": null,
+    "start_date": "2027-08-01",
+    "end_date": "2027-08-05",
     "abstract_deadline": null,
-    "status": "announced (August 2027); dates and deadline not yet posted",
+    "status": "announced (Aug 1-5, 2027); abstract deadline not yet posted",
     "source": "https://www.space-flight.org/docs/2027_summer/2027_summer.html",
-    "notes": "See the 2027 edition entry.",
+    "notes": "See the 2027 edition entry. Weekly update 2026-12-20: start/end dates null → 2027-08-01/2027-08-05 (page now states Colorado Springs, August 1-5 2027); abstract deadline still not posted.",
     "continent": "North America"
   },
   "editions": [
@@ -196,13 +196,13 @@
       "region": "Colorado",
       "country": "United States",
       "venue": null,
-      "start_date": null,
-      "end_date": null,
+      "start_date": "2027-08-01",
+      "end_date": "2027-08-05",
       "abstract_deadline": null,
       "source": "https://www.space-flight.org/docs/2027_summer/2027_summer.html",
       "website": "https://www.space-flight.org/docs/2027_summer/2027_summer.html",
       "continent": "North America",
-      "notes": "Update 2026-12-07: the 2027 page on space-flight.org is now live and says the 2027 ASC \"will be held August in Colorado Springs, CO\". Exact dates are not given; the page still carries the 2026 deadlines (29 Mar 2026) and Canada visa text from the template, so no deadline is taken from it."
+      "notes": "Update 2026-12-07: the 2027 page on space-flight.org is now live and says the 2027 ASC \"will be held August in Colorado Springs, CO\". Exact dates are not given; the page still carries the 2026 deadlines (29 Mar 2026) and Canada visa text from the template, so no deadline is taken from it. Weekly update 2026-12-20: start/end dates null → 2027-08-01/2027-08-05 (page now states Colorado Springs, August 1-5 2027); abstract deadline still not posted."
     }
   ],
   "sources": [
