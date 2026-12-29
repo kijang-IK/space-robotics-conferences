@@ -28,6 +28,9 @@ node scripts/coverage.js next <group>     # repeat until it says "All recorded"
 | `no-info` | the page shows only a past edition, or no deadline | `--search` with the query you ran |
 | `unreachable` | error, timeout or bot check, after trying a second page | `--search` with the query you ran |
 
+If the first `next` of a run already says "All recorded", someone completed today's check before you. Do the full check anyway
+under the next date: put `RUN_DATE=<tomorrow, YYYY-MM-DD>` before every `coverage.js` command and use that date in notes and log names.
+
 `--evidence` is a short statement of what the page showed (dates, deadline, or the exact error). Record only pages you
 actually opened and searches you actually ran in this run. Do not copy last week's evidence.
 
