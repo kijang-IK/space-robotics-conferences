@@ -1,17 +1,37 @@
 # Weekly update procedure
 
-Instructions for the automated weekly run (every Monday 05:00 KST). The goal is to keep
-`data/conferences/*.json` current: newly announced editions, dates, venues, deadlines,
-deadline extensions and changed official URLs. Every change must be backed by a source.
+Instructions for the two automated weekly runs. The goal is to keep `data/conferences/*.json` current:
+newly announced editions, dates, venues, deadlines, deadline extensions and changed official URLs.
+Every change must be backed by a source.
 
-## 1. Find what can have changed
+| Run | Group | When | Conferences |
+|---|---|---|---|
+| International | `intl` | Monday 05:00 KST | every file without `"scope": "domestic"` |
+| Korean domestic | `domestic` | Monday 06:00 KST | files with `"scope": "domestic"` (KSAS, KROS, SASE, ICROS) |
+
+Work only on your own group. **There is no time or turn budget.** A run is finished when
+`node scripts/coverage.js check <group>` prints OK, not when the urgent conferences are done.
+
+## 1. Check every conference, five at a time
 
 ```bash
-node scripts/build.js            # refresh README/CSV with today's date first
-cat data/upcoming.csv
+node scripts/coverage.js next <group>     # prints the next 5 conferences: stored values, pages to open, a search query
+# open the pages, edit the JSON if something changed, then record each one:
+node scripts/coverage.js set <group> <id> <result> --url "<page you opened>" --evidence "<what it said>" [--search "<query>"]
+node scripts/coverage.js next <group>     # repeat until it says "All recorded"
 ```
 
-Check, for **every** conference in `data/conferences/`:
+| result | when | also required |
+|---|---|---|
+| `changed` | you edited the JSON | a `Weekly update YYYY-MM-DD` note in that file |
+| `no-change` | the page confirms the stored values | |
+| `no-info` | the page shows only a past edition, or no deadline | `--search` with the query you ran |
+| `unreachable` | error, timeout or bot check, after trying a second page | `--search` with the query you ran |
+
+`--evidence` is a short statement of what the page showed (dates, deadline, or the exact error). Record only pages you
+actually opened and searches you actually ran in this run. Do not copy last week's evidence.
+
+For each conference check:
 
 - the next edition (`next_edition` and any edition whose `end_date` is today or later),
 - editions whose `abstract_deadline` is null or whose dates are null,
@@ -20,14 +40,18 @@ Check, for **every** conference in `data/conferences/`:
   often extend by 1–3 weeks — the final extended date is the one we store),
 - whether `official_url` or the edition `source` URL now redirects or 404s and has a new home.
 
-Prioritise conferences whose deadline is within the next 60 days or still unannounced — but
-**do not stop after the priority ones.** Every file in `data/conferences/` must appear in the log's
-coverage table (section 3) with one of: `changed`, `checked, no change`, `no new info on site`, or
-`could not open (<reason>)`. A run that leaves conferences out is incomplete. If a site fails,
-try its other pages (key dates, call for papers) and a web search before marking it.
+**A stored URL that still shows last year's edition proves nothing.** Series often move to a new site each time
+(on 2026-12-29, IAA SSEO, ICSSA and UR 2027 were all announced on new sites while the stored pages were unchanged).
+So for `no-info`, search for the next edition by name and year, and try the obvious new address
+(`https://<year>.<domain>`). If a page returns 200 but looks empty, look for an `<iframe src>` in its HTML and open that.
+Aggregator hits are leads: follow them to the official page before storing anything.
 
 ### Korean domestic conferences (`"scope": "domestic"`)
 
+- Watch the notice boards as well as the conference lists: KSAS announces the next year's dates in December at
+  `https://ksas.or.kr/Board/Board.asp?B_CATE=BBS2&PAGENUM2=2` (행사안내), months before the conference list changes. SASE has
+  `https://sase.or.kr/about/about07.asp` (당해년도 사업일정). Notices are often images: download the image with curl and Read it.
+- One society page can settle several conferences (KSAS spring/space/fall, SASE spring/fall), but write separate evidence for each.
 - Sources are the society sites, not web search (domestic deadlines are rarely indexed):
   KSAS `https://ksas.or.kr/Conference/ConferenceList.asp?AC=0`, KROS `https://kros.org/Conference/ConferenceList.asp?AC=0`,
   SASE `https://www.sase.or.kr/`, ICROS `http://www.icros.org/`, plus each file's `official_url` / edition `source`.
@@ -36,6 +60,7 @@ try its other pages (key dates, call for papers) and a web search before marking
 - **Rate limit:** kros.org, sase.or.kr, icros.org and ksas.or.kr blocked our IP after 25–35 quick requests. Open at most
   ~5 pages per society per run, one at a time, at least 10 seconds apart (`sleep 10`). Start from the society's current
   conference list; only open an edition page when the list shows something new.
+- If a society refuses connections, record `unreachable`, and do not try to get around the block (no proxies, no mirrors).
 - Deadlines are KST and are extended often. Store the final date in `abstract_deadline`; when you
   change it because of an extension, keep the first announced date in `original_deadline`.
 
@@ -67,22 +92,25 @@ try its other pages (key dates, call for papers) and a web search before marking
   existing keyword file and `data/keywords/taxonomy.json`).
 - Validate every edited file: `node -e "JSON.parse(require('fs').readFileSync('<file>','utf8'))"`.
 
-## 3. Rebuild, log, publish
+## 3. Check, rebuild, log, publish
 
 ```bash
+node scripts/coverage.js check <group>    # must print OK; if it prints INCOMPLETE, go back to section 1
 node scripts/build.js
+node scripts/coverage.js report <group>   # Markdown coverage table for the log
 ```
 
-Write `data/verification/updates/YYYY-MM-DD.md` (the run date) listing every change as a table
-(conference, year, field, old, new, source), then a **coverage table with one row per conference file**
-(id, result, URL opened), and anything you could not confirm. If nothing changed, still write the file and say so.
+Write the log: `data/verification/updates/YYYY-MM-DD.md` for `intl`, `data/verification/updates/YYYY-MM-DD-domestic.md` for
+`domestic` (use the date in the coverage file name). It holds a table of every change (conference, year, field, old, new, source), the
+output of `report`, and anything you could not confirm. If nothing changed, still write the file and say so.
 
-Then commit and push to `main`:
+Then commit and push to `main`, only through the check:
 
 ```bash
-git add -A
-git commit -m "Weekly update YYYY-MM-DD: <n> changes"
-git push origin main
+node scripts/coverage.js check <group> && git add -A && git commit -m "Weekly update YYYY-MM-DD: <n> changes" && git push origin main
 ```
+
+(For the domestic run: `Weekly update YYYY-MM-DD (domestic): <n> changes`.) The GitHub Action `weekly-coverage` runs
+`coverage.js verify-all` on every push and fails if a log has no complete coverage file.
 
 GitHub Pages redeploys `docs/index.html` automatically after the push.

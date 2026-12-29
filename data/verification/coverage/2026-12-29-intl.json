@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-29",
+  "group": "intl",
+  "entries": {
+    "aas-aiaa-asc": {
+      "result": "no-change",
+      "url": "https://www.space-flight.org/docs/2027_summer/2027_summer.html",
+      "evidence": "Colorado Springs, August 1-5 2027; page says abstract submission coming soon, no deadline"
+    },
+    "aas-aiaa-sfm": {
+      "result": "no-change",
+      "url": "https://www.space-flight.org/docs/2027_winter/2027_winter.html",
+      "evidence": "New Orleans, January 17-21, 2027; manuscript preprints due January 4, 2027"
+    },
+    "aas-gnc-breckenridge": {
+      "result": "no-change",
+      "url": "https://aas-rocky-mountain-section.org/",
+      "evidence": "49th GN&C Conference February 5-10, 2027; abstract submissions have closed"
+    },
+    "aiaa-ascend": {
+      "result": "no-change",
+      "url": "https://www.ascend.events/presenters/submission-guide/",
+      "evidence": "ASCEND 2027 abstracts due 8 p.m. ET, 8 October 2026"
+    },
+    "aiaa-aviation": {
+      "result": "no-change",
+      "url": "https://aviation.aiaa.org/",
+      "evidence": "AVIATION Forum 7-11 June 2027; Call for Content has closed, registration opens February 2027"
+    },
+    "aiaa-scitech": {
+      "result": "no-change",
+      "url": "https://scitech.aiaa.org/about/future-scitech-dates/",
+      "evidence": "SciTech Forum 11-15 January 2027 and 10-14 January 2028"
+    },
+    "aim": {
+      "result": "no-change",
+      "url": "https://aim2027.com/",
+      "evidence": "Contributed/Invited Papers: January 26, 2027; only the TMECH/AIM Focused Session moved, to January 4 (firm)"
+    },
+    "ams": {
+      "result": "no-change",
+      "url": "https://aeromechanisms.com/",
+      "evidence": "49th AMS at NASA Kennedy Space Center, May 2028; no call for papers yet"
+    },
+    "apisat": {
+      "result": "no-info",
+      "url": "https://smartconf.jp/content/apisat2026/",
+      "search": "APISAT 2027 venue dates call for papers",
+      "evidence": "Site still shows only the 2026 Sapporo edition; search found no APISAT 2027 announcement"
+    },
+    "astra": {
+      "result": "no-info",
+      "url": "https://atpi.eventsair.com/25a09--astra-2025/",
+      "search": "ESA ASTRA 2027 Advanced Space Technologies in Robotics and Automation",
+      "evidence": "Page is the past 2025 edition (18th ASTRA); no 2027 edition announced in the search"
+    },
+    "case": {
+      "result": "no-change",
+      "url": "https://2027.ieeecase.org/key-dates/",
+      "evidence": "Regular and special session full paper submission March 1, 2027"
+    },
+    "corl": {
+      "result": "no-info",
+      "url": "https://www.corl.org/",
+      "search": "CoRL 2027 location dates host city",
+      "evidence": "Site still shows CoRL 2026 Austin; search returned only aggregator estimates for 2027"
+    },
+    "ecssmet": {
+      "result": "no-info",
+      "url": "https://ecssmet2026.welcome-manager.de/",
+      "search": "ECSSMET 2028 host",
+      "evidence": "Page thanks the 2026 participants; no next edition named, search found none"
+    },
+    "esa-gnc-icatt": {
+      "result": "no-info",
+      "url": "https://atpi.eventsair.com/gncicatt/",
+      "search": "ICATT ESA GNC next edition 2028 2029 announced",
+      "evidence": "Page is the finished 2026 Sevilla edition; no later edition found"
+    },
+    "esmats": {
+      "result": "no-info",
+      "url": "https://esmats.eu/milan/",
+      "search": "ESMATS 2027 Milan call for papers abstract deadline",
+      "evidence": "Milan, 6-8 October 2027 confirmed; the page gives no abstract deadline"
+    },
+    "eucass": {
+      "result": "no-change",
+      "url": "https://eucass2027.eu/eucass-keydates/",
+      "evidence": "15 Jan 2027 Abstract submission deadline, no extension shown"
+    },
+    "humanoids": {
+      "result": "no-info",
+      "url": "https://www.ieee-ras.org/call-for-proposals-organizing-ieee-ras-humanoids-2027-and-humanoids-2028/",
+      "search": "IEEE-RAS Humanoids 2027 call for papers",
+      "evidence": "Steering committee was still collecting 2027 host bids (EMEA) until December 4, 2026"
+    },
+    "i-sairas": {
+      "result": "no-info",
+      "url": "https://www.isairas-isparo.de/",
+      "search": "i-SAIRAS 2028 next edition host",
+      "evidence": "Page thanks the 2026 Cologne participants; no next edition named"
+    },
+    "iaa-ai-for-space": {
+      "result": "no-change",
+      "url": "https://www.iaa-spaceai.org/",
+      "evidence": "1 February 2027 Abstract submission deadline, 23:59 AoE"
+    },
+    "iaa-dycoss": {
+      "result": "no-info",
+      "url": "https://iaaspace.org/events/",
+      "search": "IAA Conference on Dynamics and Control of Space Systems DyCoSS 2027",
+      "evidence": "IAA upcoming events list only STC 2027 and PDC 2027; no DyCoSS found"
+    },
+    "iaa-fse": {
+      "result": "no-info",
+      "url": "https://iaaspace.org/fse",
+      "search": "13th IAA Symposium on the Future of Space Exploration Turin 2027 abstract deadline",
+      "evidence": "Page still shows the 12th symposium of June 2025; search gives only an undated 2027 listing"
+    },
+    "iaa-icssa": {
+      "result": "changed",
+      "url": "https://ufcd.cventevents.com/event/icssa/summary",
+      "evidence": "6th ICSSA, Naples, April 20-22, 2027; Abstract Submission Deadline: December 15, 2026"
+    },
+    "iaa-pdc": {
+      "result": "no-change",
+      "url": "https://iaaspace.org/event/10th-iaa-planetary-defense-conference-2027/",
+      "evidence": "3-7 May 2027 Montreal; abstract window extended to December 20, 2026, now past"
+    },
+    "iaa-sseo": {
+      "result": "changed",
+      "url": "https://iaa-sseo2027.welcome-manager.de/front/content.php?id_article=607",
+      "evidence": "Berlin, April 26-29, 2027; ABSTRACTS DUE January 18, 2027; student track February 15, 2027"
+    },
+    "iaa-stc": {
+      "result": "no-change",
+      "url": "https://iaaspace.org/event/13th-space-traffic-conference-2027/",
+      "evidence": "Austin, 3-4 March 2027; call for abstracts was extended to October 14"
+    },
+    "iac": {
+      "result": "no-info",
+      "url": "https://www.iafastro.org/events/iac/international-astronautical-congress-2027/",
+      "search": "IAC 2027 Poznan call for abstracts deadline",
+      "evidence": "Poznan, 27 September - 1 October 2027; page shows no abstract deadline, stored value kept"
+    },
+    "icas": {
+      "result": "no-change",
+      "url": "https://www.icas2028.com/",
+      "evidence": "ICAS 2028 Montreal, September 17-22, 2028; coming soon, no call for papers"
+    },
+    "iccas": {
+      "result": "no-change",
+      "url": "https://2027.iccas.org/",
+      "evidence": "May 31, 2027 Submission of full papers"
+    },
+    "icra": {
+      "result": "no-change",
+      "url": "https://2027.ieee-icra.org/",
+      "evidence": "Call for Papers - Submission Closed; Seoul, May 2027"
+    },
+    "icuas": {
+      "result": "no-change",
+      "url": "https://uasconferences.com/2027_icuas/call-for-papers/",
+      "evidence": "February 5, 2027: Full/Invited Papers due"
+    },
+    "ieee-aerospace": {
+      "result": "no-change",
+      "url": "https://aeroconf.org/key-dates",
+      "evidence": "2027 key dates: final paper deadline January 8, 2027; 2027 edition unchanged"
+    },
+    "ifac_wc": {
+      "result": "no-change",
+      "url": "https://conferences.ifac-control.org/wc2029/",
+      "evidence": "24th IFAC World Congress, 8-13 July 2029, Amsterdam; no call for papers yet"
+    },
+    "iros": {
+      "result": "no-change",
+      "url": "https://2027.ieee-iros.org/",
+      "evidence": "Florence, September 27 - October 1, 2027; official site has no paper deadline, RAS calendar still lists March 1"
+    },
+    "isparo": {
+      "result": "no-change",
+      "url": "https://www.isparo2027.space/",
+      "evidence": "Paper submission deadline TBA; December 6-9, 2027"
+    },
+    "isss": {
+      "result": "no-change",
+      "url": "https://isss2027.pages.surrey.ac.uk/isss2027/",
+      "evidence": "Abstract submission closes 29 January 2027"
+    },
+    "ists": {
+      "result": "no-change",
+      "url": "https://ists.ne.jp/the36th/",
+      "evidence": "Abstract Submission Deadline: 15 January, 2027 (Extended), as stored since December 20"
+    },
+    "rss": {
+      "result": "no-change",
+      "url": "https://roboticsconference.org/",
+      "evidence": "Athens, July 6-11, 2027; stage-1 decisions February 5, 2027, submission round is over"
+    },
+    "smallsat": {
+      "result": "changed",
+      "url": "https://smallsat.org/",
+      "search": "smallsat.org 2027 conference dates and deadlines abstract deadline",
+      "evidence": "Direct access timed out; search index of the official homepage shows Abstract Deadline Feb 2, 2027, Salt Palace Convention Center"
+    },
+    "spie-ssnde": {
+      "result": "unreachable",
+      "url": "https://spie.org/conferences-and-exhibitions/smart-structures-nde",
+      "search": "SPIE Smart Structures + Nondestructive Evaluation 2027 Vancouver abstract deadline",
+      "evidence": "Incapsula bot check instead of the page; third-party listings agree on 22-25 March 2027, Vancouver"
+    },
+    "ur": {
+      "result": "changed",
+      "url": "https://2027.ubiquitousrobots.org/",
+      "evidence": "Genoa, Jul 7-10, 2027; Regular/WIP Paper Submission Feb 22, 2027"
+    }
+  },
+  "ids": [
+    "aas-aiaa-asc",
+    "aas-aiaa-sfm",
+    "aas-gnc-breckenridge",
+    "aiaa-ascend",
+    "aiaa-aviation",
+    "aiaa-scitech",
+    "aim",
+    "ams",
+    "apisat",
+    "astra",
+    "case",
+    "corl",
+    "ecssmet",
+    "esa-gnc-icatt",
+    "esmats",
+    "eucass",
+    "humanoids",
+    "i-sairas",
+    "iaa-ai-for-space",
+    "iaa-dycoss",
+    "iaa-fse",
+    "iaa-icssa",
+    "iaa-pdc",
+    "iaa-sseo",
+    "iaa-stc",
+    "iac",
+    "icas",
+    "iccas",
+    "icra",
+    "icuas",
+    "ieee-aerospace",
+    "ifac_wc",
+    "iros",
+    "isparo",
+    "isss",
+    "ists",
+    "rss",
+    "smallsat",
+    "spie-ssnde",
+    "ur"
+  ]
+}

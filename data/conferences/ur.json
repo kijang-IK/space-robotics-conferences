@@ -14,7 +14,7 @@
   ],
   "frequency": "annual",
   "typical_month": "June-July (URAI was held Aug-Oct before 2017)",
-  "official_url": "https://2026.ubiquitousrobots.org/",
+  "official_url": "https://2027.ubiquitousrobots.org/",
   "submission": {
     "type": "full paper (regular 4-8 pages in IEEE Xplore; work-in-progress papers; late-breaking results)",
     "typical_abstract_deadline": "Late January to late March (2026: Feb 27; 2021: Mar 31; 2020: Jan 31 extended to Feb 15)",
@@ -23,14 +23,14 @@
   },
   "next_edition": {
     "year": 2027,
-    "city": null,
-    "country": null,
-    "start_date": null,
-    "end_date": null,
-    "abstract_deadline": null,
-    "status": "not yet announced",
-    "source": null,
-    "continent": null
+    "city": "Genoa",
+    "country": "Italy",
+    "start_date": "2027-07-07",
+    "end_date": "2027-07-10",
+    "abstract_deadline": "2027-02-22",
+    "status": "open",
+    "source": "https://2027.ubiquitousrobots.org/",
+    "continent": "Europe"
   },
   "editions": [
     {
@@ -195,9 +195,24 @@
       "source": "https://2026.ubiquitousrobots.org/",
       "website": "https://2026.ubiquitousrobots.org/",
       "continent": "Asia"
+    },
+    {
+      "year": 2027,
+      "city": "Genoa",
+      "region": null,
+      "country": "Italy",
+      "venue": "Magazzini del Cotone, Porto Antico",
+      "start_date": "2027-07-07",
+      "end_date": "2027-07-10",
+      "abstract_deadline": "2027-02-22",
+      "source": "https://2027.ubiquitousrobots.org/",
+      "website": "https://2027.ubiquitousrobots.org/",
+      "notes": "Weekly update 2026-12-29 (manual catch-up): new edition added (24th). Regular/WIP papers due 2027-02-22; workshop/tutorial proposals 2027-03-29; notification 2027-04-12; late-breaking results 2027-04-30; final papers 2027-05-03. The site content is inside an iframe, so a plain text fetch looks empty.",
+      "continent": "Europe"
     }
   ],
   "sources": [
+    "https://2027.ubiquitousrobots.org/",
     "https://2026.ubiquitousrobots.org/",
     "https://ras.papercept.net/conferences/conferences/UR26/program/",
     "https://www.ieee-ras.org/event/2026-23rd-international-conference-on-ubiquitous-robots-ur-69537/",
@@ -215,7 +230,7 @@
     "https://www.ieee-ras.org/about-ras/ras-calendar/upcoming-ras-events/print/834-urai-2016-international-conference-on-ubiquitous-robots-and-ambient-intelligence",
     "https://www.aconf.org/conf_62068.html"
   ],
-  "notes": "UR 2026 (23rd) took place July 15-18, 2026 in Ibaraki, Osaka - already past. UR 2027 (24th): no city, dates or deadline found anywhere (2027.ubiquitousrobots.org does not resolve as of 2026-10-16) -> 'not yet announced'. Based on recent cycles the paper deadline would likely be Feb-Mar 2027, but this is an inference, not a verified fact. 2015-2017 editions were named URAI (12th-14th). UR 2020 held online on its original dates (June 22-26); its regular/WIP deadline was originally Jan 31, 2020, reported extended to Feb 15, 2020 (mailing-list subject line; body partly garbled). UR 2015 deadline (July 20, 2015) is from an aggregator listing. UR 2025 site (2025.ubiquitousrobots.org) has an expired certificate; event header there reportedly says June 30-July 3. Deadlines for 2016-2019, 2022-2025 not verified (null). Region for Honolulu given as 'North America (Pacific)'.",
+  "notes": "UR 2026 (23rd) took place July 15-18, 2026 in Ibaraki, Osaka - already past. 2015-2017 editions were named URAI (12th-14th). UR 2020 held online on its original dates (June 22-26); its regular/WIP deadline was originally Jan 31, 2020, reported extended to Feb 15, 2020 (mailing-list subject line; body partly garbled). UR 2015 deadline (July 20, 2015) is from an aggregator listing. UR 2025 site (2025.ubiquitousrobots.org) has an expired certificate; event header there reportedly says June 30-July 3. Deadlines for 2016-2019, 2022-2025 not verified (null). Region for Honolulu given as 'North America (Pacific)'.",
   "verification": {
     "claude": "researched 2026-10-16",
     "crosscheck": "independent blind re-research of 2022+ editions, conflicts adjudicated 2026-10-16",

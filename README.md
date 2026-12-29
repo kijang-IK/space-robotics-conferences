@@ -18,7 +18,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?scope=dom`](https://kijang-ik.github.io/space-robotics-conferences/?scope=dom) | 국내 학술대회만 보기 (`intl` = 국제학회만) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-12-27** · 학회 47개 conferences · 개최 기록 481건 editions  
+> **기준일 / As of: 2026-12-29** · 학회 47개 conferences · 개최 기록 484건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -34,10 +34,13 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 |---|---|---|---|---|
 | **2027-01-15** | [EUCASS](https://eucass2027.eu/) | 2027 | Glasgow, United Kingdom | 2027-06-28 ~ 07-02 |
 | **2027-01-15** | [ISTS](https://ists.ne.jp/the36th/) | 2027 | Toyama, Japan | 2027-07-17 ~ 07-23 |
+| **2027-01-18** | [IAA SSEO](https://iaa-sseo2027.welcome-manager.de/front/index.php) | 2027 | Berlin, Germany | 2027-04-26 ~ 04-29 |
 | **2027-01-26** | [AIM](https://aim2027.com/) | 2027 | Calgary, Alberta, Canada | 2027-06-29 ~ 07-02 |
 | **2027-01-29** | [ISSS](https://isss2027.pages.surrey.ac.uk/isss2027/) | 2027 | Guildford, United Kingdom | 2027-06-21 ~ 06-25 |
 | **2027-02-01** | [IAA SpaceAI](https://www.iaa-spaceai.org/) | 2027 | Singapore, Singapore | 2027-07-11 ~ 07-15 |
+| **2027-02-02** | [SmallSat](https://smallsat.org/) | 2027 | Salt Lake City, United States | 2027-08-01 ~ 08-04 |
 | **2027-02-05** | [ICUAS](https://uasconferences.com/2027_icuas/) | 2027 | Fortaleza, Brazil | 2027-06-14 ~ 06-17 |
+| **2027-02-22** | [UR](https://2027.ubiquitousrobots.org/) | 2027 | Genoa, Italy | 2027-07-07 ~ 07-10 |
 | **2027-02-28** | [IAC](https://www.iafastro.org/events/iac/) | 2027 | Poznan, Poland | 2027-09-27 ~ 10-01 |
 | **2027-03-01** | [CASE](https://2027.ieeecase.org/) | 2027 | Linz, Austria | 2027-08-23 ~ 08-27 |
 | **2027-03-01** | [IROS](https://2027.ieee-iros.org/) | 2027 | Florence, Italy | 2027-09-27 ~ 10-01 |
@@ -60,16 +63,16 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [ESMATS](https://esmats.eu/milan/)<br><sub>European Space Mechanisms and Tribology Symposium</sub> | Biennial (odd years), alternating with the AMS in even years<br><sub>September (October in 2027)</sub> | Abstract submission, then a full paper published on esmats.eu. Papers have been online-on… | – | 2027 Milan, Italy<br><sub>2027-10-06 ~ 10-08</sub> | – | TBA |
 | IAA DyCoSS<br><sub>IAA Conference on Dynamics and Control of Space Systems</sub> | nominally biennial (2012, 2014, 2017, 2018); no edition found after 2018<br><sub>March-May</sub> | abstract (max 500 words, via EasyChair) -> full manuscript for accepted papers; proceedin… | January-March of conference year | TBA | – | TBA |
 | [IAA FSE](https://iaaspace.org/event/12th-iaa-symposium-on-the-future-of-space-exploration/)<br><sub>IAA Symposium on the Future of Space Exploration</sub> | biennial 2015-2019, then 2025 (irregular); 13th reportedly planned for 2027<br><sub>June-July</sub> | one-page abstract -> extended abstract/paper/presentation upload; best papers to Acta Ast… | spring (2025: extended abstract 4 Apr 2025) | 2027 Turin, Italy<br><sub>TBA</sub> | – | TBA |
-| [IAA ICSSA](https://iaaspace.org/event/5th-iaa-conference-on-space-situational-awareness-icssa-2026/)<br><sub>IAA Conference on Space Situational Awareness</sub> | roughly biennial (2017, 2020, 2022, 2024, 2026)<br><sub>January-May (varies)</sub> | abstract (Word file via UF portal) -> paper; top papers invited to a special issue of Act… | ~3 months before conference (2026: 5 Jan 2026) | TBA | – | TBA |
+| [IAA ICSSA](https://ufcd.cventevents.com/event/icssa/summary)<br><sub>IAA Conference on Space Situational Awareness</sub> | biennial until 2026, then yearly (2017, 2020, 2022, 2024, 2026, 2027)<br><sub>January-May (varies)</sub> | abstract (Word file via UF portal) -> paper; top papers invited to a special issue of Act… | 3-4 months before the conference (2026: 5 Jan 2026; 2027: 15 Dec 2026) | 2027 Naples, Italy<br><sub>2027-04-20 ~ 04-22</sub> | 2026-12-15 | CLOSED |
 | [IAA PDC](https://iaaspace.org/event/10th-iaa-planetary-defense-conference-2027/)<br><sub>IAA Planetary Defense Conference</sub> | biennial (odd years)<br><sub>April-May</sub> | abstract (250-500 words) -> extended abstract / full manuscript + poster/presentation for… | late November-December of the preceding year | 2027 Montreal, Quebec, Canada<br><sub>2027-05-03 ~ 05-07</sub> | 2026-12-20 | CLOSED |
 | [IAA SpaceAI](https://www.iaa-spaceai.org/)<br><sub>IAA Conference on AI for Space (also titled 'IAA Conference on AI in and for Space'; 1st edition held jointly with ESA's SPAICE conference)</sub> | annual (2024, 2025, 2026, 2027 announced)<br><sub>July-November (Sep 2024, Nov 2025, Aug 2026, Jul 2027)</sub> | short paper (up to 4 pages excl. references) -> single-round double-blind review -> oral/… | About 2-5 months before the conference (2024: 27 May; 2025: 15 Sep; 2026: 15 Jun - all af… | 2027 Singapore, Singapore<br><sub>2027-07-11 ~ 07-15</sub> | 2027-02-01 | OPEN |
-| [IAA SSEO](https://iaaspace.org/sseo)<br><sub>IAA Symposium on Small Satellites for Earth System Observation (formerly 'Small Satellites for Earth Observation')</sub> | biennial (odd years)<br><sub>April-May</sub> | abstract -> selected contributed papers; full paper for proceedings | mid-February of conference year (2025: 15 Feb) | 2027 Berlin (expected), Germany<br><sub>TBA</sub> | – | TBA |
+| [IAA SSEO](https://iaa-sseo2027.welcome-manager.de/front/index.php)<br><sub>IAA Symposium on Small Satellites for Science, Exploration, and Operations (until 2025: 'Small Satellites for Earth System Observation')</sub> | biennial (odd years)<br><sub>April-May</sub> | abstract -> selected contributed papers; full paper for proceedings | mid-January to mid-February of conference year (2025: 15 Feb; 2027: 18 Jan) | 2027 Berlin, Germany<br><sub>2027-04-26 ~ 04-29</sub> | 2027-01-18 | OPEN |
 | [IAA STC (formerly STM Conference)](https://iaaspace.org/event/13th-space-traffic-conference-2027/)<br><sub>Space Traffic Conference (formerly Annual Space Traffic Management Conference; 'IAA-UT Space Traffic Management Conference')</sub> | annual<br><sub>February-March (Austin era); November/January (Embry-Riddle era)</sub> | abstract (max 500 words, emailed) -> full paper | October of the preceding year for 2027 edition (14 Oct 2026); 2021 edition: 8 Jan 2021 | 2027 Austin, TX, United States<br><sub>2027-03-03 ~ 03-04</sub> | 2026-10-14 | CLOSED |
 | [IAC](https://www.iafastro.org/events/iac/)<br><sub>International Astronautical Congress</sub> | annual<br><sub>September/October</sub> | abstract-only for selection (max 400 words, no tables/drawings), followed by full manuscr… | 28 February (23:59 CET) of the congress year; IAF has frequently extended by about one we… | 2027 Poznan, Poland<br><sub>2027-09-27 ~ 10-01</sub> | 2027-02-28 | OPEN |
 | [ISSS](https://isss2027.pages.surrey.ac.uk/isss2027/)<br><sub>International Symposium on Space Sailing (International Symposium on Solar Sailing until 2019)</sub> | Every 2-4 years (2007, 2010, 2013, 2017, 2019, 2023, 2025)<br><sub>Varies (January, June-August)</sub> | Abstract submission for oral or poster presentation; full papers optional (not required t… | About 3-4.5 months before the symposium | 2027 Guildford, United Kingdom<br><sub>2027-06-21 ~ 06-25</sub> | 2027-01-29 | OPEN |
 | [ISTS](https://ists.ne.jp/the36th/)<br><sub>International Symposium on Space Technology and Science</sub> | Biennial (odd years; the 33rd ran in Feb-Mar 2022)<br><sub>June-July</sub> | Online abstract submission, then a full paper upload; 'No Paper, No Presentation' policy | About 7-8 months before the event (Oct-Dec of the previous year) | 2027 Toyama, Japan<br><sub>2027-07-17 ~ 07-23</sub> | 2027-01-15 | OPEN |
 | [SFM](https://www.space-flight.org/docs/2027_winter/2027_winter.html)<br><sub>AAS/AIAA Space Flight Mechanics Meeting</sub> | annual<br><sub>January (February in 2016, 2017, 2021)</sub> | extended abstract or draft manuscript (PDF, min. 1,000 words) + 100-word condensed abstra… | AAS-hosted (odd years): mid-September to early October of the previous year; SciTech-colo… | 2027 New Orleans, United States<br><sub>2027-01-17 ~ 01-21</sub> | 2026-10-04 | CLOSED |
-| [SmallSat](https://smallsat.org/)<br><sub>Small Satellite Conference (Annual AIAA/USU Conference on Small Satellites)</sub> | annual<br><sub>August</sub> | abstract submission for technical sessions (Research & Academia and Enterprise tracks; al… | early February (5 Feb 2026, 11:59 PM MT) | 2027 United States<br><sub>2027-08-01 ~ 08-04</sub> | – | TBA |
+| [SmallSat](https://smallsat.org/)<br><sub>Small Satellite Conference (Annual AIAA/USU Conference on Small Satellites)</sub> | annual<br><sub>August</sub> | abstract submission for technical sessions (Research & Academia and Enterprise tracks; al… | early February (5 Feb 2026, 11:59 PM MT) | 2027 Salt Lake City, United States<br><sub>2027-08-01 ~ 08-04</sub> | 2027-02-02 | OPEN |
 
 ### 항공우주 종합 / Aerospace
 
@@ -103,7 +106,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [ICUAS](https://uasconferences.com/2027_icuas/)<br><sub>International Conference on Unmanned Aircraft Systems</sub> | annual<br><sub>June (2025: May; 2020: September due to COVID-19)</sub> | full paper (double-blind review from 2027); invited sessions; tutorials/workshops; UAV co… | February (Feb 4-27 in 2024-2027) | 2027 Fortaleza, Brazil<br><sub>2027-06-14 ~ 06-17</sub> | 2027-02-05 | OPEN |
 | [IROS](https://2027.ieee-iros.org/)<br><sub>IEEE/RSJ International Conference on Intelligent Robots and Systems</sub> | annual<br><sub>late September to October (Nov in 2019)</sub> | full paper (no abstract-only stage for papers); double-anonymous review; PaperPlaza | No separate abstract stage. Full paper deadline ~March 1 (23:59 US Pacific) of the confer… | 2027 Florence, Italy<br><sub>2027-09-27 ~ 10-01</sub> | 2027-03-01 | OPEN |
 | [RSS](https://roboticsconference.org/)<br><sub>Robotics: Science and Systems</sub> | annual<br><sub>June-July</sub> | full paper, single-track, double-blind; from RSS 2025 a title/abstract registration one w… | Historically late January / early February (AoE) for the full paper (2022: Jan 29; 2023: … | 2027 Athens, Greece<br><sub>2027-07-06 ~ 07-11</sub> | 2026-12-04 | CLOSED |
-| [UR](https://2026.ubiquitousrobots.org/)<br><sub>International Conference on Ubiquitous Robots (formerly URAI - International Conference on Ubiquitous Robots and Ambient Intelligence, renamed in 2018)</sub> | annual<br><sub>June-July (URAI was held Aug-Oct before 2017)</sub> | full paper (regular 4-8 pages in IEEE Xplore; work-in-progress papers; late-breaking resu… | Late January to late March (2026: Feb 27; 2021: Mar 31; 2020: Jan 31 extended to Feb 15) | 2027 TBA<br><sub>TBA</sub> | – | TBA |
+| [UR](https://2027.ubiquitousrobots.org/)<br><sub>International Conference on Ubiquitous Robots (formerly URAI - International Conference on Ubiquitous Robots and Ambient Intelligence, renamed in 2018)</sub> | annual<br><sub>June-July (URAI was held Aug-Oct before 2017)</sub> | full paper (regular 4-8 pages in IEEE Xplore; work-in-progress papers; late-breaking resu… | Late January to late March (2026: Feb 27; 2021: Mar 31; 2020: Jan 31 extended to Feb 15) | 2027 Genoa, Italy<br><sub>2027-07-07 ~ 07-10</sub> | 2027-02-22 | OPEN |
 
 ### 제어 / Control
 
@@ -259,10 +262,11 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 </details>
 
-<details><summary><b>IAA ICSSA</b> — IAA Conference on Space Situational Awareness (5)</summary>
+<details><summary><b>IAA ICSSA</b> — IAA Conference on Space Situational Awareness (6)</summary>
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
+| [2027](https://ufcd.cventevents.com/event/icssa/summary) | Naples, Italy | Unina Congress Center, University of Naples Federico II | 2027-04-20 ~ 04-22 | 2026-12-15 |
 | [2026](https://iaaspace.org/event/5th-iaa-conference-on-space-situational-awareness-icssa-2026/) | Tres Cantos (Madrid), Spain | GMV | 2026-04-07 ~ 04-09 | 2026-01-05 |
 | [2024](https://iaaspace.org/event/4th-iaa-conference-on-space-situational-awareness-icssa-2024/) | Daytona Beach, FL, United States | – | 2024-05-08 ~ 05-10 | 2024-02-29 |
 | [2022](https://iaaspace.org/event/3rd-iaa-conference-on-space-situational-awareness-icssa-2022/) | Madrid, Spain | – | 2022-04-04 ~ 04-06 | 2022-01-27 |
@@ -296,10 +300,11 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 </details>
 
-<details><summary><b>IAA SSEO</b> — IAA Symposium on Small Satellites for Earth System Observation (formerly 'Small Satellites for Earth Observation') (6)</summary>
+<details><summary><b>IAA SSEO</b> — IAA Symposium on Small Satellites for Science, Exploration, and Operations (until 2025: 'Small Satellites for Earth System Observation') (7)</summary>
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
+| [2027](https://iaa-sseo2027.welcome-manager.de/front/content.php?id_article=607) | Berlin, Germany | Ludwig-Erhard-Haus (IHK Berlin) | 2027-04-26 ~ 04-29 | 2027-01-18 |
 | [2025](https://iaaspace.org/sseo) | Berlin, Germany | Ludwig-Erhard-Haus (IHK Berlin), Fasanenstrasse 85 | 2025-05-04 ~ 05-08 | 2025-02-15 |
 | [2023](https://event.dlr.de/en/event/the-14th-iaa-symposium-on-small-satellites-for-earth-system-observation/) | Berlin, Germany | Ludwig-Erhard-Haus (IHK Berlin), Fasanenstrasse 85 | 2023-05-07 ~ 05-11 | 2022-11-28 |
 | [2021](https://spacepolicyonline.com/?p=40253) | Virtual (originally planned for Berlin), Germany | – | 2021-04-27 ~ 04-29 | – |
@@ -401,7 +406,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
-| [2027](https://smallsat.org/) | United States | – | 2027-08-01 ~ 08-04 | – |
+| [2027](https://smallsat.org/) | Salt Lake City, United States | Salt Palace Convention Center | 2027-08-01 ~ 08-04 | 2027-02-02 |
 | [2026](https://smallsat.org/conference/dates-and-deadlines) | Salt Lake City, United States | Salt Palace Convention Center | 2026-08-23 ~ 08-26 | 2026-02-05 |
 | [2025](https://web.archive.org/web/20250127210521/https://smallsat.org/) | Salt Lake City, United States | Salt Palace Convention Center | 2025-08-10 ~ 08-13 | 2025-02-04 |
 | [2024](https://spacepolicyonline.com/events/2024-smallsat-conference-aug-3-8-2024-logan-ut/) | Logan, United States | Utah State University campus | 2024-08-03 ~ 08-08 | – |
@@ -754,10 +759,11 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 </details>
 
-<details><summary><b>UR</b> — International Conference on Ubiquitous Robots (formerly URAI - International Conference on Ubiquitous Robots and Ambient Intelligence, renamed in 2018) (12)</summary>
+<details><summary><b>UR</b> — International Conference on Ubiquitous Robots (formerly URAI - International Conference on Ubiquitous Robots and Ambient Intelligence, renamed in 2018) (13)</summary>
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
+| [2027](https://2027.ubiquitousrobots.org/) | Genoa, Italy | Magazzini del Cotone, Porto Antico | 2027-07-07 ~ 07-10 | 2027-02-22 |
 | [2026](https://2026.ubiquitousrobots.org/) | Ibaraki, Osaka, Japan | Ritsumeikan University, Osaka Ibaraki Campus (OIC) | 2026-07-15 ~ 07-18 | 2026-02-27 |
 | [2025](https://web.archive.org/web/20250522084135/https://2025.ubiquitousrobots.org/) | College Station, Texas, United States | Texas A&M University | 2025-06-30 ~ 07-02 | 2025-03-08 |
 | [2024](https://web.archive.org/web/20240419162222/https://2024.ubiquitousrobots.org/call-for-papers/) | New York, New York, United States | NYU Kimmel Center for University Life | 2024-06-24 ~ 06-27 | 2024-02-02 |
@@ -850,7 +856,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
-| 2027 | Gyeongju, South Korea | – | 2027-06-23 ~ 06-25 | – |
+| [2027](https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2) | Gyeongju, South Korea | 라한셀렉트 (Lahan Select Gyeongju) | 2027-06-23 ~ 06-25 | – |
 | [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20260301) | Busan, South Korea | 파라다이스호텔 부산 | 2026-06-24 ~ 06-26 | 2026-05-15 |
 | [2025](https://web.archive.org/web/20250719085139/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250301&CpPage=1284) | Yeosu, South Korea | 디오션 여수 | 2025-06-25 ~ 06-27 | 2025-05-09 |
 | [2024](https://web.archive.org/web/20240526205754/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240301&CpPage=1249) | Changwon, South Korea | 창원컨벤션센터 | 2024-06-26 ~ 06-28 | 2024-05-17 |
@@ -862,7 +868,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
-| 2027 | Hongcheon, South Korea | 비발디파크 (Vivaldi Park) | 2027-11-09 ~ 11-12 | – |
+| [2027](https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2) | Hongcheon, South Korea | 비발디파크 (Vivaldi Park) | 2027-11-09 ~ 11-12 | – |
 | [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20260701) | Jeongseon, South Korea | 하이원리조트 | 2026-11-10 ~ 11-13 | 2026-09-11 |
 | [2025](https://web.archive.org/web/20260808133527/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20250701) | Goseong, South Korea | 델피노리조트 | 2025-11-11 ~ 11-14 | 2025-09-12 |
 | [2024](https://web.archive.org/web/20250719081611/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240701) | Jeongseon, South Korea | 하이원리조트 | 2024-11-13 ~ 11-15 | 2024-09-13 |
@@ -882,7 +888,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 
 | 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
 |---|---|---|---|---|
-| 2027 | Jeju, South Korea | 제주신화월드 (Jeju Shinhwa World) | 2027-04-06 ~ 04-09 | – |
+| [2027](https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2) | Jeju, South Korea | 제주신화월드 (Jeju Shinhwa World) | 2027-04-06 ~ 04-09 | – |
 | [2026](https://ksas.or.kr/Conference/ConferenceView.asp?AC=99&CODE=CC20251202) | Jeju, South Korea | 신화월드(제주) | 2026-03-31 ~ 04-03 | 2026-02-23 |
 | [2025](https://web.archive.org/web/20260513030956/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20241201&CpPage=1274) | Jeju, South Korea | 신화월드 랜딩관 | 2025-04-02 ~ 04-04 | 2025-02-21 |
 | [2024](https://web.archive.org/web/20240526215050/https://ksas.or.kr/Conference/ConferenceView.asp?AC=0&CODE=CC20240101&CpPage=1248) | Jeju, South Korea | 라마다프라자제주호텔 | 2024-04-03 ~ 04-05 | 2024-02-23 |

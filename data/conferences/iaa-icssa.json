@@ -12,25 +12,25 @@
     "GNC",
     "space traffic management"
   ],
-  "frequency": "roughly biennial (2017, 2020, 2022, 2024, 2026)",
+  "frequency": "biennial until 2026, then yearly (2017, 2020, 2022, 2024, 2026, 2027)",
   "typical_month": "January-May (varies)",
   "official_url": "https://iaaspace.org/icssa",
   "submission": {
     "type": "abstract (Word file via UF portal) -> paper; top papers invited to a special issue of Acta Astronautica",
-    "typical_abstract_deadline": "~3 months before conference (2026: 5 Jan 2026)",
+    "typical_abstract_deadline": "3-4 months before the conference (2026: 5 Jan 2026; 2027: 15 Dec 2026)",
     "typical_final_deadline": "~1 month before conference (2026: 7 Mar 2026)",
     "notes": "Presenting author must register. Best Student Paper Award (3 papers). An earlier 2026 call (Sep 2025) listed 15 Jan 2026; another IAA page listed 15 Dec 2025."
   },
   "next_edition": {
-    "year": null,
-    "city": null,
-    "country": null,
-    "start_date": null,
-    "end_date": null,
-    "abstract_deadline": null,
-    "status": "not yet announced",
-    "source": "https://iaaspace.org/icssa",
-    "continent": null
+    "year": 2027,
+    "city": "Naples",
+    "country": "Italy",
+    "start_date": "2027-04-20",
+    "end_date": "2027-04-22",
+    "abstract_deadline": "2026-12-15",
+    "status": "closed",
+    "source": "https://ufcd.cventevents.com/event/icssa/summary",
+    "continent": "Europe"
   },
   "editions": [
     {
@@ -101,16 +101,32 @@
       "edition": "5th",
       "notes": "Call PDF: https://iaaspace.org/wp-content/uploads/2025/12/2026ICSSAcall.pdf. Cross-checked 2026-10-16: city ordering differs from independent pass (\"Madrid (Tres Cantos)\") but is the same place (GMV, Tres Cantos); no change.",
       "continent": "Europe"
+    },
+    {
+      "year": 2027,
+      "city": "Naples",
+      "region": null,
+      "country": "Italy",
+      "venue": "Unina Congress Center, University of Naples Federico II",
+      "start_date": "2027-04-20",
+      "end_date": "2027-04-22",
+      "abstract_deadline": "2026-12-15",
+      "source": "https://ufcd.cventevents.com/event/icssa/summary",
+      "website": "https://ufcd.cventevents.com/event/icssa/summary",
+      "edition": "6th",
+      "notes": "Weekly update 2026-12-29 (manual catch-up): new edition added from the official registration site. Abstracts were due 2026-12-15 (already past when found; no extension shown). Acceptance 2027-01-15, papers 2027-03-15.",
+      "continent": "Europe"
     }
   ],
   "sources": [
+    "https://ufcd.cventevents.com/event/icssa/summary",
     "https://iaaspace.org/icssa",
     "https://iaaspace.org/event/5th-iaa-conference-on-space-situational-awareness-icssa-2026/",
     "https://iaaspace.org/wp-content/uploads/2025/12/2026ICSSAcall.pdf",
     "https://iaaspace.org/wp-content/uploads/2025/09/ICSSA2026call.pdf",
     "https://conferences.aa.ufl.edu/archives/2813"
   ],
-  "notes": "6th ICSSA not announced as of 2026-10-16 (pattern suggests ~2028, unverified). Venues for 2017-2024 and abstract deadlines before 2026 not verified (null).",
+  "notes": "The series moved from a biennial to a yearly rhythm (2026, 2027). iaaspace.org/icssa still showed the 2026 edition on 2026-12-29. Venues for 2017-2024 and abstract deadlines before 2026 not verified (null).",
   "verification": {
     "claude": "researched 2026-10-16",
     "crosscheck": "independent blind re-research of 2022+ editions, conflicts adjudicated 2026-10-16",

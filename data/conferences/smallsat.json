@@ -24,12 +24,12 @@
   },
   "next_edition": {
     "year": 2027,
-    "city": null,
+    "city": "Salt Lake City",
     "country": "United States",
     "start_date": "2027-08-01",
     "end_date": "2027-08-04",
-    "abstract_deadline": null,
-    "status": "not yet announced",
+    "abstract_deadline": "2027-02-02",
+    "status": "open",
     "source": "https://smallsat.org/",
     "continent": "North America"
   },
@@ -192,16 +192,16 @@
     },
     {
       "year": 2027,
-      "city": null,
-      "region": null,
+      "city": "Salt Lake City",
+      "region": "Utah",
       "country": "United States",
-      "venue": null,
+      "venue": "Salt Palace Convention Center",
       "start_date": "2027-08-01",
       "end_date": "2027-08-04",
-      "abstract_deadline": null,
+      "abstract_deadline": "2027-02-02",
       "source": "https://smallsat.org/",
       "continent": "North America",
-      "notes": "41st. Official site shows only 'Save the Date 2027 August 1-4' with no venue. A third-party listing says Salt Palace Convention Center, Salt Lake City (https://theflyingengineer.com/aviation-events/small-satellite-conference-2027/); other listings give conflicting dates (Aug 15-18 or Aug 23-26, 2027) - official dates used. GPT cross-check 2026-11-02: city null vs GPT 'Salt Lake City' -> left null; official smallsat.org 'SmallSat 2027 Save the Date August 1-4, 2027' gives no venue/city; Salt Lake City appears only in the 2026 block and a generic site footer ('Hosted in Salt Lake City, UT, USA'), not stated for 2027. Likely but unconfirmed."
+      "notes": "41st. Weekly update 2026-12-29 (manual catch-up): abstract_deadline null → 2027-02-02, city/venue null → Salt Lake City, Salt Palace Convention Center. Read from the search index of the official smallsat.org homepage; the site itself timed out from our network, so confirm on the site before submitting."
     }
   ],
   "sources": [
@@ -213,7 +213,7 @@
     "https://www.gpsworld.com/smallsat-conference-heads-to-salt-lake-city",
     "https://theflyingengineer.com/aviation-events/small-satellite-conference-2027/"
   ],
-  "notes": "As of 2026-10-16 the official Dates & Deadlines page still shows the 2026 cycle; the 2027 call for abstracts and deadline are not yet published (by pattern, early February 2027 - inference only). 2027 city/venue not stated on the official site (likely Salt Lake City per a third-party listing). Per-edition abstract deadlines 2015-2025 not verified (null). Logan editions were held on the USU campus (specific buildings not recorded).",
+  "notes": "The 2027 student-competition deadline is not confirmed. Per-edition abstract deadlines 2015-2025 not verified (null). Logan editions were held on the USU campus (specific buildings not recorded).",
   "verification": {
     "claude": "researched 2026-10-16",
     "gpt": "GPT (Codex, gpt-6.1-sol) blind cross-check of 2022+ editions 2026-11-02, differences adjudicated"

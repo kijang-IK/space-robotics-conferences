@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "group": "domestic",
+  "entries": {
+    "icros": {
+      "result": "no-change",
+      "url": "https://2027.icros.org/",
+      "evidence": "2027년 4월 25일(일) 논문 접수 마감일; 6/30~7/3 소노캄 델피노"
+    },
+    "kroc": {
+      "result": "no-change",
+      "url": "https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260604&B_CATE=BBC1",
+      "evidence": "2026.11.26 논문 접수 마감(연장X); 2027.02.14~17 소노벨 비발디파크"
+    },
+    "ksas-spring": {
+      "result": "changed",
+      "url": "https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2",
+      "evidence": "2026-12-10 공지: 춘계학술대회 2027년 4월 6일~9일 신화월드(제주), 논문모집 추후 안내"
+    },
+    "ksas-space": {
+      "result": "changed",
+      "url": "https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2",
+      "evidence": "2026-12-10 공지: 우주학술대회 2027년 6월 23일~25일 라한셀렉트(경주), 논문모집 추후 안내"
+    },
+    "ksas-fall": {
+      "result": "changed",
+      "url": "https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2",
+      "evidence": "2026-12-10 공지: 추계학술대회 2027년 11월 9일~12일 비발디파크(강원), 논문모집 추후 안내"
+    },
+    "sase-spring": {
+      "result": "no-info",
+      "url": "https://sase.or.kr/conference/conference01_1.asp?AC=0",
+      "search": "항공우주시스템공학회 2027 춘계학술대회 일정",
+      "evidence": "국내학술대회 목록의 최신 춘계는 2026-05-06 부산; 2027 춘계 공지 없음"
+    },
+    "sase-fall": {
+      "result": "no-info",
+      "url": "https://sase.or.kr/about/about07.asp",
+      "search": "항공우주시스템공학회 2027 추계학술대회 일정",
+      "evidence": "당해년도 사업일정이 아직 2026년도 계획(추계 9/16~19); 2027 추계 일정 없음"
+    }
+  },
+  "ids": [
+    "icros",
+    "kroc",
+    "ksas-fall",
+    "ksas-space",
+    "ksas-spring",
+    "sase-fall",
+    "sase-spring"
+  ]
+}

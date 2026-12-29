@@ -35,9 +35,9 @@
     "end_date": "2027-04-09",
     "abstract_deadline": null,
     "status": "tba",
-    "source": null,
+    "source": "https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2",
     "continent": "Asia",
-    "notes": "Dates and venue provided by the tracker maintainer on 2026-12-14; not yet confirmed on the KSAS conference list (ksas.or.kr was unreachable from our network). Submission deadline not announced."
+    "notes": "Weekly update 2026-12-29 (manual catch-up): dates and venue confirmed by the KSAS notice of 2026-12-10 (\"2027년도 한국항공우주학회 학술행사 안내\"). Call for papers and submission deadline not announced yet."
   },
   "editions": [
     {
@@ -210,9 +210,9 @@
       "start_date": "2027-04-06",
       "end_date": "2027-04-09",
       "abstract_deadline": null,
-      "source": null,
+      "source": "https://ksas.or.kr/board/board.asp?b_code=3643&Action=content&GotoPage=1&B_CATE=BBS2",
       "continent": "Asia",
-      "notes": "Dates and venue provided by the tracker maintainer on 2026-12-14; not yet confirmed on the KSAS conference list (ksas.or.kr was unreachable from our network). Submission deadline not announced."
+      "notes": "Weekly update 2026-12-29 (manual catch-up): dates and venue confirmed by the KSAS notice of 2026-12-10 (\"2027년도 한국항공우주학회 학술행사 안내\"). Call for papers and submission deadline not announced yet."
     }
   ]
 }

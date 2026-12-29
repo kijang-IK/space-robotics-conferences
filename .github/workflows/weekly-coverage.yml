@@ -1,0 +1,16 @@
+name: weekly-coverage
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'scripts/**', '.github/workflows/weekly-coverage.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every conference was checked in each weekly run
+        run: node scripts/coverage.js verify-all
+      - name: Site data builds
+        run: node scripts/build.js

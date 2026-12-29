@@ -20,9 +20,9 @@ i-sairas,i-SAIRAS,space-robotics,,2026,"Cologne, Germany",2026-11-03 ~ 11-06,202
 iaa-ai-for-space,IAA SpaceAI,space,,2027,"Singapore, Singapore",2027-07-11 ~ 07-15,2027,2027-02-01,OPEN,https://www.iaa-spaceai.org/,https://www.iaa-spaceai.org/
 iaa-dycoss,IAA DyCoSS,space,,,TBA,TBA,,,TBA,,
 iaa-fse,IAA FSE,space,,2027,"Turin, Italy",TBA,2027,,TBA,https://iaaspace.org/event/12th-iaa-symposium-on-the-future-of-space-exploration/,https://iaaspace.org/fse
-iaa-icssa,IAA ICSSA,space,,,TBA,TBA,,,TBA,https://iaaspace.org/event/5th-iaa-conference-on-space-situational-awareness-icssa-2026/,https://iaaspace.org/icssa
+iaa-icssa,IAA ICSSA,space,,2027,"Naples, Italy",2027-04-20 ~ 04-22,2027,2026-12-15,CLOSED,https://ufcd.cventevents.com/event/icssa/summary,https://iaaspace.org/icssa
 iaa-pdc,IAA PDC,space,,2027,"Montreal, Quebec, Canada",2027-05-03 ~ 05-07,2027,2026-12-20,CLOSED,https://iaaspace.org/event/10th-iaa-planetary-defense-conference-2027/,https://iaaspace.org/pdc
-iaa-sseo,IAA SSEO,space,,2027,"Berlin (expected), Germany",TBA,2027,,TBA,https://iaaspace.org/sseo,https://iaaspace.org/sseo
+iaa-sseo,IAA SSEO,space,,2027,"Berlin, Germany",2027-04-26 ~ 04-29,2027,2027-01-18,OPEN,https://iaa-sseo2027.welcome-manager.de/front/index.php,https://iaaspace.org/sseo
 iaa-stc,IAA STC (formerly STM Conference),space,,2027,"Austin, TX, United States",2027-03-03 ~ 03-04,2027,2026-10-14,CLOSED,https://iaaspace.org/event/13th-space-traffic-conference-2027/,https://iaaspace.org/stc
 iac,IAC,space,,2027,"Poznan, Poland",2027-09-27 ~ 10-01,2027,2027-02-28,OPEN,https://www.iafastro.org/events/iac/,https://www.iafastro.org/events/iac/
 icas,ICAS,aerospace,,2028,"Montreal, Canada",2028-09-17 ~ 09-22,2028,,TBA,https://www.icas2028.com/,https://www.icas.org/
@@ -43,6 +43,6 @@ ksas-spring,KSAS 춘계,aerospace,domestic,2027,"Jeju, South Korea",2027-04-06 ~
 rss,RSS,robotics,,2027,"Athens, Greece",2027-07-06 ~ 07-11,2027,2026-12-04,CLOSED,https://roboticsconference.org/,https://roboticsconference.org/
 sase-fall,SASE 추계,aerospace,domestic,2027,South Korea,TBA,2027,,TBA,https://sase.or.kr/proceedings/2025b/post.asp,https://sase.or.kr/conference/conference01_1.asp?AC=0
 sase-spring,SASE 춘계,aerospace,domestic,2027,South Korea,TBA,2027,,TBA,https://sase.or.kr/proceedings/2026a/post.asp,https://sase.or.kr/conference/conference01_1.asp?AC=0
-smallsat,SmallSat,space,,2027,United States,2027-08-01 ~ 08-04,2027,,TBA,https://smallsat.org/,https://smallsat.org/
+smallsat,SmallSat,space,,2027,"Salt Lake City, United States",2027-08-01 ~ 08-04,2027,2027-02-02,OPEN,https://smallsat.org/,https://smallsat.org/
 spie-ssnde,SPIE SS+NDE,aerospace,,2027,"Vancouver, Canada",2027-03-22 ~ 03-25,2027,2026-09-30,CLOSED,https://spie.org/conferences-and-exhibitions/smart-structures-nde,https://spie.org/conferences-and-exhibitions/smart-structures-nde
-ur,UR,robotics,,2027,TBA,TBA,2027,,TBA,https://2026.ubiquitousrobots.org/,https://2026.ubiquitousrobots.org/
+ur,UR,robotics,,2027,"Genoa, Italy",2027-07-07 ~ 07-10,2027,2027-02-22,OPEN,https://2027.ubiquitousrobots.org/,https://2027.ubiquitousrobots.org/
