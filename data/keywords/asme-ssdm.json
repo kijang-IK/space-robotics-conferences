@@ -1,0 +1,187 @@
+{
+ "id": "asme-ssdm",
+ "edition_analyzed": 2026,
+ "method": "program-sessions",
+ "method_note": "Counted the 54 technical sessions in the session list of the official SSDM 2026 Conference Program (Long Beach, 8-10 Jun 2026); the poster session, plenaries and keynotes were excluded. Session numbers in the list are not continuous. Each session = 1 unit split across at most 2 keywords. Structures, structural dynamics, aeroelasticity and materials sessions map to structures, which the taxonomy does not divide further, so that keyword dominates. AI/ML sessions are split 0.5 structures / 0.5 ai-ml, health monitoring 0.5 structures / 0.5 phm, spacecraft and space structures 0.5 structures / 0.5 space-systems, and ISAM 0.5 structures / 0.5 osam. Keywords below 0.02 (phm 1 unit, osam 0.5 unit) were dropped and the rest renormalized to sum to 1. Paper titles were not screened, so deployable structures are not counted separately.",
+ "tracks": [
+  {
+   "name": "Aerospace structures: mechanics and computational methods",
+   "sessions": 3,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Adaptive and Multifunctional Aerospace Structures",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Advanced Manufacturing (structures)",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "AI and Machine Learning for Aerospace Structures",
+   "sessions": 3,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Impact, Damage, Fatigue, and Fracture of Composite Structures",
+   "sessions": 3,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Nonlinear Structural Behavior and Stability",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Structural Health Monitoring and Nondestructive Evaluation",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Peridynamics and Nonlocal Modeling",
+   "sessions": 3,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Structural Design and Analysis of Spacecraft Structures",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Special Session (Librescu): Aeroelasticity and Structural Mechanics",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "In-Space Servicing, Assembly, and Manufacturing (ISAM)",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Aero-, Servo-, Thermo-Elasticity",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Nonlinear Dynamics, Flexible Multibody Dynamics and Rotordynamics",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Aeroacoustics, Dynamic Loads, Vibration and Control",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Computational Methods and Modelling",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Experimental Studies in Structural Dynamics",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Machine Learning in Structural Dynamics and Aeroelasticity",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Space Structures",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Advanced Manufacturing (materials)",
+   "sessions": 3,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Applications of AI (materials)",
+   "sessions": 3,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Architected Materials/Metamaterials",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Damage, Fatigue, and Fracture (materials)",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Emerging Materials Technology",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Integrated Computational Materials Engineering",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Materials for Extreme Environments",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Micromechanics and Multiscale Modeling",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Multifunctional Materials",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Structural Bonding and Surface Modifications",
+   "sessions": 1,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  },
+  {
+   "name": "Testing and Characterization",
+   "sessions": 2,
+   "url": "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf"
+  }
+ ],
+ "keywords": [
+  {
+   "id": "structures",
+   "weight": 0.905,
+   "evidence": "47.5 of 54 session-units: Aerospace structures: mechanics and computational methods (3); Adaptive and Multifunctional Aerospace Structures (1); Advanced Manufacturing (structures) (1); AI and Machine Learning for Aerospace Structures (1.5); Impact, Damage, Fatigue, and Fracture of Composite Structures (3); Nonlinear Structural Behavior and Stability (1); Structural Health Monitoring and Nondestructive Evaluation (1); Peridynamics and Nonlocal Modeling (3); Structural Design and Analysis of Spacecraft Structures (1); Special Session (Librescu): Aeroelasticity and Structural Mechanics (1); In-Space Servicing, Assembly, and Manufacturing (ISAM) (0.5); Aero-, Servo-, Thermo-Elasticity (2); Nonlinear Dynamics, Flexible Multibody Dynamics and Rotordynamics (2); Aeroacoustics, Dynamic Loads, Vibration and Control (2); Computational Methods and Modelling (2); Experimental Studies in Structural Dynamics (2); Machine Learning in Structural Dynamics and Aeroelasticity (0.5); Space Structures (0.5); Advanced Manufacturing (materials) (3); Applications of AI (materials) (1.5); Architected Materials/Metamaterials (2); Damage, Fatigue, and Fracture (materials) (2); Emerging Materials Technology (1); Integrated Computational Materials Engineering (1); Materials for Extreme Environments (2); Micromechanics and Multiscale Modeling (2); Multifunctional Materials (2); Structural Bonding and Surface Modifications (1); Testing and Characterization (2)"
+  },
+  {
+   "id": "ai-ml",
+   "weight": 0.067,
+   "evidence": "3.5 of 54 session-units: AI and Machine Learning for Aerospace Structures (1.5); Machine Learning in Structural Dynamics and Aeroelasticity (0.5); Applications of AI (materials) (1.5)"
+  },
+  {
+   "id": "space-systems",
+   "weight": 0.029,
+   "evidence": "1.5 of 54 session-units: Structural Design and Analysis of Spacecraft Structures (1); Space Structures (0.5)"
+  }
+ ],
+ "top_terms": [
+  "composite damage, fatigue and fracture",
+  "peridynamics and nonlocal modeling",
+  "AI/ML for structures and materials",
+  "aeroelasticity",
+  "nonlinear and flexible multibody dynamics",
+  "architected materials and metamaterials",
+  "spacecraft structures",
+  "in-space servicing, assembly and manufacturing",
+  "structural health monitoring",
+  "materials for extreme environments"
+ ],
+ "sources": [
+  "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf",
+  "https://event.asme.org/SSDM/Program/Tracks-Topics"
+ ],
+ "retrieved": "2026-12-30"
+}

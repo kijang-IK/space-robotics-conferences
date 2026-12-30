@@ -1,0 +1,114 @@
+{
+  "id": "asme-ssdm",
+  "short_name": "ASME SSDM",
+  "full_name": "ASME Aerospace Structures, Structural Dynamics, and Materials Conference",
+  "category": "aerospace",
+  "organizer": "American Society of Mechanical Engineers (ASME), Aerospace Division",
+  "fields": [
+    "aerospace structures (composites, nonlinear problems, damage and fracture)",
+    "structural dynamics and aeroelasticity of aircraft, rotorcraft and spacecraft",
+    "aerospace materials and advanced manufacturing",
+    "spacecraft structures and in-space servicing, assembly and manufacturing",
+    "AI and machine learning for structures and materials",
+    "structural health monitoring and nondestructive evaluation"
+  ],
+  "frequency": "annual (since 2023)",
+  "typical_month": "Late April to June",
+  "official_url": "https://event.asme.org/SSDM",
+  "submission": {
+    "type": "Abstract, then full-length paper for review; or a presentation-only / poster abstract with a separate, later deadline",
+    "typical_abstract_deadline": "Late September to late November of the previous year; presentation-only abstracts mid-January to mid-February",
+    "typical_final_deadline": "Full-length paper for review mid-November to mid-January; final paper early February to late March",
+    "notes": "2026: abstracts 3 Nov 2025, full-length papers for review 12 Jan 2026 (submission site), presentation-only abstracts 17 Feb 2026, final papers 16 Mar 2026. Deadlines expire at 11:59 pm ET. Presentation-only deadlines of earlier editions are in the edition notes."
+  },
+  "next_edition": {
+    "year": null,
+    "city": null,
+    "country": null,
+    "start_date": null,
+    "end_date": null,
+    "abstract_deadline": null,
+    "status": "not yet announced",
+    "source": "https://event.asme.org/SSDM",
+    "notes": "As of 2026-12-30 the official page still shows SSDM 2026 and /SSDM-2027 returns 404. The SSDM 2026 programme mentions preparing for SSDM 2027 but gives no dates or place. Abstracts for the four past editions closed between September and November of the previous year, so the 2027 call is late against the pattern. Do not confuse it with the Solid State Devices and Materials conference (SSDM2027, Osaka, September 2027), which is unrelated.",
+    "continent": null
+  },
+  "editions": [
+    {
+      "year": 2023,
+      "city": "San Diego",
+      "region": "California",
+      "country": "United States",
+      "venue": "Westin San Diego Bayview",
+      "start_date": "2023-06-19",
+      "end_date": "2023-06-21",
+      "abstract_deadline": "2022-11-28",
+      "source": "https://event.asme.org/SSDM-2023",
+      "website": "https://event.asme.org/SSDM-2023",
+      "continent": "North America",
+      "notes": "1st edition. The official page marks the abstract deadline as extended without giving the original date. Presentation-only abstracts 13 Feb 2023."
+    },
+    {
+      "year": 2024,
+      "city": "Renton",
+      "region": "Washington",
+      "country": "United States",
+      "venue": "Hyatt Regency Lake Washington",
+      "start_date": "2024-04-29",
+      "end_date": "2024-05-01",
+      "abstract_deadline": "2023-09-26",
+      "source": "https://event.asme.org/SSDM-2024",
+      "website": "https://event.asme.org/SSDM-2024",
+      "continent": "North America",
+      "notes": "2nd edition (Seattle area). Presentation-only abstracts 15 Jan 2024."
+    },
+    {
+      "year": 2025,
+      "city": "Houston",
+      "region": "Texas",
+      "country": "United States",
+      "venue": "The Westin Houston, Memorial City",
+      "start_date": "2025-05-05",
+      "end_date": "2025-05-07",
+      "abstract_deadline": "2024-10-07",
+      "source": "https://event.asme.org/SSDM-2025",
+      "website": "https://event.asme.org/SSDM-2025",
+      "continent": "North America",
+      "notes": "3rd edition. Presentation-only abstracts 24 Jan 2025."
+    },
+    {
+      "year": 2026,
+      "city": "Long Beach",
+      "region": "California",
+      "country": "United States",
+      "venue": "Hilton Long Beach",
+      "start_date": "2026-06-08",
+      "end_date": "2026-06-10",
+      "abstract_deadline": "2025-11-03",
+      "source": "https://event.asme.org/SSDM",
+      "website": "https://event.asme.org/SSDM",
+      "continent": "North America",
+      "extra_sources": [
+        "https://ssdm.secure-platform.com/a",
+        "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-CFA-Presentation-Only-Posters.pdf"
+      ],
+      "notes": "4th edition. Presentation-only and poster abstracts 17 Feb 2026 (the event page also lists 23 Feb 2026 for posters)."
+    }
+  ],
+  "sources": [
+    "https://event.asme.org/SSDM",
+    "https://event.asme.org/SSDM-2025",
+    "https://event.asme.org/SSDM-2024",
+    "https://event.asme.org/SSDM-2023",
+    "https://event.asme.org/SSDM/Program/Tracks-Topics",
+    "https://ssdm.secure-platform.com/a",
+    "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-Conference-Program.pdf",
+    "https://event.asme.org/Events/media/library/resources/ssdm/SSDM-2026-CFA-Presentation-Only-Posters.pdf"
+  ],
+  "notes": "The page event.asme.org/SSDM always shows the current edition; past editions move to /SSDM-<year>. Not the same event as the Japanese Solid State Devices and Materials conference, which uses the same acronym.",
+  "verification": {
+    "claude": "researched 2026-12-30",
+    "crosscheck": null,
+    "gpt": null
+  }
+}
