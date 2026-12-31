@@ -18,7 +18,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [`?scope=dom`](https://kijang-ik.github.io/space-robotics-conferences/?scope=dom) | 국내 학술대회만 보기 (`intl` = 국제학회만) |
 | [`?view=topics&picks=spacecraft-gnc,space-robotics`](https://kijang-ik.github.io/space-robotics-conferences/?view=topics&picks=spacecraft-gnc,space-robotics) | 키워드 매칭 결과 공유 |
 
-> **기준일 / As of: 2026-12-29** · 학회 48개 conferences · 개최 기록 488건 editions  
+> **기준일 / As of: 2026-12-29** · 학회 49개 conferences · 개최 기록 497건 editions  
 > 모든 값에는 출처 URL이 붙어 있습니다 / Every value has a source URL (`data/conferences/*.json`).  
 > 마감일은 자주 연장되니 **제출 전 반드시 공식 사이트를 확인하세요.** / Deadlines change often — **always check the official site before submitting.**
 
@@ -73,6 +73,7 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [ISTS](https://ists.ne.jp/the36th/)<br><sub>International Symposium on Space Technology and Science</sub> | Biennial (odd years; the 33rd ran in Feb-Mar 2022)<br><sub>June-July</sub> | Online abstract submission, then a full paper upload; 'No Paper, No Presentation' policy | About 7-8 months before the event (Oct-Dec of the previous year) | 2027 Toyama, Japan<br><sub>2027-07-17 ~ 07-23</sub> | 2027-01-15 | OPEN |
 | [SFM](https://www.space-flight.org/docs/2027_winter/2027_winter.html)<br><sub>AAS/AIAA Space Flight Mechanics Meeting</sub> | annual<br><sub>January (February in 2016, 2017, 2021)</sub> | extended abstract or draft manuscript (PDF, min. 1,000 words) + 100-word condensed abstra… | AAS-hosted (odd years): mid-September to early October of the previous year; SciTech-colo… | 2027 New Orleans, United States<br><sub>2027-01-17 ~ 01-21</sub> | 2026-10-04 | CLOSED |
 | [SmallSat](https://smallsat.org/)<br><sub>Small Satellite Conference (Annual AIAA/USU Conference on Small Satellites)</sub> | annual<br><sub>August</sub> | abstract submission for technical sessions (Research & Academia and Enterprise tracks; al… | early February (5 Feb 2026, 11:59 PM MT) | 2027 Salt Lake City, United States<br><sub>2027-08-01 ~ 08-04</sub> | 2027-02-02 | OPEN |
+| [SpaceOps](https://spaceops2027.org/)<br><sub>International Conference on Space Operations (SpaceOps)</sub> | Every two years (even years until 2018, odd years since 2021)<br><sub>March to June, mostly May</sub> | Abstract (text only, about 600 words) reviewed by the technical program committee, then a… | About 7-9 months before the conference; the last three calls were each extended by 2-4 we… | 2027 Munich, Germany<br><sub>2027-05-10 ~ 05-14</sub> | 2026-09-29 | CLOSED |
 
 ### 항공우주 종합 / Aerospace
 
@@ -420,6 +421,22 @@ Timeline, calendar and sortable table views, a conference × topic heatmap, venu
 | [2017](https://spacepolicyonline.com/?p=8343) | Logan, United States | Utah State University campus | 2017-08-05 ~ 08-10 | – |
 | [2016](https://smallsat.org/downloads/posters/poster-2016.pdf) | Logan, United States | Utah State University campus | 2016-08-06 ~ 08-11 | – |
 | [2015](https://digitalcommons.usu.edu/smallsat/2015) | Logan, United States | Utah State University campus | 2015-08-08 ~ 08-13 | – |
+
+</details>
+
+<details><summary><b>SpaceOps</b> — International Conference on Space Operations (SpaceOps) (9)</summary>
+
+| 연도 Year | 개최지 Location | 장소 Venue | 일정 Dates | 마감 Deadline |
+|---|---|---|---|---|
+| [2027](https://spaceops2027.org/wp-content/uploads/2026/09/Gfr_SpaceOps27_CallForPapers_V12.pdf) | Munich, Germany | The Westin Grand Munich | 2027-05-10 ~ 05-14 | 2026-09-29 |
+| [2025](https://www.spaceops2025.org/_files/ugd/e876ad_af67b558c00c4edf87e9abcd7c19a3ab.pdf) | Montreal, Canada | Palais des congrès de Montréal | 2025-05-26 ~ 05-30 | 2024-08-31 |
+| [2023](https://2023.spaceops.org/wp-content/uploads/2022/06/SpaceOps-2023-Call-for-Papers_Final_300622.pdf) | Dubai, United Arab Emirates | – | 2023-03-06 ~ 03-10 | 2022-07-15 |
+| [2021](https://www.spaceops.org/events/conferences/) | Virtual | Virtual (originally planned for Cape Town, May 2020) | 2021-05-03 ~ 05-05 | – |
+| [2018](https://www.spaceops.org/events/conferences/) | Marseille, France | Palais du Pharo | 2018-05-28 ~ 06-01 | – |
+| [2016](https://www.spaceops.org/events/conferences/) | Daejeon, South Korea | – | 2016-05-16 ~ 05-20 | – |
+| [2014](https://www.spaceops.org/events/conferences/) | Pasadena, United States | Pasadena Convention Center | 2014-05-05 ~ 05-09 | – |
+| [2012](https://www.spaceops.org/events/conferences/) | Stockholm, Sweden | – | 2012-06-11 ~ 06-15 | – |
+| [2010](https://www.spaceops.org/events/conferences/) | Huntsville, United States | – | 2010-04-25 ~ 04-30 | – |
 
 </details>
 

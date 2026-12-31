@@ -1,0 +1,201 @@
+{
+  "id": "spaceops",
+  "short_name": "SpaceOps",
+  "full_name": "International Conference on Space Operations (SpaceOps)",
+  "category": "space",
+  "organizer": "SpaceOps Organization (International Committee on Technical Interchange for Space Mission Operations and Ground Data Systems), hosted by a member agency each time (2027: DLR and DLR GfR)",
+  "fields": [
+    "mission operations concepts and flight execution",
+    "ground systems and data management",
+    "mission planning and scheduling",
+    "spacecraft GNC and flight dynamics operations",
+    "AI and autonomy for space operations",
+    "human spaceflight operations and human/robotic integration",
+    "collision avoidance, debris and sustainability of operations",
+    "communications networks, interoperability and standards"
+  ],
+  "frequency": "Every two years (even years until 2018, odd years since 2021)",
+  "typical_month": "March to June, mostly May",
+  "official_url": "https://www.spaceops.org/events/conferences/",
+  "submission": {
+    "type": "Abstract (text only, about 600 words) reviewed by the technical program committee, then a final paper",
+    "typical_abstract_deadline": "About 7-9 months before the conference; the last three calls were each extended by 2-4 weeks",
+    "typical_final_deadline": "About 5-8 weeks before the conference",
+    "notes": "2027: abstracts 29 Sep 2026, notification 15 Nov 2026, final papers 2 Apr 2027. 2025: abstracts 31 Aug 2024 (extended from 31 Jul), notification 29 Nov 2024, final papers 2 Apr 2025 in the call and 7 Apr 2025 on the site. 2023: abstracts 15 Jul 2022 (extended from 29 Jun), notification 31 Oct 2022, final papers 22 Jan 2023."
+  },
+  "next_edition": {
+    "year": 2027,
+    "city": "Munich",
+    "country": "Germany",
+    "start_date": "2027-05-10",
+    "end_date": "2027-05-14",
+    "abstract_deadline": "2026-09-29",
+    "status": "closed",
+    "source": "https://spaceops2027.org/wp-content/uploads/2026/09/Gfr_SpaceOps27_CallForPapers_V12.pdf",
+    "notes": "Abstract submission closed on 29 Sep 2026. Final papers for accepted abstracts are due 2 Apr 2027. The host and dates of the edition after 2027 have not been announced.",
+    "continent": "Europe"
+  },
+  "editions": [
+    {
+      "year": 2010,
+      "city": "Huntsville",
+      "region": "Alabama",
+      "country": "United States",
+      "venue": null,
+      "start_date": "2010-04-25",
+      "end_date": "2010-04-30",
+      "abstract_deadline": null,
+      "source": "https://www.spaceops.org/events/conferences/",
+      "continent": "North America",
+      "notes": "11th edition, hosted by NASA MSFC. Abstract deadline not found."
+    },
+    {
+      "year": 2012,
+      "city": "Stockholm",
+      "region": null,
+      "country": "Sweden",
+      "venue": null,
+      "start_date": "2012-06-11",
+      "end_date": "2012-06-15",
+      "abstract_deadline": null,
+      "source": "https://www.spaceops.org/events/conferences/",
+      "continent": "Europe",
+      "notes": "12th edition, hosted by DLR GSOC and SSC. Abstract deadline not found."
+    },
+    {
+      "year": 2014,
+      "city": "Pasadena",
+      "region": "California",
+      "country": "United States",
+      "venue": "Pasadena Convention Center",
+      "start_date": "2014-05-05",
+      "end_date": "2014-05-09",
+      "abstract_deadline": null,
+      "source": "https://www.spaceops.org/events/conferences/",
+      "continent": "North America",
+      "extra_sources": [
+        "https://www.spaceops.org/wp-content/uploads/2024/04/SpaceOps_2014.pdf"
+      ],
+      "notes": "13th edition, hosted by NASA JPL. Venue from the final program. Abstract deadline not found."
+    },
+    {
+      "year": 2016,
+      "city": "Daejeon",
+      "region": null,
+      "country": "South Korea",
+      "venue": null,
+      "start_date": "2016-05-16",
+      "end_date": "2016-05-20",
+      "abstract_deadline": null,
+      "source": "https://www.spaceops.org/events/conferences/",
+      "continent": "Asia",
+      "notes": "14th edition, hosted by KARI. Abstract deadline not found."
+    },
+    {
+      "year": 2018,
+      "city": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "country": "France",
+      "venue": "Palais du Pharo",
+      "start_date": "2018-05-28",
+      "end_date": "2018-06-01",
+      "abstract_deadline": null,
+      "source": "https://www.spaceops.org/events/conferences/",
+      "continent": "Europe",
+      "extra_sources": [
+        "https://room.eu.com/events/view/27-the-15th-international-conference-on-space-operations"
+      ],
+      "notes": "15th edition, hosted by CNES. Venue from event listings. Abstract deadline not found."
+    },
+    {
+      "year": 2021,
+      "city": "Virtual",
+      "region": null,
+      "country": null,
+      "venue": "Virtual (originally planned for Cape Town, May 2020)",
+      "start_date": "2021-05-03",
+      "end_date": "2021-05-05",
+      "abstract_deadline": null,
+      "source": "https://www.spaceops.org/events/conferences/",
+      "continent": null,
+      "extra_sources": [
+        "https://star.spaceops.org/2021/SpaceOps-2021.finalprog.pdf"
+      ],
+      "notes": "16th edition, hosted by SANSA, postponed from 2020 because of COVID-19. The abstract call belonged to the 2020 edition; a search-indexed listing (page not reachable on 2026-12-31) gives 16 Aug 2019, extended to 31 Aug 2019. Not stored as the deadline because it would distort the deadline-to-conference interval."
+    },
+    {
+      "year": 2023,
+      "city": "Dubai",
+      "region": null,
+      "country": "United Arab Emirates",
+      "venue": null,
+      "start_date": "2023-03-06",
+      "end_date": "2023-03-10",
+      "abstract_deadline": "2022-07-15",
+      "source": "https://2023.spaceops.org/wp-content/uploads/2022/06/SpaceOps-2023-Call-for-Papers_Final_300622.pdf",
+      "continent": "Asia",
+      "website": "https://2023.spaceops.org/",
+      "original_deadline": "2022-06-29",
+      "extra_sources": [
+        "https://www.spaceops.org/events/conferences/"
+      ],
+      "notes": "17th edition, hosted by MBRSC. The old domain spaceops2023.org now belongs to an unrelated site; use 2023.spaceops.org."
+    },
+    {
+      "year": 2025,
+      "city": "Montreal",
+      "region": "Quebec",
+      "country": "Canada",
+      "venue": "Palais des congrès de Montréal",
+      "start_date": "2025-05-26",
+      "end_date": "2025-05-30",
+      "abstract_deadline": "2024-08-31",
+      "source": "https://www.spaceops2025.org/_files/ugd/e876ad_af67b558c00c4edf87e9abcd7c19a3ab.pdf",
+      "continent": "North America",
+      "website": "https://www.spaceops2025.org/",
+      "original_deadline": "2024-07-31",
+      "extra_sources": [
+        "https://www.spaceops.org/events/conferences/"
+      ],
+      "notes": "18th edition, hosted by CSA and CASI."
+    },
+    {
+      "year": 2027,
+      "city": "Munich",
+      "region": "Bavaria",
+      "country": "Germany",
+      "venue": "The Westin Grand Munich",
+      "start_date": "2027-05-10",
+      "end_date": "2027-05-14",
+      "abstract_deadline": "2026-09-29",
+      "source": "https://spaceops2027.org/wp-content/uploads/2026/09/Gfr_SpaceOps27_CallForPapers_V12.pdf",
+      "continent": "Europe",
+      "website": "https://spaceops2027.org/",
+      "original_deadline": "2026-08-31",
+      "extra_sources": [
+        "https://www.spaceops.org/events/conferences/"
+      ],
+      "notes": "19th edition, hosted by DLR and DLR GfR. Version 12 of the call gives 29 Sep 2026 in the schedule, while its submission section still says 31 Aug 2026, which appears to be the date before an extension."
+    }
+  ],
+  "sources": [
+    "https://www.spaceops.org/events/conferences/",
+    "https://spaceops2027.org/",
+    "https://spaceops2027.org/wp-content/uploads/2026/09/Gfr_SpaceOps27_CallForPapers_V12.pdf",
+    "https://www.spaceops2025.org/",
+    "https://www.spaceops2025.org/papers",
+    "https://www.spaceops2025.org/_files/ugd/e876ad_af67b558c00c4edf87e9abcd7c19a3ab.pdf",
+    "https://2023.spaceops.org/important-dates/",
+    "https://2023.spaceops.org/wp-content/uploads/2022/06/SpaceOps-2023-Call-for-Papers_Final_300622.pdf",
+    "https://star.spaceops.org/2021/SpaceOps-2021.finalprog.pdf",
+    "https://www.spaceops.org/wp-content/uploads/2024/04/SpaceOps_2014.pdf",
+    "https://www.spaceops.org/agenda/index.php",
+    "https://www.spaceops.org/agenda/pindex.php"
+  ],
+  "notes": "Editions since 1990 are listed on the SpaceOps Organization page; this file starts at 2010. Each edition runs its own site, so official_url points to the permanent list. Abstract deadlines before 2023 were not found: the old edition sites are offline and the Wayback Machine refused requests on 2026-12-31.",
+  "verification": {
+    "claude": "researched 2026-12-31",
+    "crosscheck": null,
+    "gpt": null
+  }
+}

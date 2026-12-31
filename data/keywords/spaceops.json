@@ -1,0 +1,149 @@
+{
+ "id": "spaceops",
+ "edition_analyzed": 2025,
+ "method": "paper-counts",
+ "method_note": "Counted the paper codes (topic-number, e.g. GNC-163) in the official online agenda of SpaceOps 2025 (Montreal, 26-30 May 2025): 365 distinct oral and poster papers in 15 topics. The agenda is the schedule, so it can differ from the 358 papers in the published proceedings. The Next Generation (8 papers) has no single subject and was excluded, leaving 357. Each topic maps to at most 2 keywords, split equally. The taxonomy has no keyword for mission operations, so operations concepts, mission design, flight execution, ground systems, data management and planning all map to space-systems, which therefore dominates. GNC is split between spacecraft-gnc and astrodynamics, sustainability between stm and ssa-debris, interoperability between space-comm and space-systems, and human factors and training between education and space-systems. Keywords below 0.02 (launch) were dropped and the rest renormalized to sum to 1. Paper titles were not screened, so robotics and in-orbit servicing papers inside these topics are not counted separately.",
+ "tracks": [
+  {
+   "name": "Ground Systems Engineering (GSE)",
+   "papers": 52,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Operations Concepts (OC)",
+   "papers": 41,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Flight Execution (FE)",
+   "papers": 38,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Planning and Scheduling (PS)",
+   "papers": 29,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Guidance, Navigation, and Control (GNC)",
+   "papers": 29,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Artificial Intelligence for Space Operations (AI)",
+   "papers": 27,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Communications Architectures and Networks (CAN)",
+   "papers": 26,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Safety and Sustainability of Space Operations (SSU)",
+   "papers": 25,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Mission Design and Management (MDM)",
+   "papers": 24,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Human Spaceflights and Operations (HSO)",
+   "papers": 19,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Data Management (DM)",
+   "papers": 18,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Human Factors, Training and Knowledge Transfer (HFT)",
+   "papers": 15,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Cross Support, Interoperability, and Standards (CSIS)",
+   "papers": 8,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "The Next Generation (TNG)",
+   "papers": 8,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  },
+  {
+   "name": "Space Transportation Operations (STO)",
+   "papers": 6,
+   "url": "https://www.spaceops.org/agenda/index.php"
+  }
+ ],
+ "keywords": [
+  {
+   "id": "space-systems",
+   "weight": 0.608,
+   "evidence": "213.5 of 357 papers: Operations Concepts (41); Mission Design and Management (24); Flight Execution (38); Ground Systems Engineering (52); Data Management (18); Planning and Scheduling (29); Cross Support, Interoperability, and Standards (4); Human Factors, Training and Knowledge Transfer (7.5)"
+  },
+  {
+   "id": "space-comm",
+   "weight": 0.085,
+   "evidence": "30 of 357 papers: Communications Architectures and Networks (26); Cross Support, Interoperability, and Standards (4)"
+  },
+  {
+   "id": "ai-ml",
+   "weight": 0.077,
+   "evidence": "27 of 357 papers: Artificial Intelligence for Space Operations (27)"
+  },
+  {
+   "id": "human-spaceflight",
+   "weight": 0.054,
+   "evidence": "19 of 357 papers: Human Spaceflights and Operations (19)"
+  },
+  {
+   "id": "spacecraft-gnc",
+   "weight": 0.041,
+   "evidence": "14.5 of 357 papers: Guidance, Navigation, and Control (14.5)"
+  },
+  {
+   "id": "astrodynamics",
+   "weight": 0.041,
+   "evidence": "14.5 of 357 papers: Guidance, Navigation, and Control (14.5)"
+  },
+  {
+   "id": "stm",
+   "weight": 0.036,
+   "evidence": "12.5 of 357 papers: Safety and Sustainability of Space Operations (12.5)"
+  },
+  {
+   "id": "ssa-debris",
+   "weight": 0.036,
+   "evidence": "12.5 of 357 papers: Safety and Sustainability of Space Operations (12.5)"
+  },
+  {
+   "id": "education",
+   "weight": 0.021,
+   "evidence": "7.5 of 357 papers: Human Factors, Training and Knowledge Transfer (7.5)"
+  }
+ ],
+ "top_terms": [
+  "mission operations concepts",
+  "ground segment engineering",
+  "flight control and anomaly recovery",
+  "mission planning and scheduling",
+  "AI for space operations",
+  "operations automation",
+  "collision avoidance and space sustainability",
+  "human spaceflight operations",
+  "ground station networks",
+  "interoperability and cross support (CCSDS)"
+ ],
+ "sources": [
+  "https://www.spaceops.org/agenda/index.php",
+  "https://www.spaceops.org/agenda/pindex.php",
+  "https://www.spaceops2025.org/program",
+  "https://publications.spaceops.org/2025/"
+ ],
+ "retrieved": "2026-12-31"
+}
